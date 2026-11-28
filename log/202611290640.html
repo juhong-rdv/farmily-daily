@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>오늘의 농업 소식 | FARMILY 파밀리 — 스마트팜 · 농업로봇 · 무인 방제</title>
+<meta name="description" content="11월 29일(일) 아침 최저 영하 5도 반짝 추위와 강풍, 새벽까지 충남 서부·전라·제주 눈·비. 월요일부터 다시 포근해지는 12월 첫 주 날씨와 하우스 보온, 경락 시세, 토마토 바이러스 소식을 정리했습니다.">
+<meta name="keywords" content="스마트팜, 농업, 농업 뉴스, 농업로봇, 방제기, 방제 자동화, 무인방제기, 방제로봇, UV, UV로봇, UV 방제, 수확, 수확로봇, 자율주행, 로봇팔, AMR, 온실 자동화, 시설원예, 병해충 방제, 농산물 시세, 농업 날씨, FARMILY, 파밀리, 랑데뷰">
+<meta property="og:site_name" content="FARMILY 오늘의 농업 소식">
+<meta property="og:title" content="오늘의 농업 소식 (11월 29일 일) — FARMILY">
+<meta property="og:description" content="11월 29일(일) 아침 최저 영하 5도 반짝 추위와 강풍, 새벽까지 충남 서부·전라·제주 눈·비. 월요일부터 다시 포근해지는 12월 첫 주 날씨와 하우스 보온, 경락 시세, 토마토 바이러스 소식을 정리했습니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://juhong-rdv.github.io/farmily-daily/">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://juhong-rdv.github.io/farmily-daily/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"오늘의 농업 소식","description":"농업 날씨, 병해충 발생 정보, 농산물 시세, 농업 뉴스를 매일 아침 제공하는 페이지","dateModified":"2026-11-29","inLanguage":"ko","publisher":{"@type":"Organization","name":"FARMILY (주식회사 랑데뷰)","url":"https://farmily.ai","description":"스마트팜 자동화 로봇 기업 — 무인 방제로봇 FARMILY-X S300, UV 방제로봇 FARMILY-X UV 등 자율주행 기반 농업로봇 개발"}}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; color: #222; line-height: 1.75; margin: 0; padding: 4px; background: transparent; }
+  .page-head { padding: 6px 8px 18px; }
+  .page-head h1 { font-size: 26px; font-weight: 800; margin: 0 0 4px; }
+  .page-head .date { font-size: 15px; color: #888; }
+  .lead { background: #f7f9f7; border-left: 4px solid #12341f; border-radius: 8px; padding: 16px 20px; margin: 0 0 20px; font-size: 16px; line-height: 1.8; color: #333; }
+  .card { background: #fff; border: 1px solid #eee; border-radius: 12px; padding: 28px 32px; margin-bottom: 20px; }
+  .card h2 { font-size: 20px; font-weight: 700; margin: 0 0 14px; }
+  .card p { margin: 0 0 14px; }
+  .subhead { font-weight: 700; margin-bottom: 8px; }
+  ul { margin: 0 0 14px; padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  .alert { background: #fff8e1; border-radius: 8px; padding: 12px 16px; font-size: 15px; }
+  .tip { background: #f0f7f2; border-radius: 8px; padding: 14px 16px; font-size: 15px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; margin-bottom: 8px; }
+  th, td { padding: 8px 10px; border-bottom: 1px solid #eee; text-align: left; }
+  th { color: #666; font-weight: 700; background: #fafafa; }
+  .up { color: #d32f2f; }
+  .down { color: #1a56db; }
+  .src { font-size: 13px; color: #999; }
+  .chart { margin: 24px 0 16px; }
+  .chart-title { font-weight: 700; font-size: 15px; margin-bottom: 4px; }
+  .chart-axis-label { display: flex; align-items: center; font-size: 12px; color: #888; margin-bottom: 8px; }
+  .chart-axis-label .cname { color: #888; }
+  .chart-axis-label .cside.left { justify-content: flex-start; }
+  .chart-axis-label .cside.right { justify-content: flex-end; }
+  .crow { display: flex; align-items: center; margin-bottom: 6px; font-size: 13px; }
+  .cname { width: 76px; flex-shrink: 0; text-align: right; color: #555; padding-right: 8px; }
+  .cside { flex: 1 1 0; display: flex; align-items: center; min-width: 0; }
+  .cside.left { justify-content: flex-end; }
+  .cside.right { justify-content: flex-start; }
+  .caxis { width: 2px; height: 20px; background: #bbb; flex-shrink: 0; }
+  .cbar { height: 14px; min-width: 3px; display: block; }
+  .cbar.up-bg { background: #ef5350; border-radius: 0 4px 4px 0; }
+  .cbar.down-bg { background: #42a5f5; border-radius: 4px 0 0 4px; }
+  .cval { width: 62px; flex-shrink: 0; text-align: right; font-weight: 700; font-size: 13px; white-space: nowrap; }
+  .trend { margin: 30px 0 16px; }
+  .trend svg { width: 100%; height: auto; display: block; }
+  .trend svg.svg-m { display: none; }
+  @media (max-width: 700px) { .trend svg.svg-d { display: none; } .trend svg.svg-m { display: block; } }
+  .trend-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 12px; }
+  .tab-btn { border: 1px solid #ddd; background: #fafafa; color: #555; border-radius: 16px; padding: 4px 12px; font-size: 13px; cursor: pointer; font-family: inherit; line-height: 1.5; }
+  .tab-btn.active { background: #12341f; color: #fff; border-color: #12341f; font-weight: 700; }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+  .tab-sub { font-size: 13px; color: #888; margin-bottom: 6px; }
+  .trend-note { font-size: 12px; color: #999; margin-top: 6px; line-height: 1.6; }
+  .footer-note { font-size: 14px; color: #777; padding: 4px 8px 12px; }
+  a { color: #1a56db; }
+  @media (max-width: 600px) { .card { padding: 20px 18px; } }
+</style>
+<link id="farmily-readability" rel="stylesheet" href="./readability.css?v=20261022">
+</head>
+<body>
+<div class="page-head">
+  <h1>오늘의 농업 소식 (11월 29일 일)</h1>
+  <div class="date">업데이트: 2026.11.29 06:40 &middot; FARMILY AI 제공</div>
+</div>
+<div class="lead">🧤 11월의 마지막 일요일 아침, 어제보다 기온이 10도가량 떨어져 곳곳이 영하 5도 안팎까지 내려갔습니다. 이달은 따뜻한 날과 반짝 추위가 번갈아 오고 배추값 약세가 이어진 한 달이었는데, 12월 첫 주는 월요일부터 다시 포근해져 평년보다 따뜻하겠고 주 중반 중부&middot;전라에 비 소식이 있습니다. 오늘은 아침 보온과 한낮 짧은 환기, 동파 점검만 챙기고 쉬어 가시고, 다음 달을 앞두고 난방기&middot;연료 상태와 김장 출하 계획을 한 번 정리해 두세요.</div>
+<div class="card" id="local-card">
+  <h2>📍 우리 지역 농업 날씨</h2>
+  <div id="local-app"><p class="src">시·도와 시·군을 고르면 우리 지역의 서리 예상일, 최근 7일 일조량, 오늘 밤 난방 필요 시간, 병 발생 위험 신호를 보여 드립니다. 이 칸이 비어 보이면 페이지를 새로고침해 주세요.</p></div>
+</div>
+<div class="card">
+  <h2>🌤 오늘의 농업 날씨</h2>
+  <p>오늘(29일 일)은 찬 공기가 내려오면서 아침 최저기온이 영하 5도까지 떨어지는 반짝 추위가 찾아왔고, 전날보다 기온이 10도가량 낮습니다. 새벽까지 <strong>[충남]</strong> 서부와 <strong>[전북]</strong>&middot;<strong>[전남]</strong>&middot;<strong>[제주]</strong>에 눈이나 비가 내렸으며, 낮부터는 전국이 대체로 맑고 낮 최고기온은 12도 안팎입니다.</p>
+  <p>바람이 강해 체감온도는 더 낮고, 바다에는 풍랑이 높아 해안가 농가는 시설물 관리에 유의해야 합니다. 눈&middot;비가 내린 곳은 아침 농로와 하우스 출입로가 얼어 미끄러우니 이동할 때 조심하세요.</p>
+  <div class="subhead">이번 주 전망</div>
+  <p>내일(30일 월)부터 기온이 다시 올라 포근해지겠고, 12월 첫 주는 대체로 평년보다 따뜻하겠다는 전망입니다. 주 중반에는 중부&middot;전라 등에 비 가능성이 있어, 따뜻하고 눅눅한 날과 맑고 쌀쌀한 밤이 번갈아 오는 한 주가 되겠습니다.</p>
+  <div class="subhead">농작업 포인트</div>
+  <ul>
+    <li><strong>온실&middot;시설 관리 &mdash; 아침 보온, 한낮 환기:</strong> 해 뜨기 전까지는 보온 커튼을 걷지 말고, 해가 들어 하우스 안이 데워진 뒤 측창을 조금씩 열어 밤새 찬 습기를 빼 주세요. 월요일부터 낮 기온이 오르면 한낮 과열이 쉬우니 환기 시간을 조금씩 늘리세요.</li>
+    <li><strong>관수&middot;결로:</strong> 추운 아침에는 물주기를 늦춰 해가 오른 오전 중에 마치고, 저녁 물주기는 피하세요. 밤사이 천장에서 떨어지는 물방울(결로)이 잎에 닿지 않도록 통로 쪽 비닐을 털어 주면 병 예방에 도움이 됩니다.</li>
+    <li><strong>동파&middot;강풍 점검:</strong> 영하로 떨어진 오늘 아침, 노출된 물탱크&middot;급수관&middot;양수기가 얼지 않았는지 확인하고 보온재로 감싸 두세요. 바람에 들린 비닐 끝자락과 고정끈도 다시 묶어 두세요.</li>
+    <li><strong>가축&middot;축사:</strong> 새벽 급수기 동결을 확인하고, 어린 가축은 보온등 아래 깔짚을 넉넉히 깔아 주세요. 환기는 기온이 오른 한낮에 짧게 해 축사 안 가스만 빼 주세요.</li>
+    <li><strong>노지 작물:</strong> 아직 남은 배추&middot;무는 서리를 맞았다면 한낮에 녹은 뒤 거두고, 마늘&middot;양파 밭은 눈&middot;비 뒤 고랑에 물이 고이지 않았는지 살펴보세요.</li>
+  </ul>
+  <div class="alert">⚠️ <strong>오늘 특히 주의할 지역:</strong> 새벽까지 눈&middot;비가 온 <strong>[충남]</strong> 서부&middot;<strong>[전북]</strong>&middot;<strong>[전남]</strong>&middot;<strong>[제주]</strong>는 아침 빙판길과 하우스 배수를, 아침 기온이 영하 5도 안팎까지 떨어진 내륙 지역은 급수관 동파와 보온을 먼저 챙기세요.</div>
+  <div class="src">출처: <a href="https://www.thefairnews.co.kr/news/articleView.html?idxno=95840" target="_blank" rel="noopener">더페어 &mdash; 아침 최저 영하 5도, 새벽까지 충남 서부·전라·제주 눈·비</a>&middot;<a href="https://m.news.nate.com/view/20261129n01389" target="_blank" rel="noopener">네이트 뉴스 &mdash; 전날보다 10도 뚝</a>&middot;<a href="https://gametoc.co.kr/news/articleView.html?idxno=113500" target="_blank" rel="noopener">게임톡 &mdash; 낮 최고 12도</a>&middot;<a href="https://view.asiae.co.kr/article/2026112820035517679" target="_blank" rel="noopener">아시아경제 &mdash; 강풍·풍랑 유의</a>&middot;<a href="https://www.gokorea.kr/news/articleView.html?idxno=887559" target="_blank" rel="noopener">공감신문 &mdash; 체감온도·빙판길</a>, 이번 주 &mdash; <a href="https://www.segye.com/newsView/20261128504618" target="_blank" rel="noopener">세계일보 &mdash; 월요일부터 다시 포근, 12월 첫 주 평년 웃돌아</a>&middot;<a href="https://m.news.nate.com/view/20261128n04968" target="_blank" rel="noopener">주 중반 중부·전라 비 가능성</a></div>
+</div>
+<div class="card">
+  <h2>🔥 난방&middot;에너지</h2>
+  <p>오늘 새벽이 이번 주에서 가장 추운 고비이고, 월요일부터는 평년보다 따뜻한 날이 이어질 전망이라 난방 부담은 오늘 밤을 지나면 조금 줄겠습니다. 다만 낮이 포근해도 맑은 밤에는 기온이 빠르게 떨어질 수 있으니, 설정 온도를 낮춰 두기보다 밤 온도 관리는 그대로 두고 한낮 환기로 과열만 막으세요. 우리 지역 오늘 밤 난방이 필요한 시간은 위 📍 우리 지역 카드에서 하우스 설정 온도를 넣어 확인해 보세요.</p>
+  <p>28일 발표된 주간 집계 기준 전국 주유소 기름값은 28주 연속 하락해 휘발유가 리터당 1,854원 수준이고, 국제유가도 함께 내림세입니다. 농&middot;어업용 면세유 유가연동보조금은 올해 연말까지 운영됩니다(농림축산식품부 9월 발표 기준).</p>
+  <div class="subhead">난방비 줄이는 점검</div>
+  <ul>
+    <li><strong>측창&middot;출입문 밀폐:</strong> 바람 부는 날에는 측창 틈과 출입문 아래로 찬 공기가 가장 많이 들어옵니다. 문 아래에 바람막이 천을 대고, 측창이 끝까지 닫히는지 한 번씩 확인하세요.</li>
+    <li><strong>온풍기 필터&middot;송풍구 청소:</strong> 먼지가 쌓인 필터는 바람이 약해져 같은 연료로도 덜 따뜻합니다. 기온이 오르는 이번 주 초 한낮에 가동을 멈추고 청소해 두세요.</li>
+    <li><strong>바닥 멀칭&middot;통로 보온:</strong> 바닥이 드러난 통로는 밤에 열을 많이 빼앗깁니다. 부직포나 멀칭 비닐로 덮어 두면 땅 온도를 지키는 데 도움이 되며, 작물별 알맞은 밤 온도는 지역 농업기술센터와 확인하세요.</li>
+  </ul>
+  <div class="src">출처: 기온 &mdash; <a href="https://www.thefairnews.co.kr/news/articleView.html?idxno=95840" target="_blank" rel="noopener">더페어</a>&middot;<a href="https://www.segye.com/newsView/20261128504618" target="_blank" rel="noopener">세계일보</a>, 기름값 &mdash; <a href="https://www.newscj.com/news/articleView.html?idxno=3452890" target="_blank" rel="noopener">천지일보 &mdash; 28주째 하락, 휘발유 1854원</a>&middot;<a href="https://www.segye.com/newsView/20261128502861" target="_blank" rel="noopener">세계일보 &mdash; 국제유가도 동반 하락</a>, 면세유 보조금 &mdash; <a href="https://news.mtn.co.kr/news-detail/2026092910155615760" target="_blank" rel="noopener">머니투데이방송</a></div>
+</div>
+<div class="card">
+  <h2>🐛 병해충 발생 정보</h2>
+  <p>오늘 새로 확인된 병해충 예보&middot;주의보&middot;경보는 없습니다. 이번 주에도 가장 주의할 것은 토마토갈색주름과실바이러스(열매에 갈색 주름&middot;얼룩이 생기는 바이러스병)로, 농촌진흥청이 방제에 협조한 농가에 1천㎡당 최대 2,200만 원을 보상한다는 보도가 나왔고 <strong>[전북 익산]</strong>도 농가 피해를 줄이는 데 힘을 쏟고 있습니다. 열매 얼룩이나 잎 모자이크 무늬가 보이면 그 포기를 만진 손&middot;가위로 다른 포기를 만지지 말고 바로 시군 농업기술센터에 신고하세요.</p>
+  <p>농촌진흥청은 겨울철 시설 수박을 심는 농가에 아주심기(본밭에 옮겨 심기) 전 해충 방제와 바이러스 예방을 당부했습니다. 날씨가 추워 하우스를 닫아 두는 시간이 길어지면 잿빛곰팡이병이 번지기 쉬우니, 아침에 물방울이 많이 맺히는 곳의 아래 잎과 시든 꽃잎부터 살피고 노란 끈끈이 트랩으로 진딧물&middot;가루이도 함께 확인하세요.</p>
+  <div class="src">출처: <a href="https://news.jkn.co.kr/post/1124345" target="_blank" rel="noopener">재경일보 &mdash; 농진청 토마토바이러스 방제 농가 보상</a>&middot;<a href="https://www.news21tongsin.co.kr/news/311321" target="_blank" rel="noopener">뉴스21통신 &mdash; 익산시 토마토 바이러스 피해 최소화</a>&middot;<a href="https://www.youngnong.co.kr/news/articleView.html?idxno=72194" target="_blank" rel="noopener">한국영농신문 &mdash; 겨울철 시설 수박 해충 방제·바이러스 예방</a>, 이번 주 농사정보 &mdash; <a href="https://www.nongupin.co.kr/news/articleView.html?idxno=208947" target="_blank" rel="noopener">농업인신문 &mdash; 주간날씨와 농사(11.23~11.29)</a>&middot;<a href="https://www.rda.go.kr/middlePopOpenPopNongsaroDBView.do?no=1350&amp;sj=" target="_blank" rel="noopener">농촌진흥청 &mdash; 겨울철 시설작물의 병해충관리 요령</a></div>
+  <div class="src">우리 지역의 병 발생 위험 신호(잿빛곰팡이병·노균병·탄저병)는 위 📍 우리 지역 카드에서 볼 수 있습니다. 바깥 날씨로 본 참고 신호이며 발령 정보는 아닙니다.</div>
+</div>
+<div class="card">
+  <h2>🤖 오늘의 FARMILY-X 활용 팁</h2>
+  <p>영하로 떨어진 오늘 같은 아침에는 하우스를 오래 닫아 두게 되어 안이 눅눅하고, 이럴 때 약을 뿌리면 잎이 잘 마르지 않아 병이 더 번지기 쉽습니다. 이런 날은 약액 살포 대신 <a href="https://farmily.ai/FARMILY-XUV" target="_blank" rel="noopener">FARMILY-X UV</a>의 UV(자외선) 방제를 대안으로 고려해 보세요. 무인 로봇이라 추운 일요일 새벽이나 밤에도 사람이 하우스에 나가지 않고 작업을 맡길 수 있고, 포근해지는 이번 주 초에 방제를 몰아서 해야 한다면 작업자 맞은편 줄에서 <a href="https://farmily.ai/FARMILY-XS300" target="_blank" rel="noopener">FARMILY-X S300</a>을 함께 돌려 방제 시간과 인건비를 절반으로 줄일 수 있습니다. <a href="https://farmily.ai/product" target="_blank" rel="noopener">FARMILY 제품 전체 보기</a></p>
+</div>
+<div class="card">
+  <h2>📈 오늘의 농산물 시세</h2>
+  <table>
+    <tr><th>품목</th><th>단위</th><th>도매가격</th><th>등락</th></tr>
+    <tr><td>오이(백다다기)</td><td>50개</td><td>50,708원</td><td class="up">&#9650; 6.2%</td></tr>
+    <tr><td>토마토</td><td>5kg 상자</td><td>13,612원</td><td class="up">&#9650; 1.0%</td></tr>
+    <tr><td>방울토마토</td><td>5kg 상자</td><td>11,581원</td><td class="up">&#9650; 6.9%</td></tr>
+    <tr><td>파프리카(빨강)</td><td>5kg 상자</td><td>14,573원</td><td class="down">&#9660; 16.8%</td></tr>
+    <tr><td>애호박</td><td>20개</td><td>24,408원</td><td class="down">&#9660; 6.2%</td></tr>
+    <tr><td>풋고추(일반)</td><td>10kg 상자</td><td>29,473원</td><td class="down">&#9660; 20.5%</td></tr>
+    <tr><td>상추</td><td>4kg 상자</td><td>24,075원</td><td class="up">&#9650; 19.8%</td></tr>
+    <tr><td>배추</td><td>10kg 망대</td><td>5,210원</td><td class="down">&#9660; 21.5%</td></tr>
+    <tr><td>무</td><td>20kg 상자</td><td>10,938원</td><td class="down">&#9660; 1.3%</td></tr>
+  </table>
+  <div class="chart">
+    <div class="chart-title">품목별 등락률 (11월 28일(토) 기준, 직전 개장일 11월 27일(금) 대비)</div>
+    <div class="chart-axis-label"><span class="cname"></span><span class="cside left">&#9664; 하락</span><span class="caxis" style="background:transparent"></span><span class="cside right">상승 &#9654;</span><span class="cval"></span></div>
+    <div class="crow"><span class="cname">배추</span><span class="cside left"><span class="cbar down-bg" style="width:92.0%"></span></span><span class="caxis"></span><span class="cside right"></span><span class="cval down">&#9660; 21.5%</span></div>
+    <div class="crow"><span class="cname">풋고추</span><span class="cside left"><span class="cbar down-bg" style="width:87.7%"></span></span><span class="caxis"></span><span class="cside right"></span><span class="cval down">&#9660; 20.5%</span></div>
+    <div class="crow"><span class="cname">상추</span><span class="cside left"></span><span class="caxis"></span><span class="cside right"><span class="cbar up-bg" style="width:84.7%"></span></span><span class="cval up">&#9650; 19.8%</span></div>
+    <div class="crow"><span class="cname">파프리카</span><span class="cside left"><span class="cbar down-bg" style="width:71.9%"></span></span><span class="caxis"></span><span class="cside right"></span><span class="cval down">&#9660; 16.8%</span></div>
+    <div class="crow"><span class="cname">방울토마토</span><span class="cside left"></span><span class="caxis"></span><span class="cside right"><span class="cbar up-bg" style="width:29.5%"></span></span><span class="cval up">&#9650; 6.9%</span></div>
+    <div class="crow"><span class="cname">오이</span><span class="cside left"></span><span class="caxis"></span><span class="cside right"><span class="cbar up-bg" style="width:26.5%"></span></span><span class="cval up">&#9650; 6.2%</span></div>
+    <div class="crow"><span class="cname">애호박</span><span class="cside left"><span class="cbar down-bg" style="width:26.5%"></span></span><span class="caxis"></span><span class="cside right"></span><span class="cval down">&#9660; 6.2%</span></div>
+    <div class="crow"><span class="cname">무</span><span class="cside left"><span class="cbar down-bg" style="width:5.6%"></span></span><span class="caxis"></span><span class="cside right"></span><span class="cval down">&#9660; 1.3%</span></div>
+    <div class="crow"><span class="cname">토마토</span><span class="cside left"></span><span class="caxis"></span><span class="cside right"><span class="cbar up-bg" style="width:4.3%"></span></span><span class="cval up">&#9650; 1.0%</span></div>
+  </div>
+  <div class="trend">
+    <div class="chart-title">품목별 가격 변동 추이</div>
+    <div id="trend-period"></div>
+    <div class="trend-tabs">
+      <button type="button" class="tab-btn active" onclick="showTrendTab(0)">오이</button>
+      <button type="button" class="tab-btn" onclick="showTrendTab(1)">토마토</button>
+      <button type="button" class="tab-btn" onclick="showTrendTab(2)">방울토마토</button>
+      <button type="button" class="tab-btn" onclick="showTrendTab(3)">파프리카</button>
+      <button type="button" class="tab-btn" onclick="showTrendTab(4)">애호박</button>
+      <button type="button" class="tab-btn" onclick="showTrendTab(5)">풋고추</button>
+      <button type="button" class="tab-btn" onclick="showTrendTab(6)">상추</button>
+      <button type="button" class="tab-btn" onclick="showTrendTab(7)">배추</button>
+      <button type="button" class="tab-btn" onclick="showTrendTab(8)">무</button>
+    </div>
+    <div id="trend-pick"></div>
+    <div class="tab-panel active" id="trend-tab-0">
+      <div class="tab-sub">오이(백다다기) &middot; 50개 &middot; 가락시장 상품 등급</div>
+<svg class="svg-d" viewBox="0 0 1280 320" role="img" aria-label="오이(백다다기) 가격 변동 추이"><line x1="92" y1="230.0" x2="1252" y2="230.0" stroke="#f0f0f0" stroke-width="1"/><text x="80" y="234.9" font-size="15" fill="#aaa" text-anchor="end">20,000</text><line x1="92" y1="180.0" x2="1252" y2="180.0" stroke="#f0f0f0" stroke-width="1"/><text x="80" y="184.9" font-size="15" fill="#aaa" text-anchor="end">30,000</text><line x1="92" y1="130.0" x2="1252" y2="130.0" stroke="#f0f0f0" stroke-width="1"/><text x="80" y="134.9" font-size="15" fill="#aaa" text-anchor="end">40,000</text><line x1="92" y1="80.0" x2="1252" y2="80.0" stroke="#f0f0f0" stroke-width="1"/><text x="80" y="85.0" font-size="15" fill="#aaa" text-anchor="end">50,000</text><line x1="92" y1="30.0" x2="1252" y2="30.0" stroke="#f0f0f0" stroke-width="1"/><text x="80" y="35.0" font-size="15" fill="#aaa" text-anchor="end">60,000</text><defs><linearGradient id="tpg-0-d" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2a78d6" stop-opacity="0.16"/><stop offset="100%" stop-color="#2a78d6" stop-opacity="0"/></linearGradient></defs><polygon points="92.0,230 92.0,208.0 130.7,206.2 169.3,203.2 246.7,196.3 285.3,148.8 324.0,162.9 362.7,128.6 401.3,130.7 517.3,134.1 556.0,119.2 594.7,133.0 633.3,138.3 672.0,142.3 710.7,166.3 788.0,175.0 826.7,165.8 865.3,166.4 904.0,164.0 942.7,167.3 981.3,175.6 1058.7,157.6 1097.3,151.0 1136.0,120.0 1174.7,123.0 1213.3,91.4 1252.0,76.5 1252.0,230" fill="url(#tpg-0-d)"/><polyline points="92.0,208.0 130.7,206.2 169.3,203.2 246.7,196.3 285.3,148.8 324.0,162.9 362.7,128.6 401.3,130.7 517.3,134.1 556.0,119.2 594.7,133.0 633.3,138.3 672.0,142.3 710.7,166.3 788.0,175.0 826.7,165.8 865.3,166.4 904.0,164.0 942.7,167.3 981.3,175.6 1058.7,157.6 1097.3,151.0 1136.0,120.0 1174.7,123.0 1213.3,91.4 1252.0,76.5" fill="none" stroke="#2a78d6" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="92.0" cy="208.0" r="3.5" fill="#fff" stroke="#2a78d6" stroke-width="2"/><text class="tp-vlab" x="99.0" y="229.0" font-size="13" font-weight="600" fill="#999" text-anchor="start">24,392</text><circle cx="1252.0" cy="76.5" r="6" fill="#2a78d6" stroke="#fff" stroke-width="2.5"/><text class="tp-vlab" x="1242.0" y="62.5" font-size="17" font-weight="800" fill="#2a78d6" text-anchor="end">50,708원</text><rect x="92.0" y="244" width="1160.0" height="20" fill="#fbf0e2"/><text x="672.0" y="258.7" font-size="13" fill="#a79f93" text-anchor="middle">가을</text><text x="92.0" y="292" text-anchor="start" font-size="14" fill="#aaa">10/29</text><text x="362.7" y="292" text-anchor="middle" font-size="14" fill="#aaa">11/5</text><text x="710.7" y="292" text-anchor="middle" font-size="14" fill="#aaa">11/14</text><text x="981.3" y="292" text-anchor="middle" font-size="14" fill="#aaa">11/21</text><text x="1252.0" y="292" text-anchor="end" font-size="14" fill="#aaa">11/28</text></svg>
+<svg class="svg-m" viewBox="0 0 640 268" role="img" aria-label="오이(백다다기) 가격 변동 추이"><line x1="78" y1="180.0" x2="616" y2="180.0" stroke="#f0f0f0" stroke-width="1"/><text x="68" y="184.3" font-size="13" fill="#aaa" text-anchor="end">20,000</text><line x1="78" y1="141.5" x2="616" y2="141.5" stroke="#f0f0f0" stroke-width="1"/><text x="68" y="145.8" font-size="13" fill="#aaa" text-anchor="end">30,000</text><line x1="78" y1="103.0" x2="616" y2="103.0" stroke="#f0f0f0" stroke-width="1"/><text x="68" y="107.3" font-size="13" fill="#aaa" text-anchor="end">40,000</text><line x1="78" y1="64.5" x2="616" y2="64.5" stroke="#f0f0f0" stroke-width="1"/><text x="68" y="68.8" font-size="13" fill="#aaa" text-anchor="end">50,000</text><line x1="78" y1="26.0" x2="616" y2="26.0" stroke="#f0f0f0" stroke-width="1"/><text x="68" y="30.3" font-size="13" fill="#aaa" text-anchor="end">60,000</text><defs><linearGradient id="tpg-0-m" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2a78d6" stop-opacity="0.16"/><stop offset="100%" stop-color="#2a78d6" stop-opacity="0"/></linearGradient></defs><polygon points="78.0,180 78.0,163.1 95.9,161.6 113.9,159.4 149.7,154.0 167.7,117.5 185.6,128.4 203.5,101.9 221.5,103.6 275.3,106.2 293.2,94.7 311.1,105.3 329.1,109.4 347.0,112.5 364.9,131.0 400.8,137.7 418.7,130.6 436.7,131.0 454.6,129.2 472.5,131.7 490.5,138.1 526.3,124.2 544.3,119.2 562.2,95.3 580.1,97.6 598.1,73.2 616.0,61.8 616.0,180" fill="url(#tpg-0-m)"/><polyline points="78.0,163.1 95.9,161.6 113.9,159.4 149.7,154.0 167.7,117.5 185.6,128.4 203.5,101.9 221.5,103.6 275.3,106.2 293.2,94.7 311.1,105.3 329.1,109.4 347.0,112.5 364.9,131.0 400.8,137.7 418.7,130.6 436.7,131.0 454.6,129.2 472.5,131.7 490.5,138.1 526.3,124.2 544.3,119.2 562.2,95.3 580.1,97.6 598.1,73.2 616.0,61.8" fill="none" stroke="#2a78d6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="78.0" cy="163.1" r="3.5" fill="#fff" stroke="#2a78d6" stroke-width="2"/><text class="tp-vlab" x="85.0" y="182.1" font-size="12" font-weight="600" fill="#999" text-anchor="start">24,392</text><circle cx="616.0" cy="61.8" r="5.5" fill="#2a78d6" stroke="#fff" stroke-width="2.5"/><text class="tp-vlab" x="606.0" y="48.8" font-size="15" font-weight="800" fill="#2a78d6" text-anchor="end">50,708원</text><rect x="78.0" y="192" width="538.0" height="17" fill="#fbf0e2"/><text x="347.0" y="204.8" font-size="12" fill="#a79f93" text-anchor="middle">가을</text><text x="78.0" y="237" text-anchor="start" font-size="13" fill="#aaa">10/29</text><text x="203.5" y="237" text-anchor="middle" font-size="13" fill="#aaa">11/5</text><text x="364.9" y="237" text-anchor="middle" font-size="13" fill="#aaa">11/14</text><text x="490.5" y="237" text-anchor="middle" font-size="13" fill="#aaa">11/21</text><text x="616.0" y="237" text-anchor="end" font-size="13" fill="#aaa">11/28</text></svg>
+      <div class="trend-note">10월 29일~11월 28일 가락시장 상품(상) 등급 경락가 26일치 &middot; 그래프 아래 띠는 계절(가을 9~11월 등)입니다 &middot; 마우스를 올리거나 손가락으로 짚으면 그날 가격이 나옵니다 &middot; 자료가 없는 날은 건너뛰고 이었습니다.</div>
+    </div>
+    <div class="tab-panel" id="trend-tab-1">
+      <div class="tab-sub">토마토 &middot; 5kg 상자 &middot; 가락시장 상품 등급</div>
+      <div class="trend-note">그래프를 불러오는 중입니다.</div>
+    </div>
+    <div class="tab-panel" id="trend-tab-2">
+      <div class="tab-sub">방울토마토 &middot; 5kg 상자 &middot; 가락시장 상품 등급</div>
+      <div class="trend-note">그래프를 불러오는 중입니다.</div>
+    </div>
+    <div class="tab-panel" id="trend-tab-3">
+      <div class="tab-sub">파프리카(빨강) &middot; 5kg 상자 &middot; 가락시장 상품 등급</div>
+      <div class="trend-note">그래프를 불러오는 중입니다.</div>
+    </div>
+    <div class="tab-panel" id="trend-tab-4">
+      <div class="tab-sub">애호박 &middot; 20개 &middot; 가락시장 상품 등급</div>
+      <div class="trend-note">그래프를 불러오는 중입니다.</div>
+    </div>
+    <div class="tab-panel" id="trend-tab-5">
+      <div class="tab-sub">풋고추(일반) &middot; 10kg 상자 &middot; 가락시장 상품 등급</div>
+      <div class="trend-note">그래프를 불러오는 중입니다.</div>
+    </div>
+    <div class="tab-panel" id="trend-tab-6">
+      <div class="tab-sub">상추 &middot; 4kg 상자 &middot; 가락시장 상품 등급</div>
+      <div class="trend-note">그래프를 불러오는 중입니다.</div>
+    </div>
+    <div class="tab-panel" id="trend-tab-7">
+      <div class="tab-sub">배추 &middot; 10kg 망대 &middot; 가락시장 상품 등급</div>
+      <div class="trend-note">그래프를 불러오는 중입니다.</div>
+    </div>
+    <div class="tab-panel" id="trend-tab-8">
+      <div class="tab-sub">무 &middot; 20kg 상자 &middot; 가락시장 상품 등급</div>
+      <div class="trend-note">그래프를 불러오는 중입니다.</div>
+    </div>
+    <script>
+      function showTrendTab(i) {
+        var btns = document.querySelectorAll('.trend-tabs .tab-btn');
+        var panels = document.querySelectorAll('.tab-panel');
+        for (var k = 0; k < btns.length; k++) {
+          btns[k].className = 'tab-btn' + (k === i ? ' active' : '');
+          panels[k].className = 'tab-panel' + (k === i ? ' active' : '');
+        }
+        if (typeof postHeight === 'function') { postHeight(); }
+      }
+    </script>
+  </div>
+  <div class="src">가격 기준일 11월 28일(토) 가락시장 경락가격 &middot; 상품(상) 등급 &middot; 등락은 직전 개장일 11월 27일(금) 대비 &middot; 모든 품목이 이력과 같은 단위여서 환산 없이 비교 &middot; 상 등급 전체 품목 232개 시세는 이력에 누적 중 &middot; 일요일에는 경매가 없어 28일(토) 경락가를 그대로 싣습니다 &middot; 오늘 경락가가 공개되는 대로 갱신됩니다.</div>
+</div>
+<div class="card">
+  <h2>📰 오늘의 농업 뉴스</h2>
+  <ul>
+    <li><a href="https://www.ksw-news.com/news/articleView.html?idxno=3069017" target="_blank" rel="noopener"><strong>[충남 계룡]</strong> 계룡시, 겨울철 폭설&middot;한파 대비 농업시설 현장점검&hellip;병해충 예방 기술지도</a> &mdash; 한국사회복지저널</li>
+    <li><a href="https://news.jkn.co.kr/post/1124345" target="_blank" rel="noopener">농진청 토마토바이러스 방제 농가 보상&hellip;1천㎡당 최대 2200만원</a> &mdash; 재경일보</li>
+    <li><a href="https://www.jeonmae.co.kr/news/articleView.html?idxno=1310053" target="_blank" rel="noopener"><strong>[강원 횡성]</strong> 횡성군, 2027년 반값 농자재 지원 신청 접수 시작</a> &mdash; 전국매일신문</li>
+    <li><a href="https://www.news21tongsin.co.kr/news/311321" target="_blank" rel="noopener"><strong>[전북 익산]</strong> 익산시, 토마토 바이러스 농가 피해 최소화 총력</a> &mdash; 뉴스21통신</li>
+    <li><a href="https://www.ksw-news.com/news/articleView.html?idxno=3067526" target="_blank" rel="noopener">농진청, 겨울철 시설수박 해충&middot;바이러스 예방 관리 당부</a> &mdash; 한국사회복지저널</li>
+    <li><a href="https://www.segye.com/newsView/20261128501121" target="_blank" rel="noopener">주유소 기름값 28주째 하락&hellip;서울 2주 연속 평균 1800원대</a> &mdash; 세계일보</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>📋 지원사업&middot;공고</h2>
+  <ul>
+    <li><strong>[경기 평택]</strong> <a href="https://www.kgnews.net/news/articleView.html?idxno=430396" target="_blank" rel="noopener">평택시, 2027년 영농자재 지원사업 신청 접수</a> &mdash; 평택시 &middot; 12월 11일까지<br><span class="src">평택 지역 농가 대상 내년도 영농자재 지원 신청입니다. 29일 다시 검색했을 때도 기한 변경&middot;연장 소식은 없었으며, 대상 품목과 자격은 읍&middot;면&middot;동 행정복지센터나 농업기술센터에서 확인하세요.</span></li>
+    <li><strong>[경남 김해]</strong> <a href="https://www.webeconomy.co.kr/news/articleView.html?idxno=2380267" target="_blank" rel="noopener">김해시, 2027년 유기농업자재 지원사업 신청 접수</a> &mdash; 김해시<br><span class="src">신청 기한은 검색으로 확인되지 않았습니다. 대상과 마감일은 김해시 농업기술센터나 읍&middot;면&middot;동에 먼저 문의하세요.</span></li>
+    <li><a href="https://news.mtn.co.kr/news-detail/2026092910155615760" target="_blank" rel="noopener">농&middot;어업용 면세유 유가연동보조금 연말까지 운영</a> &mdash; 농림축산식품부 &middot; 지원 기간 연말까지<br><span class="src">지원 기간 변경 소식은 없습니다. 연말까지 한 달 남짓 남았으니 거래 농협에서 지원 대상과 지급 방식을 확인해 두세요.</span></li>
+  </ul>
+</div>
+<div class="card">
+  <h2>📅 지난 소식 보기</h2>
+  <div id="cal" data-current="2026-11-29"></div>
+</div>
+<script src="/farmily-daily/cal.js"></script>
+<script src="/farmily-daily/trend.js"></script>
+<script src="/farmily-daily/trend-primary.js"></script>
+<script src="/farmily-daily/region.js"></script>
+<p class="footer-note">본 정보는 스마트팜 농업로봇 기업 <a href="https://farmily.ai" target="_blank" rel="noopener">FARMILY(파밀리)</a>가 매일 아침 전합니다. 무인 방제로봇 <a href="https://farmily.ai/FARMILY-XS300" target="_blank" rel="noopener">FARMILY-X S300</a>, UV 방제로봇 <a href="https://farmily.ai/FARMILY-XUV" target="_blank" rel="noopener">FARMILY-X UV</a> 등 자율주행 기반 방제 자동화 솔루션은 <a href="https://farmily.ai/product" target="_blank" rel="noopener">FARMILY 제품 페이지</a>에서 확인하세요.</p>
+<script>
+  function postHeight() {
+    if (window.parent !== window) {
+      window.parent.postMessage({ farmilyHeight: document.body.scrollHeight }, '*');
+    }
+  }
+  window.addEventListener('load', postHeight);
+  window.addEventListener('resize', postHeight);
+  setTimeout(postHeight, 500);
+</script>
+</body>
+</html>
