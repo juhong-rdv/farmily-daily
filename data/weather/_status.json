@@ -1,7 +1,35 @@
 {
- "started": "2026-12-07T20:42+09:00",
+ "started": "2026-12-08T06:57+09:00",
  "errors": [],
- "mid_invalid": [],
+ "mid_invalid": [
+  "11B10101",
+  "11B20201",
+  "11H20201",
+  "11H20301",
+  "11H20101",
+  "11H10701",
+  "11H10201",
+  "11H10501",
+  "11B20305",
+  "11B20601",
+  "11F20501",
+  "21F20801",
+  "11C20401",
+  "11C20404",
+  "11B20701",
+  "11D10401",
+  "11D10301",
+  "11C10101",
+  "11D20501",
+  "11C10301",
+  "21F10501",
+  "11C20101",
+  "11F10201",
+  "11H20701",
+  "11F20401",
+  "11G00201",
+  "11G00401"
+ ],
  "counts": {
   "ok": 167,
   "fail": 0,
@@ -10,41 +38,46 @@
  "base": "https://apis.data.go.kr/1360000",
  "samples": [
   {
-   "path": "/VilageFcstInfoService_2.0/getVilageFcst",
+   "path": "/AsosDalyInfoService/getWthrDataList",
    "params": {
     "pageNo": 1,
-    "numOfRows": 1000,
-    "base_date": "20261207",
-    "base_time": "2000",
-    "nx": 60,
-    "ny": 127
+    "numOfRows": 400,
+    "dataCd": "ASOS",
+    "dateCd": "DAY",
+    "startDt": "20261202",
+    "endDt": "20261207",
+    "stnIds": 108
    },
    "http": 200,
-   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"baseDate\":\"20261207\",\"baseTime\":\"2000\",\"category\":\"TMP\",\"fcstDate\":\"20261207\",\"fcstTime\":\"2100\",\"fcstValue\":\"10\",\"nx\":60,\"ny\":127},{\"baseDate\":\"20261207\",\"baseTime\":\"2000\",\"category\":\"UUU\",\"fcstDate\":\"20261207\",\"fcstTime\":\"2100\",\"fcstValue\":\"-1.8\",\"nx\":60,\"ny\":127},{\"baseDate\":\"20261207\",\"baseTime\":\"2000\",\"category\":\"VVV\",\"fcstDate\":\"20261207\",\"fcstTime\":\"2100\",\"fcstValue\":\"-1.9\",\"nx\":60,\"ny\":127},{\"baseDate\":\"20261207\",\"baseTime\":\"2000\",\"category\":\"VEC\",\"fcstDate\":\"20261207\",\"fc"
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"stnId\":\"108\",\"stnNm\":\"서울\",\"tm\":\"2026-12-02\",\"avgTa\":\"10.3\",\"minTa\":\"3.4\",\"minTaHrmt\":\"0649\",\"maxTa\":\"15.7\",\"maxTaHrmt\":\"1535\",\"mi10MaxRn\":\"\",\"mi10MaxRnHrmt\":\"\",\"hr1MaxRn\":\"\",\"hr1MaxRnHrmt\":\"\",\"sumRnDur\":\"0.5\",\"sumRn\":\"0.0\",\"maxInsWs\":\"5.9\",\"maxInsWsWd\":\"50\",\"maxInsWsHrmt\":\"1028\",\"maxWs\":\"3.3\",\"maxWsWd\":\"50\",\"maxWsHrmt\":\"0831\",\"avgWs\":\"1.9\",\"hr24SumRws\":\"1658\",\"maxWd\":\"70\",\"avgTd\":\"-2.5\",\"minRhm\":\"27\",\"minRhmHrmt\":\"1330\",\"avgRhm\":\"41.5\",\"avgPv\":\"5.2\",\"avgPa\":\"1014.7\",\"maxPs\":\"1030"
   },
   {
-   "path": "/VilageFcstInfoService_2.0/getVilageFcst",
-   "params": {
-    "pageNo": 2,
-    "numOfRows": 1000,
-    "base_date": "20261207",
-    "base_time": "2000",
-    "nx": 60,
-    "ny": 127
-   },
-   "http": 200,
-   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"baseDate\":\"20261207\",\"baseTime\":\"2000\",\"category\":\"WAV\",\"fcstDate\":\"20261211\",\"fcstTime\":\"2100\",\"fcstValue\":\"0\",\"nx\":60,\"ny\":127},{\"baseDate\":\"20261207\",\"baseTime\":\"2000\",\"category\":\"PCP\",\"fcstDate\":\"20261211\",\"fcstTime\":\"2100\",\"fcstValue\":\"0\",\"nx\":60,\"ny\":127},{\"baseDate\":\"20261207\",\"baseTime\":\"2000\",\"category\":\"REH\",\"fcstDate\":\"20261211\",\"fcstTime\":\"2100\",\"fcstValue\":\"80\",\"nx\":60,\"ny\":127},{\"baseDate\":\"20261207\",\"baseTime\":\"2000\",\"category\":\"SNO\",\"fcstDate\":\"20261211\",\"fcstTime"
-  },
-  {
-   "path": "/MidFcstInfoService/getMidTa",
+   "path": "/AsosDalyInfoService/getWthrDataList",
    "params": {
     "pageNo": 1,
-    "numOfRows": 10,
-    "regId": "11B10101",
-    "tmFc": "202612071800"
+    "numOfRows": 400,
+    "dataCd": "ASOS",
+    "dateCd": "DAY",
+    "startDt": "20261202",
+    "endDt": "20261207",
+    "stnIds": 159
    },
    "http": 200,
-   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"regId\":\"11B10101\",\"taMin5\":2,\"taMin5Low\":0,\"taMin5High\":3,\"taMax5\":9,\"taMax5Low\":8,\"taMax5High\":10,\"taMin6\":0,\"taMin6Low\":-1,\"taMin6High\":2,\"taMax6\":6,\"taMax6Low\":5,\"taMax6High\":7,\"taMin7\":-2,\"taMin7Low\":-3,\"taMin7High\":0,\"taMax7\":5,\"taMax7Low\":3,\"taMax7High\":9,\"taMin8\":-3,\"taMin8Low\":0,\"taMin8High\":0,\"taMax8\":6,\"taMax8Low\":0,\"taMax8High\":8,\"taMin9\":-1,\"taMin9Low\":0,\"taMin9High\":1,\"taMax9\":6,\"taMax9Low\":0,\"taMax9High\":8,\"taMin10\":0,\"taMin10Low\":0,\"taMin10High\":1,\"taMax10\":5,\"taMa"
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"stnId\":\"159\",\"stnNm\":\"부산\",\"tm\":\"2026-12-02\",\"avgTa\":\"15.0\",\"minTa\":\"10.9\",\"minTaHrmt\":\"0515\",\"maxTa\":\"19.5\",\"maxTaHrmt\":\"1144\",\"mi10MaxRn\":\"\",\"mi10MaxRnHrmt\":\"\",\"hr1MaxRn\":\"\",\"hr1MaxRnHrmt\":\"\",\"sumRnDur\":\"2.1\",\"sumRn\":\"1.4\",\"maxInsWs\":\"8.2\",\"maxInsWsWd\":\"250\",\"maxInsWsHrmt\":\"2253\",\"maxWs\":\"4.9\",\"maxWsWd\":\"230\",\"maxWsHrmt\":\"2257\",\"avgWs\":\"0.6\",\"hr24SumRws\":\"487\",\"maxWd\":\"230\",\"avgTd\":\"9.4\",\"minRhm\":\"53\",\"minRhmHrmt\":\"1145\",\"avgRhm\":\"70.3\",\"avgPv\":\"12.0\",\"avgPa\":\"1017.0\",\"maxPs\":\"1"
+  },
+  {
+   "path": "/AsosDalyInfoService/getWthrDataList",
+   "params": {
+    "pageNo": 1,
+    "numOfRows": 400,
+    "dataCd": "ASOS",
+    "dateCd": "DAY",
+    "startDt": "20261202",
+    "endDt": "20261207",
+    "stnIds": 257
+   },
+   "http": 200,
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"stnId\":\"257\",\"stnNm\":\"양산시\",\"tm\":\"2026-12-02\",\"avgTa\":\"12.0\",\"minTa\":\"5.4\",\"minTaHrmt\":\"0455\",\"maxTa\":\"20.1\",\"maxTaHrmt\":\"1425\",\"mi10MaxRn\":\"\",\"mi10MaxRnHrmt\":\"\",\"hr1MaxRn\":\"\",\"hr1MaxRnHrmt\":\"\",\"sumRnDur\":\"\",\"sumRn\":\"0.3\",\"maxInsWs\":\"4.9\",\"maxInsWsWd\":\"200\",\"maxInsWsHrmt\":\"1514\",\"maxWs\":\"2.9\",\"maxWsWd\":\"200\",\"maxWsHrmt\":\"1537\",\"avgWs\":\"0.6\",\"hr24SumRws\":\"547\",\"maxWd\":\"230\",\"avgTd\":\"8.9\",\"minRhm\":\"50\",\"minRhmHrmt\":\"1427\",\"avgRhm\":\"84.1\",\"avgPv\":\"11.6\",\"avgPa\":\"1025.2\",\"maxPs\":\"1028"
   }
  ],
  "probe": [
@@ -53,39 +86,39 @@
    "params": {
     "pageNo": 1,
     "numOfRows": 10,
-    "base_date": "20261207",
-    "base_time": "2000",
+    "base_date": "20261208",
+    "base_time": "0500",
     "nx": 60,
     "ny": 127
    },
    "http": 200,
-   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"baseDate\":\"20261207\",\"baseTime\":\"2000\",\"category\":\"TMP\",\"fcstDate\":\"20261207\",\"fcstTime\":\"2100\",\"fcstValue\":\"10\",\"nx\":60,\"ny\":127},{\"baseDate\":\"20261207\",\"baseTime\":\"2000\",\"category\":\""
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"baseDate\":\"20261208\",\"baseTime\":\"0500\",\"category\":\"TMP\",\"fcstDate\":\"20261208\",\"fcstTime\":\"0600\",\"fcstValue\":\"8\",\"nx\":60,\"ny\":127},{\"baseDate\":\"20261208\",\"baseTime\":\"0500\",\"category\":\"U"
   },
   {
    "test": "단기예보 어제23시",
    "params": {
     "pageNo": 1,
     "numOfRows": 10,
-    "base_date": "20261206",
+    "base_date": "20261207",
     "base_time": "2300",
     "nx": 60,
     "ny": 127
    },
    "http": 200,
-   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"baseDate\":\"20261206\",\"baseTime\":\"2300\",\"category\":\"TMP\",\"fcstDate\":\"20261207\",\"fcstTime\":\"0000\",\"fcstValue\":\"11\",\"nx\":60,\"ny\":127},{\"baseDate\":\"20261206\",\"baseTime\":\"2300\",\"category\":\""
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"baseDate\":\"20261207\",\"baseTime\":\"2300\",\"category\":\"TMP\",\"fcstDate\":\"20261208\",\"fcstTime\":\"0000\",\"fcstValue\":\"9\",\"nx\":60,\"ny\":127},{\"baseDate\":\"20261207\",\"baseTime\":\"2300\",\"category\":\"U"
   },
   {
    "test": "초단기실황",
    "params": {
     "pageNo": 1,
     "numOfRows": 10,
-    "base_date": "20261207",
-    "base_time": "1900",
+    "base_date": "20261208",
+    "base_time": "0600",
     "nx": 60,
     "ny": 127
    },
    "http": 200,
-   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"baseDate\":\"20261207\",\"baseTime\":\"1900\",\"category\":\"PTY\",\"nx\":60,\"ny\":127,\"obsrValue\":\"1\"},{\"baseDate\":\"20261207\",\"baseTime\":\"1900\",\"category\":\"REH\",\"nx\":60,\"ny\":127,\"obsrValue\":\"91\"},{"
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"baseDate\":\"20261208\",\"baseTime\":\"0600\",\"category\":\"PTY\",\"nx\":60,\"ny\":127,\"obsrValue\":\"1\"},{\"baseDate\":\"20261208\",\"baseTime\":\"0600\",\"category\":\"REH\",\"nx\":60,\"ny\":127,\"obsrValue\":\"94\"},{"
   },
   {
    "test": "예보버전",
@@ -93,10 +126,10 @@
     "pageNo": 1,
     "numOfRows": 10,
     "ftype": "SHRT",
-    "basedatetime": "202612072000"
+    "basedatetime": "202612080500"
    },
    "http": 200,
-   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"filetype\":\"SHRT\",\"version\":\"20261207183300\"}]},\"pageNo\":1,\"numOfRows\":10,\"totalCount\":1}}}"
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"filetype\":\"SHRT\",\"version\":\"20261208053106\"}]},\"pageNo\":1,\"numOfRows\":10,\"totalCount\":1}}}"
   },
   {
    "test": "중기기온 서울",
@@ -104,10 +137,10 @@
     "pageNo": 1,
     "numOfRows": 10,
     "regId": "11B10101",
-    "tmFc": "202612071800"
+    "tmFc": "202612080600"
    },
    "http": 200,
-   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"regId\":\"11B10101\",\"taMin5\":2,\"taMin5Low\":0,\"taMin5High\":3,\"taMax5\":9,\"taMax5Low\":8,\"taMax5High\":10,\"taMin6\":0,\"taMin6Low\":-1,\"taMin6High\":2,\"taMax6\":6,\"taMax6Low\":5,\"taMax6High\":7,\"taM"
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"03\",\"resultMsg\":\"NO_DATA\"}}}"
   },
   {
    "test": "ASOS 서울 어제",
@@ -116,17 +149,17 @@
     "numOfRows": 10,
     "dataCd": "ASOS",
     "dateCd": "DAY",
-    "startDt": "20261206",
-    "endDt": "20261206",
+    "startDt": "20261207",
+    "endDt": "20261207",
     "stnIds": 108
    },
    "http": 200,
-   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"stnId\":\"108\",\"stnNm\":\"서울\",\"tm\":\"2026-12-06\",\"avgTa\":\"10.8\",\"minTa\":\"8.4\",\"minTaHrmt\":\"0315\",\"maxTa\":\"12.4\",\"maxTaHrmt\":\"1625\",\"mi10MaxRn\":\"\",\"mi10MaxRnHrmt\":\"\",\"hr1MaxRn\":\"\",\"hr1MaxRnH"
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"stnId\":\"108\",\"stnNm\":\"서울\",\"tm\":\"2026-12-07\",\"avgTa\":\"\",\"minTa\":\"\",\"minTaHrmt\":\"\",\"maxTa\":\"\",\"maxTaHrmt\":\"\",\"mi10MaxRn\":\"\",\"mi10MaxRnHrmt\":\"\",\"hr1MaxRn\":\"\",\"hr1MaxRnHrmt\":\"\",\"sumRnDur\":"
   }
  ],
  "calib": {
   "first_download": 0,
-  "daily_add": 0,
+  "daily_add": 61,
   "have_gsr": 61,
   "no_gsr": 32,
   "pending": 0,
@@ -134,9 +167,9 @@
  },
  "obs": {
   "stations": 87,
-  "rows_added": 0,
+  "rows_added": 4176,
   "fails": 0,
   "error": null
  },
- "finished": "2026-12-07T20:50+09:00"
+ "finished": "2026-12-08T07:06+09:00"
 }
