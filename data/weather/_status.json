@@ -1,21 +1,57 @@
 {
- "started": "2026-12-12T19:35+09:00",
- "errors": [
-  "1101 서울특별시: 접속 실패(http): ConnectTimeout(MaxRetryError(\"HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with url: /13600",
-  "2101 부산광역시: 접속 실패(http): ConnectTimeout(MaxRetryError(\"HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with url: /13600",
-  "2102 기장군: 접속 실패(http): ConnectTimeout(MaxRetryError(\"HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with url: /13600",
-  "2201 대구광역시: 접속 실패(http): ConnectTimeout(MaxRetryError(\"HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with url: /13600",
-  "2202 달성군: 접속 실패(http): ConnectTimeout(MaxRetryError(\"HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with url: /13600",
-  "연속 실패로 중단 — 접속 실패면 해외(GitHub 서버) 접속 차단, 키 오류면 승인·반영 대기(1~2시간)를 확인하세요."
- ],
+ "started": "2026-12-13T01:58+09:00",
+ "errors": [],
  "mid_invalid": [],
  "counts": {
-  "ok": 0,
-  "fail": 5,
+  "ok": 167,
+  "fail": 0,
   "regions": 167
  },
- "base": "접속 안 됨",
- "samples": [],
+ "base": "https://apis.data.go.kr/1360000",
+ "samples": [
+  {
+   "path": "/AsosDalyInfoService/getWthrDataList",
+   "params": {
+    "pageNo": 1,
+    "numOfRows": 400,
+    "dataCd": "ASOS",
+    "dateCd": "DAY",
+    "startDt": "20261207",
+    "endDt": "20261212",
+    "stnIds": 108
+   },
+   "http": 200,
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"stnId\":\"108\",\"stnNm\":\"서울\",\"tm\":\"2026-12-07\",\"avgTa\":\"9.6\",\"minTa\":\"7.6\",\"minTaHrmt\":\"2334\",\"maxTa\":\"12.1\",\"maxTaHrmt\":\"0001\",\"mi10MaxRn\":\"\",\"mi10MaxRnHrmt\":\"\",\"hr1MaxRn\":\"\",\"hr1MaxRnHrmt\":\"\",\"sumRnDur\":\"21.75\",\"sumRn\":\"24.3\",\"maxInsWs\":\"11.1\",\"maxInsWsWd\":\"50\",\"maxInsWsHrmt\":\"0054\",\"maxWs\":\"6.7\",\"maxWsWd\":\"50\",\"maxWsHrmt\":\"0851\",\"avgWs\":\"4.7\",\"hr24SumRws\":\"4061\",\"maxWd\":\"50\",\"avgTd\":\"7.7\",\"minRhm\":\"66\",\"minRhmHrmt\":\"0006\",\"avgRhm\":\"88.4\",\"avgPv\":\"10.6\",\"avgPa\":\"1002.8\",\"maxPs\":\"1"
+  },
+  {
+   "path": "/AsosDalyInfoService/getWthrDataList",
+   "params": {
+    "pageNo": 1,
+    "numOfRows": 400,
+    "dataCd": "ASOS",
+    "dateCd": "DAY",
+    "startDt": "20261207",
+    "endDt": "20261212",
+    "stnIds": 159
+   },
+   "http": 200,
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"stnId\":\"159\",\"stnNm\":\"부산\",\"tm\":\"2026-12-07\",\"avgTa\":\"15.5\",\"minTa\":\"13.7\",\"minTaHrmt\":\"0133\",\"maxTa\":\"16.7\",\"maxTaHrmt\":\"1225\",\"mi10MaxRn\":\"\",\"mi10MaxRnHrmt\":\"\",\"hr1MaxRn\":\"\",\"hr1MaxRnHrmt\":\"\",\"sumRnDur\":\"19.8\",\"sumRn\":\"15.5\",\"maxInsWs\":\"10.3\",\"maxInsWsWd\":\"20\",\"maxInsWsHrmt\":\"2012\",\"maxWs\":\"5.6\",\"maxWsWd\":\"50\",\"maxWsHrmt\":\"1954\",\"avgWs\":\"2.8\",\"hr24SumRws\":\"2434\",\"maxWd\":\"70\",\"avgTd\":\"14.6\",\"minRhm\":\"90\",\"minRhmHrmt\":\"0001\",\"avgRhm\":\"95.1\",\"avgPv\":\"16.7\",\"avgPa\":\"1003.3\",\"maxPs\":"
+  },
+  {
+   "path": "/AsosDalyInfoService/getWthrDataList",
+   "params": {
+    "pageNo": 1,
+    "numOfRows": 400,
+    "dataCd": "ASOS",
+    "dateCd": "DAY",
+    "startDt": "20261207",
+    "endDt": "20261212",
+    "stnIds": 257
+   },
+   "http": 200,
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"stnId\":\"257\",\"stnNm\":\"양산시\",\"tm\":\"2026-12-07\",\"avgTa\":\"15.2\",\"minTa\":\"13.7\",\"minTaHrmt\":\"0059\",\"maxTa\":\"17.0\",\"maxTaHrmt\":\"1715\",\"mi10MaxRn\":\"\",\"mi10MaxRnHrmt\":\"\",\"hr1MaxRn\":\"\",\"hr1MaxRnHrmt\":\"\",\"sumRnDur\":\"\",\"sumRn\":\"18.8\",\"maxInsWs\":\"11.4\",\"maxInsWsWd\":\"50\",\"maxInsWsHrmt\":\"0148\",\"maxWs\":\"5.2\",\"maxWsWd\":\"50\",\"maxWsHrmt\":\"0932\",\"avgWs\":\"2.9\",\"hr24SumRws\":\"2518\",\"maxWd\":\"50\",\"avgTd\":\"14.6\",\"minRhm\":\"89\",\"minRhmHrmt\":\"1012\",\"avgRhm\":\"96.5\",\"avgPv\":\"16.6\",\"avgPa\":\"1011.5\",\"maxPs\":\"10"
+  }
+ ],
  "probe": [
   {
    "test": "단기예보 최신",
@@ -23,35 +59,38 @@
     "pageNo": 1,
     "numOfRows": 10,
     "base_date": "20261212",
-    "base_time": "1700",
+    "base_time": "2300",
     "nx": 60,
     "ny": 127
    },
-   "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getVilageFcst?pageNo=1&numOfRows=10&base_date=202"
+   "http": 200,
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"baseDate\":\"20261212\",\"baseTime\":\"2300\",\"category\":\"TMP\",\"fcstDate\":\"20261213\",\"fcstTime\":\"0000\",\"fcstValue\":\"2\",\"nx\":60,\"ny\":127},{\"baseDate\":\"20261212\",\"baseTime\":\"2300\",\"category\":\"U"
   },
   {
    "test": "단기예보 어제23시",
    "params": {
     "pageNo": 1,
     "numOfRows": 10,
-    "base_date": "20261211",
+    "base_date": "20261212",
     "base_time": "2300",
     "nx": 60,
     "ny": 127
    },
-   "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getVilageFcst?pageNo=1&numOfRows=10&base_date=202"
+   "http": 200,
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"baseDate\":\"20261212\",\"baseTime\":\"2300\",\"category\":\"TMP\",\"fcstDate\":\"20261213\",\"fcstTime\":\"0000\",\"fcstValue\":\"2\",\"nx\":60,\"ny\":127},{\"baseDate\":\"20261212\",\"baseTime\":\"2300\",\"category\":\"U"
   },
   {
    "test": "초단기실황",
    "params": {
     "pageNo": 1,
     "numOfRows": 10,
-    "base_date": "20261212",
-    "base_time": "1800",
+    "base_date": "20261213",
+    "base_time": "0100",
     "nx": 60,
     "ny": 127
    },
-   "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getUltraSrtNcst?pageNo=1&numOfRows=10&base_date=2"
+   "http": 200,
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"baseDate\":\"20261213\",\"baseTime\":\"0100\",\"category\":\"PTY\",\"nx\":60,\"ny\":127,\"obsrValue\":\"0\"},{\"baseDate\":\"20261213\",\"baseTime\":\"0100\",\"category\":\"REH\",\"nx\":60,\"ny\":127,\"obsrValue\":\"71\"},{"
   },
   {
    "test": "예보버전",
@@ -59,9 +98,10 @@
     "pageNo": 1,
     "numOfRows": 10,
     "ftype": "SHRT",
-    "basedatetime": "202612121700"
+    "basedatetime": "202612122300"
    },
-   "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getFcstVersion?pageNo=1&numOfRows=10&ftype=SHRT&b"
+   "http": 200,
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"filetype\":\"SHRT\",\"version\":\"20261212221038\"}]},\"pageNo\":1,\"numOfRows\":10,\"totalCount\":1}}}"
   },
   {
    "test": "중기기온 서울",
@@ -71,7 +111,8 @@
     "regId": "11B10101",
     "tmFc": "202612121800"
    },
-   "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/MidFcstInfoService/getMidTa?pageNo=1&numOfRows=10&regId=11B10101&tmFc=20261"
+   "http": 200,
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"regId\":\"11B10101\",\"taMin5\":3,\"taMin5Low\":2,\"taMin5High\":4,\"taMax5\":6,\"taMax5Low\":6,\"taMax5High\":8,\"taMin6\":-1,\"taMin6Low\":-2,\"taMin6High\":0,\"taMax6\":4,\"taMax6Low\":3,\"taMax6High\":5,\"taM"
   },
   {
    "test": "ASOS 서울 어제",
@@ -80,16 +121,17 @@
     "numOfRows": 10,
     "dataCd": "ASOS",
     "dateCd": "DAY",
-    "startDt": "20261211",
-    "endDt": "20261211",
+    "startDt": "20261212",
+    "endDt": "20261212",
     "stnIds": 108
    },
-   "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/AsosDalyInfoService/getWthrDataList?pageNo=1&numOfRows=10&dataCd=ASOS&dateC"
+   "http": 200,
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"03\",\"resultMsg\":\"NO_DATA\"}}}"
   }
  ],
  "calib": {
   "first_download": 0,
-  "daily_add": 0,
+  "daily_add": 61,
   "have_gsr": 61,
   "no_gsr": 32,
   "pending": 0,
@@ -97,9 +139,9 @@
  },
  "obs": {
   "stations": 87,
-  "rows_added": 0,
+  "rows_added": 2958,
   "fails": 0,
   "error": null
  },
- "finished": "2026-12-12T19:40+09:00"
+ "finished": "2026-12-13T02:06+09:00"
 }
