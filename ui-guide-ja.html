@@ -1,0 +1,1095 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>FARMILY-X 画面ガイドと操作体験</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-jp-dynamic-subset.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&display=swap" rel="stylesheet">
+<style>
+
+#fxm{position:fixed;inset:0;z-index:2147483000;background:rgba(10,14,20,.62);display:none;padding:24px;margin:0;border:0;width:auto;height:auto;max-width:none}
+#fxm.open{display:block}
+#fxm .fxm-panel{display:block;width:100%;height:100%;max-width:1280px;margin:0 auto;padding:0;overflow:auto;border-radius:16px;background:#f6f7f9;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+@media (max-width:640px){#fxm{padding:0}#fxm .fxm-panel{border-radius:0}}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:820px){}#fxg{display:block;background:var(--bg);color:var(--ink);font-family:"Pretendard JP Variable",system-ui,sans-serif;font-size:16px;line-height:1.6;text-align:left;letter-spacing:normal;word-break:auto-phrase;-webkit-font-smoothing:antialiased;border-radius:0}
+#fxg *,#fxg *::before,#fxg *::after{box-sizing:border-box}
+#fxg :where(*:not(svg, svg *)){margin:0;padding:0;border:0;background:transparent;width:auto;height:auto;min-width:0;min-height:0;max-width:none;max-height:none;float:none;outline:0;box-shadow:none;text-shadow:none;font-family:inherit;font-size:inherit;font-style:inherit;line-height:inherit;color:inherit;letter-spacing:inherit;text-transform:none;text-align:inherit;text-decoration:none;list-style:none;transform:none}
+#fxg *:not(.bubble)::before,#fxg *:not(.bubble)::after{content:none}
+#fxg b,#fxg strong{font-weight:700}
+#fxg p{margin:0 0 .8em}
+#fxg ul,#fxg ol{margin:8px 0;padding-left:22px;list-style:revert}
+#fxg li{display:list-item;list-style:inherit}
+#fxg a{text-decoration:none}
+#fxg input[type=checkbox]{width:14px;height:14px;-webkit-appearance:checkbox;appearance:auto}
+#fxg input[type=range]{-webkit-appearance:auto;appearance:auto}
+#fxg img{max-width:100%}
+#fxg button,#fxg input{font-family:inherit;margin:0;line-height:normal;text-transform:none;letter-spacing:normal;box-shadow:none;min-height:0;min-width:0;height:auto;width:auto}
+#fxg h1,#fxg h2,#fxg h3{font-family:inherit;color:inherit;letter-spacing:normal;font-weight:700;text-transform:none}
+#fxg p{font-family:inherit;color:inherit}
+#fxg ul,#fxg ol{list-style-position:outside}
+#fxg img{border:0;height:auto}
+#fxg section{scroll-margin-top:110px}
+#fxg{
+  --navy:#1e3047; --panel:#f1f1f1; --red:#e05442; --teal:#5fd0cc; --ok:#4bd865; --bad:#ff0000;
+  --ink:#1f2633; --muted:#5d6675; --line:#d9dde3; --bg:#f6f7f9; --card:#fff; --accent:#1f9d55;
+}
+
+
+
+
+
+#fxg a{color:inherit}
+#fxg img{max-width:100%;display:block}
+
+#fxg .topnav{background:var(--navy);color:#fff}
+#fxg .topnav .in{max-width:1200px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:18px;overflow-x:auto;white-space:nowrap}
+#fxg .brand{font-family:Montserrat,sans-serif;font-weight:800;font-size:20px;letter-spacing:.5px}
+#fxg .brand small{font-family:"Pretendard JP Variable";font-weight:500;font-size:12px;opacity:.7;margin-left:6px;letter-spacing:0}
+#fxg .topnav a{text-decoration:none;font-size:14px;opacity:.8}
+#fxg .topnav a:hover{opacity:1}
+#fxg .topnav .sp{flex:1}
+#fxg main{max-width:1200px;margin:0 auto;padding:0 16px 80px}
+#fxg section{padding-top:52px}
+#fxg h1{font-size:clamp(24px,3.4vw,38px);line-height:1.25;margin:36px 0 8px;white-space:nowrap}
+@media (max-width:640px){#fxg h1{white-space:normal}}
+#fxg h2{font-size:24px;margin:0 0 6px}
+#fxg h3{font-size:18px;margin:0 0 6px}
+#fxg .lead{color:var(--muted);max-width:780px;margin:0}
+#fxg .eyebrow{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em}
+#fxg .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+#fxg .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+#fxg .shot{border-radius:10px;border:1px solid var(--line);background:#fff}
+#fxg .figure-cap{font-size:13px;color:var(--muted);margin-top:8px}
+#fxg .kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:15px}
+#fxg .kv b{white-space:nowrap}
+#fxg .note{font-size:13px;color:var(--muted)}
+#fxg .callout{border-left:4px solid var(--accent);padding:10px 14px;background:color-mix(in srgb,var(--accent) 8%,transparent);border-radius:0 8px 8px 0;margin:12px 0}
+#fxg ol.steps{padding-left:20px;margin:8px 0}
+#fxg ol.steps li{margin:4px 0}
+#fxg .chip{display:inline-block;padding:1px 10px;border-radius:999px;font-weight:700;font-size:13px;color:#fff}
+#fxg .c-red{background:#e8322a}#fxg .c-blue{background:#2f4fe4}#fxg .c-yellow{background:#f2c230;color:#3a2d00}#fxg .c-green{background:#25b85c}
+#fxg .feature{display:grid;grid-template-columns:1.1fr 1fr;gap:20px;align-items:start}
+#fxg .feature > .examples{grid-row:2}
+#fxg .feature.no-img{grid-template-columns:1fr}
+@media (max-width:820px){#fxg .feature{grid-template-columns:1fr}#fxg .feature > .examples{grid-row:auto}}
+#fxg .num{display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;align-items:center;justify-content:center;font-size:14px;margin-right:8px;vertical-align:2px}
+#fxg .examples{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:14px;align-items:start}
+#fxg .examples figure{margin:0}
+#fxg .mode-switch{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px;margin-top:16px}
+#fxg .mode-switch button{border:0;background:transparent;color:var(--ink);font:700 15px "Pretendard JP Variable";padding:8px 20px;border-radius:999px;cursor:pointer}
+#fxg .mode-switch button.on{background:var(--navy);color:#fff}
+#fxg .nav-mode{margin:0;padding:3px;background:rgba(255,255,255,.12);border:0;flex:none}
+#fxg .nav-mode button{font:700 13px "Pretendard JP Variable";padding:4px 14px;color:#fff}
+#fxg .nav-mode button.on{background:#ccff47;color:#111}
+@media (max-width:640px){#fxg .brand small{display:none}#fxg .topnav .in{gap:10px}#fxg .nav-mode button{padding:4px 12px}}
+#fxg .guide[data-mode="s300"] [data-only="uv"]{display:none}
+#fxg .guide[data-mode="uv"] [data-only="s300"]{display:none}
+#fxg .tbl{width:100%;border-collapse:collapse;font-size:14px}
+#fxg .tbl th,#fxg .tbl td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+#fxg .tbl th{white-space:nowrap;color:var(--muted);font-weight:700}
+#fxg details.more{margin-top:10px}
+#fxg details.more summary{cursor:pointer;font-weight:700;font-size:14px}
+
+#fxg 
+.sim-layout{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:16px;margin-top:18px}
+@media (max-width:1050px){#fxg .sim-layout{grid-template-columns:1fr}}
+#fxg .screen-wrap{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+#fxg .screen{position:absolute;left:0;top:0;width:1280px;height:720px;transform-origin:0 0;font-family:"Pretendard JP Variable",sans-serif;color:#262b33;user-select:none}
+
+#fxg 
+.ui{width:100%;height:100%;background:var(--navy);padding:0 18px 16px;display:flex;flex-direction:column}
+#fxg .ui-top{height:86px;display:flex;align-items:center;position:relative}
+#fxg .tabs{display:flex;background:#fff;border-radius:999px;padding:3px;gap:2px}
+#fxg .tabs button{border:0;background:transparent;font:900 24px "Pretendard JP Variable";padding:2px 16px;border-radius:999px;color:#262b33;cursor:pointer}
+#fxg .tabs button.on{background:var(--red);color:#fff}
+#fxg .ui-logo{position:absolute;left:50%;top:6px;transform:translateX(-50%);text-align:center;color:#f1f1f1}
+#fxg .ui-logo .t{font-family:Montserrat,sans-serif;font-weight:800;font-size:58px;line-height:1.05;letter-spacing:-1px}
+#fxg .ui-logo .d{font-size:12px;font-weight:700;margin-top:2px}
+#fxg .ui-guide{margin-left:auto;display:flex;align-items:center;gap:8px;max-width:440px}
+#fxg .bubble{background:#fff;border-radius:16px;padding:8px 16px;font-weight:700;font-size:15px;position:relative;line-height:1.35}
+#fxg .bubble:after{content:"";position:absolute;right:-8px;top:50%;margin-top:-6px;border:6px solid transparent;border-left:8px solid #fff;border-right:0}
+#fxg .ui-body{position:relative;flex:1;overflow:hidden}
+#fxg .slider{display:flex;width:200%;height:100%;transition:transform .5s ease}
+#fxg .slider.run{transform:translateX(-50%)}
+#fxg .scr{width:50%;height:100%;display:flex;flex-direction:column}
+#fxg .upper{background:var(--panel);border-radius:12px;height:392px;padding:18px 24px;position:relative}
+#fxg .cols3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;height:100%}
+#fxg .col{display:flex;flex-direction:column;align-items:center;min-width:0}
+#fxg .ui-h{font-weight:900;font-size:24px;margin:0 0 10px}
+#fxg .rail-art{width:200px;height:84px}
+#fxg .dir-sw{position:relative;width:236px;height:48px;background:#262626;border-radius:24px;margin-top:6px;display:grid;grid-template-columns:1fr 1fr 1fr;cursor:pointer}
+#fxg .dir-sw button{border:0;background:transparent;color:#888;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:2;padding:0}
+#fxg .dir-sw button svg{width:22px;height:22px;opacity:.75}
+#fxg .dir-sw button.on svg{opacity:0}
+#fxg .dir-knob{position:absolute;top:-8px;width:64px;height:64px;border-radius:50%;background:var(--teal);border:4px solid #262626;transition:left .22s ease;display:flex;align-items:center;justify-content:center;z-index:3;pointer-events:none}
+#fxg .dir-knob svg{width:34px;height:34px}
+#fxg .q{font-weight:700;font-size:15px;margin-top:26px}
+#fxg .big-val{font-weight:900;font-size:38px;line-height:1.2;margin:2px 0}
+#fxg .inf{font-size:44px;line-height:1}
+#fxg input.rng{-webkit-appearance:none;appearance:none;width:220px;height:6px;border-radius:3px;background:#c4c8cc;outline:none;margin:10px 0 0;cursor:pointer}
+#fxg input.rng::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:var(--red);border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+#fxg input.rng::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--red);border:2px solid #fff}
+#fxg .box{width:100%;border:2px solid #d0d0d0;border-radius:10px;background:#f1f1f1;padding:8px 14px 12px;text-align:center;margin-bottom:12px}
+#fxg .box .lbl{font-weight:700;font-size:15px}
+#fxg .box input.rng{width:92%}
+#fxg .uvbox{padding:6px 12px 8px;margin-bottom:7px}
+#fxg .uvbox .lbl{font-size:14px}
+#fxg .uvbox .big-val{font-size:15px;display:inline;font-weight:900}
+#fxg .uv-speed{font-weight:900;font-size:16px}
+#fxg .uv-msg{font-size:11.5px;height:16px;line-height:16px;margin-bottom:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+#fxg .uvh-row{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;font-weight:700;margin-top:3px}
+#fxg .uvh-row label{display:flex;align-items:center;gap:6px;cursor:pointer}
+#fxg .uvh-row input[type=checkbox]{width:16px;height:16px}
+#fxg .mini-btn{border:1px solid #9aa3ad;background:#fff;border-radius:6px;padding:2px 10px;font:700 13px "Pretendard JP Variable";cursor:pointer;color:#262b33}
+#fxg .rocker{display:flex;align-items:center;gap:8px;margin-top:2px}
+#fxg .rocker button{width:200px;height:56px;border:2px solid #2d6f8c;border-radius:6px;display:grid;grid-template-columns:1fr 1fr;padding:0;cursor:pointer;overflow:hidden;background:#aee6f2}
+#fxg .rocker span{display:flex;align-items:center;justify-content:center;font:500 18px "Pretendard JP Variable";color:#2b5b74}
+#fxg .rocker button.on .o{background:#c9eff7}
+#fxg .rocker button.on .i{background:linear-gradient(90deg,#2f97be,#237fa3);color:#fff;font-weight:900}
+#fxg .rocker button:not(.on) .o{background:linear-gradient(90deg,#5eaecb,#79c6dc);color:#fff;font-weight:900}
+#fxg .rocker button:not(.on) .i{background:linear-gradient(90deg,#9ad9ea,#c5f0f7)}
+#fxg .led{width:6px;height:22px;border-radius:2px;background:#555}
+#fxg .rocker.lit .led{background:#3bea67;box-shadow:0 0 8px #3bea67}
+#fxg .rocker-cap{font-weight:700;font-size:16px;margin-top:6px}
+#fxg .lower{background:#fff;margin-top:12px;flex:1;border-radius:2px;display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:14px 16px}
+#fxg .stat-boxes{display:flex;justify-content:center;gap:14px}
+#fxg .stat-boxes > div{width:170px;text-align:center}
+#fxg .tag{background:var(--navy);color:#fff;font-weight:700;font-size:16px;text-align:center;border-radius:8px;padding:5px 0}
+#fxg .sv{font-weight:900;font-size:44px;line-height:1.3}
+#fxg .sv.small{font-size:26px;line-height:1.15;padding-top:8px}
+#fxg .sv .ms{display:block;font-size:13px;font-weight:400;color:#666}
+#fxg .runtime-note{font-size:12px;color:#999;text-align:center;margin-top:6px}
+#fxg .state-col{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+#fxg .job{font-weight:900;font-size:34px;color:var(--navy);line-height:1.25}
+#fxg .conn-row{display:flex;gap:26px;margin-top:14px;align-items:center;font-weight:700;font-size:14px;color:#555}
+#fxg .conn-item{display:flex;align-items:center;gap:8px}
+#fxg .conn-led{width:14px;height:14px;border-radius:50%;background:#3bea67;box-shadow:0 0 6px #3bea67}
+#fxg .conn-toggle{width:46px;height:24px;border-radius:12px;border:0;background:#c4c8cc;position:relative;cursor:pointer;padding:0}
+#fxg .conn-toggle span{position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:left .2s}
+#fxg .conn-toggle.on{background:#2f97be}
+#fxg .conn-toggle.on span{left:25px}
+#fxg .rsv{display:flex;flex-direction:column;align-items:center;gap:8px;padding-top:4px}
+#fxg .rsv .ui-h{font-size:28px}
+#fxg .rsv .lbl{font-size:22px;font-weight:500}
+#fxg .rsv-input{font:500 22px "Pretendard JP Variable";padding:8px 14px;width:300px;border:1px solid #bbb;border-radius:6px;background:#fff;color:#262b33}
+#fxg .rsv-btns{display:flex;gap:14px;margin-top:6px}
+#fxg .sch-btn{font:700 20px "Pretendard JP Variable";padding:8px 22px;border-radius:8px;border:0;background:var(--navy);color:#fff;cursor:pointer}
+#fxg .sch-btn.alt{background:#8a94a3}
+#fxg .rsv-msg{font-size:18px;text-align:center;min-height:52px;line-height:1.4;color:var(--navy);font-weight:700}
+#fxg .mgr-pw{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-size:18px;font-weight:700}
+#fxg .pw-input{font:500 18px "Pretendard JP Variable";padding:4px 8px;width:150px;border:1px solid #bbb;border-radius:6px;background:#fff}
+#fxg .pw-btn{font:700 15px "Pretendard JP Variable";padding:6px 14px;border:0;border-radius:6px;background:var(--navy);color:#fff;cursor:pointer}
+#fxg .pw-msg{font-size:12.5px;color:#af0909;min-height:18px;margin-bottom:4px}
+#fxg .mgr-card{background:#fff;border:2px solid #d0d0d0;border-radius:10px;padding:8px 10px;width:100%;text-align:center}
+#fxg .mgr-card .ttl{font-weight:900;font-size:18px;margin-bottom:4px}
+#fxg .mgr-btns{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+#fxg .mgr-btn{font:700 17px "Pretendard JP Variable";padding:8px 14px;border:0;border-radius:8px;background:var(--navy);color:#fff;cursor:pointer}
+#fxg .mgr-gap{height:14px}
+#fxg .st-table{border-collapse:collapse;margin:0 auto;font-weight:700;font-size:15px}
+#fxg .st-table td{padding:1px 6px;text-align:center}
+#fxg .st-table .ok{color:var(--ok)} #fxg .st-table .bad{color:var(--bad)}
+#fxg .uvh{display:flex;flex-direction:column;align-items:center;height:100%}
+#fxg .uvh .ui-h{font-size:26px;margin-bottom:8px}
+#fxg .uvh-card{background:#fff;border:2px solid #d0d0d0;border-radius:10px;padding:8px 24px;width:620px;text-align:center}
+#fxg .uvh-val{font-weight:900;font-size:34px}
+#fxg .uvh-card input.rng{width:100%}
+#fxg .uvh-scale{display:flex;justify-content:space-between;font-size:13px;color:#666;margin-top:4px}
+#fxg .preset-title{font-weight:900;font-size:17px;margin:10px 0 6px}
+#fxg .presets{display:grid;grid-template-columns:repeat(4,150px);gap:8px}
+#fxg .preset{font:700 16px "Pretendard JP Variable";padding:8px 0;border:2px solid #c9cdd2;border-radius:8px;background:#fff;color:#262b33;cursor:pointer}
+#fxg .preset.sel{border-color:var(--red);background:#fff2f0}
+#fxg .uvh-foot{display:flex;align-items:center;gap:10px;margin-top:12px;width:100%;justify-content:center}
+#fxg .uvh-msg{min-width:270px;text-align:center;font-size:14px;font-weight:700;color:#333}
+#fxg .uvh-msg.err{color:#d32f2f}
+#fxg .run-panel{background:var(--panel);border-radius:12px;height:100%;padding:16px 20px;display:flex;flex-direction:column;align-items:center}
+#fxg .run-title{font-weight:900;font-size:38px;line-height:1.2}
+#fxg .run-job{font-weight:900;font-size:36px;color:var(--navy);margin-top:8px}
+#fxg .run-ind{font-size:20px;font-weight:700;margin:2px 0 10px;color:#333}
+#fxg .run-cards{display:flex;gap:14px;width:100%;justify-content:center}
+#fxg .run-card{background:#fff;border-radius:15px;padding:14px 16px;flex:1;max-width:560px}
+#fxg .run-info div{font-size:17px;line-height:1.75}
+#fxg .run-note{font-size:13px;text-align:center;margin-top:10px;color:#555}
+#fxg .pop-ov{position:absolute;inset:0;background:rgba(0,0,0,.4);display:none;align-items:center;justify-content:center;z-index:30}
+#fxg .pop-ov.show{display:flex}
+#fxg .pop{background:#fff;border:2px solid #444;border-radius:15px;padding:20px 28px;text-align:center;min-width:420px;max-width:900px;box-shadow:0 5px 15px rgba(0,0,0,.3)}
+#fxg .pop .msg{font-size:28px;font-weight:700;line-height:1.45;margin-bottom:14px}
+#fxg .pop .ttl{font-size:26px;font-weight:900;margin-bottom:8px}
+#fxg .pop .codes{font-size:22px;line-height:1.9;color:#333;margin-bottom:12px}
+#fxg .pop-btn{font:700 20px "Pretendard JP Variable";padding:8px 34px;border:1px solid #444;border-radius:8px;background:#fff;cursor:pointer;color:#262b33}
+#fxg .countdown{position:absolute;inset:0;display:none;align-items:center;justify-content:center;pointer-events:none;z-index:25}
+#fxg .countdown.show{display:flex}
+#fxg .countdown div{background:rgba(30,48,71,.85);color:#fff;font-weight:900;font-size:120px;width:200px;height:200px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+#fxg .hot{position:absolute;border:3px solid #18c157;border-radius:10px;background:rgba(24,193,87,.08);z-index:20;pointer-events:none}
+#fxg .hot b{position:absolute;top:4px;left:4px;background:#18c157;color:#fff;font-size:16px;padding:2px 10px;border-radius:6px;white-space:nowrap}
+
+#fxg 
+.gh{margin-top:14px}
+#fxg .gh svg{width:100%;height:auto;display:block;background:var(--card);border:1px solid var(--line);border-radius:12px}
+#fxg .legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted);margin-top:6px}
+#fxg .panel h3{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#fxg .panel .row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:8px 0;font-size:14px}
+#fxg .panel .row input[type=range]{flex:1}
+#fxg .seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+#fxg .seg button{border:0;background:transparent;color:var(--ink);padding:4px 10px;font:500 13px "Pretendard JP Variable";cursor:pointer}
+#fxg .seg button.on{background:var(--navy);color:#fff}
+#fxg .fx-btn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:7px 12px;font:600 13px "Pretendard JP Variable";cursor:pointer}
+#fxg .fx-btn:hover{border-color:var(--muted)}
+#fxg .fx-btn.blue{background:#2f4fe4;border-color:#2f4fe4;color:#fff}
+#fxg .faults{display:grid;grid-template-columns:1fr 1fr;gap:2px 10px;font-size:13px}
+#fxg .faults label,#fxg .chk{display:flex;gap:6px;align-items:center;cursor:pointer;font-size:13px}
+#fxg .fx-select{font:500 13px "Pretendard JP Variable";padding:3px 6px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+#fxg hr.sep{border:0;border-top:1px solid var(--line);margin:12px 0}
+#fxg footer{max-width:1200px;margin:0 auto;padding:30px 16px 50px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+
+#fxg input.rng{width:220px}#fxg .box input.rng{width:100%}#fxg .panel .row input[type=range]{width:auto}#fxg .rocker button{width:200px;height:56px}#fxg .dir-knob{width:64px;height:64px}#fxg .topnav .in>*{flex:none}#fxg .topnav .sp{flex:1}
+#fxg .topnav{position:sticky;top:0;z-index:50}
+#fxg section{scroll-margin-top:64px}
+#fxg .fx-close{flex:none;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;font-size:18px;line-height:36px;text-align:center;cursor:pointer;margin-left:6px}
+#fxg .fx-close:hover{background:rgba(255,255,255,.25)}
+@media (max-width:640px){#fxg .topnav a{display:none}}
+#fxg .fx-close:focus-visible{outline:2px solid #ccff47;outline-offset:2px}
+html,body{margin:0;height:100%;background:transparent}
+#fxg :is(h1,h2,h3,p,li,td,th,span,b,button,summary,div){line-break:strict;overflow-wrap:anywhere}
+#fxg :is(h1,h2,h3){text-wrap:balance}#fxg :is(p,li,td){text-wrap:pretty}
+html.fj-zw #fxg :is(h1,h2,h3,p,li,td,th,span,b,button,summary,div){word-break:keep-all}</style>
+</head>
+<body>
+<div id="fxm" role="dialog" aria-modal="true" aria-label="FARMILY-X 画面ガイド" aria-hidden="true"><div class="fxm-panel"><div id="fxg">
+<nav class="topnav" aria-label="目次">
+  <div class="in">
+    <span class="brand">FARMILY-X <small>画面ガイド</small></span>
+    <div class="mode-switch nav-mode" role="tablist" aria-label="機種の選択">
+      <button class="on" data-mode="s300" role="tab" aria-selected="true">S300</button>
+      <button data-mode="uv" role="tab" aria-selected="false">UV</button>
+    </div>
+    <span class="sp"></span>
+    <a href="#fx-layout">画面構成</a>
+    <a href="#fx-features">機能</a>
+    <a href="#fx-reserve">予約</a>
+    <a href="#fx-running">作業中・警告</a>
+    <a href="#fx-manage">管理</a>
+    <a href="#fx-sim">操作体験</a>
+    <button class="fx-close" id="fx-close" type="button" aria-label="ガイドを閉じる">✕</button>
+  </div>
+</nav>
+<main class="guide" id="fx-guide" data-mode="s300">
+  <header>
+    <h1>FARMILY-X 画面ガイドと操作体験</h1>
+    <p class="lead">温室のレール上を自律走行するFARMILY-Xの、タッチ画面の使い方をご紹介します。機種を選ぶと、説明と操作体験の画面がその機種に合わせて切り替わります。操作体験は実際のロボットにはつながっていません。表示言語や画面は、実際の製品と異なる場合があります。</p>
+    <div class="mode-switch" role="tablist" aria-label="機種の選択">
+      <button class="on" data-mode="s300" role="tab" aria-selected="true">S300 · 薬液散布</button>
+      <button data-mode="uv" role="tab" aria-selected="false">UV · UV-C照射</button>
+    </div>
+  </header>
+
+  <section id="fx-layout">
+    <div class="eyebrow">01 · 画面構成</div>
+    <h2>メニューと基本画面</h2>
+    <p class="lead">画面左上のメニューで画面を切り替えます。基本画面では、上のグレーの部分で設定と操作を行い、下の白い部分でロボットの状態を確認します。</p>
+    <div class="grid2" style="margin-top:16px">
+      <div class="card">
+        <h3>上部メニュー</h3>
+        <div class="kv" style="margin-top:8px">
+          <b data-only="s300">防除</b><span data-only="s300">基本画面。移動方向・レール数・防除の設定、自動防除の開始、散布ポンプの手動運転</span>
+          <b data-only="uv">UV</b><span data-only="uv">基本画面。移動方向・レール数・UV照射の設定、UV自動照射の開始、UVの手動点灯</span>
+          <b>予約</b><span>日付と時刻を決めて自動運転を予約</span>
+          <b>管理</b><span>機体の状態確認、LiDARカバー、<span data-only="s300">ノズルの展開・収納</span><span data-only="uv">UVリフトの上げ下げ</span>、ジョイスティックの速度（管理者設定はパスワードが必要）</span>
+        </div>
+        <p class="note" style="margin-top:10px">右上の吹き出しに、FARMILYからのお知らせが表示されます。<span data-only="s300">薬液が不足すると「⚠️ 薬液が不足しています。」に変わります。</span></p>
+      </div>
+      <div class="card">
+        <h3>基本画面の下側（状態）</h3>
+        <div class="kv" style="margin-top:8px">
+          <b>バッテリー</b><span>残量% — <span style="color:#25b85c;font-weight:700">40%以上は緑</span> · <span style="color:#c9a400;font-weight:700">20〜39%は黄</span> · <span style="color:#e8322a;font-weight:700">20%未満は赤</span></span>
+          <b data-only="s300">薬液</b><span data-only="s300"><span style="color:#25b85c;font-weight:700">良好</span> または <span style="color:#e8322a;font-weight:700">要補充</span></span>
+          <b>ネットワーク</b><span>良好（100ms未満） · 普通 · 遅い · 不安定 · 切断</span>
+          <b>動作状態</b><span><span data-only="s300">自動運転 停止中 / ロボットの応答待ち… / 自動運転中 / 散布ポンプ 運転中</span><span data-only="uv">自動運転 停止中 / ロボットの応答待ち… / 自動運転中 / UV手動 点灯中</span> など</span>
+          <b data-only="s300">INTERNET · VPN</b><span data-only="s300">インターネット接続ランプ、遠隔サポート用のVPNスイッチ</span>
+        </div>
+        <p class="note" style="margin-top:10px" data-only="s300">※満充電で高負荷の連続運転をした場合、最大2時間30分使えます。</p>
+      </div>
+    </div>
+    <div class="callout">下の<a href="#fx-sim">操作体験</a>で<b>エリア名を表示</b>を押すと、画面の各部分の名前が表示されます。</div>
+  </section>
+
+  <section id="fx-features">
+    <div class="eyebrow">02 · 機能</div>
+    <h2>基本画面の使い方</h2>
+
+    <div class="card feature" style="margin-top:16px" id="fx-f1">
+      <div>
+        <h3><span class="num">1</span>移動方向とレール数の設定</h3>
+        <p><b>移動方向の設定</b>スイッチで、1本のレールを終えたあとに進む方向を選びます。</p>
+        <ul>
+          <li><b>左（↜）</b> · <b>右（↝）</b>：隣のレールへ移動しながら作業を続けます</li>
+          <li><b>直進（↥）</b>：レール数の設定に関係なく、今のレール1本だけで終了します</li>
+        </ul>
+        <p><b>何本のレールを移動しますか？</b>のスライダーで、作業するレール数を決めます。</p>
+        <ul>
+          <li>左端の<b>∞</b>：壁に当たるまで移動しながら作業を続けます</li>
+          <li>数字：設定した本数だけ移動しながら作業します（最大値は設置先の温室に合わせて設定します）</li>
+        </ul>
+      </div>
+      <figure style="margin:0"><img class="shot" src="data:image/png;base64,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" alt="移動方向とレール数の設定"></figure>
+      <div class="examples" style="grid-column:1/-1">
+        <figure><img class="shot" src="data:image/png;base64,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" alt="例1：右へ7本のレールを移動しながら作業"><figcaption class="figure-cap">例1）右へ7本のレールを作業</figcaption></figure>
+        <figure><img class="shot" src="data:image/png;base64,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" alt="例2：左へ壁まで移動しながら作業"><figcaption class="figure-cap">例2）左へ壁まで（∞）作業</figcaption></figure>
+        <figure><img class="shot" src="data:image/png;base64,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" alt="例3：レール1本だけ作業"><figcaption class="figure-cap">例3）レール1本だけ作業（直進）</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:16px" data-only="s300">
+      <h3><span class="num">2</span>防除の設定 — 移動速度とポンプ出力</h3>
+      <p>ロボットはレールの奥まで速く<b>進入</b>し、戻りながら（<b>退出</b>）ポンプを動かして散布します。</p>
+      <ul>
+        <li><b>レール上の移動速度</b>：1〜10段階。1段階の0.35 m/sから10段階の1.0 m/s（最大）まで、1段階ごとに約0.07 m/sずつ速くなります。</li>
+        <li><b>ポンプ出力レベル</b>：1〜10段階。数字が大きいほど強く噴射します。</li>
+      </ul>
+      <div class="callout">移動速度を<b>遅く</b>、ポンプ出力を<b>高く</b>するほど、同じ区間にまかれる薬液の量が多くなります。</div>
+    </div>
+
+    <div class="card" style="margin-top:16px" data-only="uv">
+      <h3><span class="num">2</span>UV照射の設定 — 照射量・距離・方向と高さ</h3>
+      <ol class="steps">
+        <li><b>目標照射量</b>（30〜180 J/m²）：作物に当てるUV-Cの量</li>
+        <li><b>UVランプと作物の距離</b>（25〜60 cm）</li>
+        <li><b>UV照射の方向と高さ</b>：<b>進入時</b>と<b>退出時</b>のうちUVを点灯する区間にチェックを入れ、それぞれのランプの高さを［設定］で決めます。</li>
+      </ol>
+      <p>1と2の値から<b>予想移動速度</b>（m/s）を自動で計算します。照射量が多いほど、距離が短いほど、ゆっくり移動します。</p>
+      <div class="callout">計算した速度がロボットの最大速度<b>1.00 m/s</b>を超えると赤い警告が表示され、設定は保存されず、自動照射を開始できません。その場合は<b>目標照射量を増やすか、距離を長く</b>してください。予想速度は目安で、実際の条件とは異なる場合があります。</div>
+      <h3 style="margin-top:14px">UVの高さ設定画面</h3>
+      <ul>
+        <li>スライダーで高さ（0〜122 cm）を決めるか、<b>高さプリセット</b>の1〜8番から選びます。</li>
+        <li><b>選んだ位置へ移動</b>：選んだプリセットの高さへUVリフトをすぐに動かします。</li>
+        <li><b>プリセットを保存</b>：選んだ番号に、今のスライダーの高さを保存します。</li>
+        <li><b>適用</b>：進入時・退出時の高さに反映して戻ります。<b>キャンセル</b>を押すと変更せずに戻ります。</li>
+      </ul>
+    </div>
+
+    <div class="grid2" style="margin-top:16px">
+      <div class="card">
+        <h3><span class="num">3</span><span data-only="s300">散布ポンプの手動運転</span><span data-only="uv">UVの手動点灯</span></h3>
+        <p data-only="s300">ポンプの状態を確認したいときに<b>散布ポンプ</b>のスイッチを入れると、ロボットは移動せず、<b>その場で</b>ポンプだけが動きます。充電中や薬液が不足しているときは動かず、お知らせが表示されます。</p>
+        <p data-only="uv"><b>UV手動点灯</b>のスイッチを入れると、ロボットは移動せず、<b>その場で</b>UVランプを点灯します。充電中は点灯しません。</p>
+        <p class="note">自動運転を始めると、手動運転は自動で切れます。</p>
+      </div>
+      <div class="card">
+        <h3><span class="num">4</span><span data-only="s300">自動防除の開始</span><span data-only="uv">UV自動照射の開始</span></h3>
+        <ol class="steps">
+          <li>作業を始めるレールの入口に機体を置きます。</li>
+          <li>移動方向・レール数・<span data-only="s300">速度・ポンプ出力</span><span data-only="uv">照射量・距離・高さ</span>を確認します。</li>
+          <li><b><span data-only="s300">自動防除を開始</span><span data-only="uv">UV自動照射を開始</span></b>のスイッチを入れます。動作状態が「ロボットの応答待ち…」に変わります。</li>
+          <li>約5秒後にロボットが出発し、<a href="#fx-running">作業中の画面</a>に切り替わります。</li>
+        </ol>
+        <p class="note">次の場合は開始せず、理由が表示されます：LiDAR・IMU・車輪の異常、充電中、LiDARの汚れ<span data-only="s300">、薬液不足</span><span data-only="uv">、予想速度1.00 m/s超過</span>。30秒以内にロボットが応答しないと「ロボットが始動しません。状態を確認してください。」と表示されます。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="fx-reserve">
+    <div class="eyebrow">03 · 予約</div>
+    <h2>予約運転</h2>
+    <div class="grid2" style="margin-top:14px">
+      <div class="card">
+        <h3>予約のしかた</h3>
+        <ol class="steps">
+          <li>上部メニューの<b>予約</b>を押します。</li>
+          <li><b>予約日</b>と<b>予約時刻</b>（24時間表示、例：05:30）を選びます。</li>
+          <li><b>予約する</b>を押すと「予約時刻を保存しました。時刻になると自動運転を開始します。」と表示されます。</li>
+          <li>予約時刻になると基本画面に切り替わり、その時点の設定で自動運転が始まります。</li>
+        </ol>
+        <p><b>予約を取り消す</b>を押すと「予約を取り消しました。」と表示されます。</p>
+        <p class="note">自動運転は、予約時刻の基本画面の設定（方向・レール数・<span data-only="s300">速度・ポンプ出力</span><span data-only="uv">UV設定</span>）で行います。</p>
+      </div>
+      <div class="card">
+        <h3>予約の保存・実行ができない場合</h3>
+        <table class="tbl">
+          <tr><th>過去の時刻</th><td>予約時刻は、現在より後の時刻だけ設定できます。</td></tr>
+          <tr><th>バッテリー</th><td>充電中、または残量が20%以下のときは保存できません。</td></tr>
+          <tr data-only="s300"><th>薬液</th><td>薬液が足りないときは保存できません。</td></tr>
+          <tr><th>ロボットの状態</th><td>LiDAR・IMU・MCU・車輪に問題があるときは保存できません。</td></tr>
+        </table>
+        <p class="note" style="margin-top:8px">予約時刻に上の条件に当てはまると、自動運転は行われず、「予約した自動運転を実行できませんでした。」と表示され、予約は消えます。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="fx-running">
+    <div class="eyebrow">04 · 作業中の画面と警告</div>
+    <h2>作業中の画面</h2>
+    <div class="grid2" style="margin-top:14px">
+      <div class="card">
+        <h3>表示される項目</h3>
+        <div class="kv" style="margin-top:6px">
+          <b>作業方向</b><span>← · ↑ · →</span>
+          <b>移動レール数</b><span>完了したレール / 設定したレール数（∞）、残り時間またはレール1本あたりの時間</span>
+          <b>平均移動時間</b><span>レール1本にかかった平均時間</span>
+          <b>移動速度</b><span><span data-only="s300">設定した移動速度（m/s）</span><span data-only="uv">予想移動速度（m/s）</span></span>
+          <b data-only="s300">ポンプレベル</b><span data-only="s300">設定したポンプ出力レベル</span>
+          <b data-only="uv">予想照射量</b><span data-only="uv">設定した目標照射量（J/m²）</span>
+          <b>機体の状態</b><span>車輪・IMU・LiDAR・MCU・バッテリーの状態表</span>
+        </div>
+        <p class="note" style="margin-top:8px">設定を変えるときは、自動運転を止めて基本画面で行います。画面上のスイッチを切ると自動運転が止まり、基本画面に戻ります。</p>
+      </div>
+      <div class="card" id="fx-warnings">
+        <h3>警告の色（作業中の画面の背景が点滅）</h3>
+        <table class="tbl" style="margin-top:6px">
+          <tr><td><span class="chip c-blue">青</span></td><td><b>障害物を検知</b> — 「自動運転中：障害物を検知」または「自動運転 終了：障害物を検知」</td></tr>
+          <tr><td><span class="chip c-yellow">黄</span></td><td><b>バッテリー<span data-only="s300">・薬液</span>不足</b>で終了 — バッテリー20%未満<span data-only="s300">、または薬液切れ</span></td></tr>
+          <tr><td><span class="chip c-red">赤</span></td><td><b>センサー異常</b>で終了 — LiDAR・IMU・車輪の異常</td></tr>
+          <tr><td><span class="chip c-green">緑</span></td><td><b>正常終了</b> — 「自動運転 終了」</td></tr>
+        </table>
+        <p class="note" style="margin-top:8px">正常に動いている間は、グレーの背景に「自動運転中」と表示されます。</p>
+      </div>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <h3>⚠️「レール走行を終了しました」と表示されたとき</h3>
+      <p>走行中に問題が起きて止まると、原因が表示されます。よくある原因と対処は次のとおりです。</p>
+      <table class="tbl">
+        <tr><th>障害物を検知（進入・退出・移動・位置合わせ）</th><td>レール上や通路の人・物をどけてから、もう一度開始します。</td></tr>
+        <tr data-only="s300"><th>薬液不足</th><td>薬液タンクを補充します。</td></tr>
+        <tr><th>バッテリー不足</th><td>充電してから、もう一度開始します。</td></tr>
+        <tr><th>IMUセンサーエラー · ロボットの角度異常</th><td>機体がレールに正しく乗っているか確認し、くり返す場合はお問い合わせください。</td></tr>
+        <tr><th>時間・距離の超過、レール認識の時間切れ</th><td>レールの状態と機体の位置を確認してから、もう一度開始します。</td></tr>
+        <tr data-only="s300"><th>折りたたみ式ノズルブームの動作エラー</th><td>ノズルブームのまわりに引っかかりがないか確認します。</td></tr>
+        <tr><th>設定したレール数に到達</th><td>設定したレールの作業がすべて終わりました。</td></tr>
+      </table>
+      <details class="more"><summary>すべてのエラーコードを見る</summary>
+        <table class="tbl" style="margin-top:6px">
+          <tr><th>0001</th><td>進入角度の計算エラー</td><th>0002</th><td>レール進入の時間超過</td></tr>
+          <tr><th>0009 · 0309 · 0409 · 0509</th><td>IMUセンサーエラー</td><th>0113</th><td>前進Odomエラー</td></tr>
+          <tr><th>0202</th><td>障害物を検知（後退）</td><th>0203</th><td>後退中に前方リミットを検知</td></tr>
+          <tr><th>0204</th><td>後退距離の超過</td><th>0213</th><td>後退Odomエラー</td></tr>
+          <tr><th>0210 · 0310</th><td>薬液不足</td><th>0301</th><td>退出の時間超過</td></tr>
+          <tr><th>0302</th><td>障害物を検知（退出）</td><th>0304</th><td>退出距離の超過</td></tr>
+          <tr><th>0305</th><td>レール認識の時間超過</td><th>0308 · 0408</th><td>自動レール移動が未設定</td></tr>
+          <tr><th>0311</th><td>バッテリー不足</td><th>0401</th><td>レール間移動の時間超過</td></tr>
+          <tr><th>0402</th><td>障害物を検知（移動）</td><th>0404</th><td>レール間移動の距離超過</td></tr>
+          <tr><th>0406</th><td>設定したレール数に到達</td><th>0407</th><td>折りたたみ式ノズルブームの動作エラー</td></tr>
+          <tr><th>0412</th><td>ロボットの角度異常</td><th>0501</th><td>位置合わせの時間超過</td></tr>
+          <tr><th>0502</th><td>レール内の障害物を検知（位置合わせ）</td><th></th><td></td></tr>
+        </table>
+      </details>
+      <div class="callout">問題が続く場合は、<b>hello@farmily.ai</b> までご連絡ください。</div>
+    </div>
+  </section>
+
+  <section id="fx-manage">
+    <div class="eyebrow">05 · 管理</div>
+    <h2>管理メニュー</h2>
+    <div class="grid2" style="margin-top:14px">
+      <div class="card">
+        <h3>機体の状態</h3>
+        <div class="kv" style="margin-top:6px">
+          <b>FL/FR/RL/RR-WH</b><span>車輪（駆動部） — 良好 / 異常</span>
+          <b>F-IMU · R-IMU</b><span>前後の姿勢センサー</span>
+          <b>F-Lidar · R-Lidar</b><span>前後のLiDAR（障害物の検知）</span>
+          <b>MCU</b><span>制御基板</span>
+          <b>BAT</b><span>動作 / 充電</span>
+          <b>きれい · 汚れ</b><span>前後のLiDAR窓の汚れ — 汚れていたら拭いてください</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>操作ボタン</h3>
+        <ul>
+          <li><b>LiDARカバーを開く / 閉じる</b></li>
+          <li data-only="s300"><b>ノズルを広げる / たたむ / 動きを止める</b></li>
+          <li data-only="uv"><b>UVリフトを上げる / 下げる / 止める</b>、現在の高さを表示</li>
+          <li><b>ジョイスティックの移動速度</b>：標準 · 速い · より速い</li>
+        </ul>
+        <p class="note">ジョイスティックで手動操作を始めると、<b>安全確認の画面</b>が表示されます。足の位置、まわりの人や障害物、ノズルブームの高さ、噴射の停止、床の状態を確認し、［安全を確認しました］を押すと操作できます。危険なときはジョイスティックから手を離し、非常停止ボタンを押してください。パスワードが必要な管理者設定は、許可された方だけがお使いください。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="fx-sim">
+    <div class="eyebrow">06 · 操作体験</div>
+    <h2>画面の操作体験</h2>
+    <p class="lead">実際の画面と同じ構成です。スイッチやスライダーを操作すると、下の温室の図でロボットが動きます。テストパネルでは、バッテリー・薬液・ネットワークの状態を変えられます。</p>
+    <div class="sim-layout">
+      <div>
+<div class="screen-wrap" id="fx-screenWrap">
+          <div class="screen" id="fx-screen">
+            <div class="ui">
+              <div class="ui-top">
+                <div class="tabs" id="fx-tabs" role="tablist" aria-label="メニュー"></div>
+                <div class="ui-logo"><div class="t">FARMILY-X</div><div class="d" id="fx-clock">-</div></div>
+                <div class="ui-guide">
+                  <div class="bubble" id="fx-bubble" aria-live="polite">こんにちは、FARMILYです。</div>
+                  <svg width="30" height="52" viewBox="0 0 30 52" aria-hidden="true"><rect x="5" y="2" width="20" height="6" rx="2" fill="#e2b94a"/><ellipse cx="15" cy="9" rx="13" ry="3" fill="#d8a93a"/><circle cx="15" cy="20" r="10" fill="#f0f0f0" stroke="#333"/><circle cx="11" cy="19" r="3" fill="#fff" stroke="#333"/><circle cx="19" cy="19" r="3" fill="#fff" stroke="#333"/><circle cx="11" cy="19" r="1.3"/><circle cx="19" cy="19" r="1.3"/><rect x="6" y="31" width="18" height="16" rx="3" fill="#7a8a9c"/><rect x="10" y="35" width="10" height="6" fill="#dfe6ee"/><rect x="5" y="47" width="20" height="4" rx="1" fill="#555"/></svg>
+                </div>
+              </div>
+              <div class="ui-body">
+                <div class="slider" id="fx-slider">
+                  <div class="scr">
+                    <div class="upper" id="fx-upper"></div>
+                    <div class="lower" id="fx-lower"></div>
+                  </div>
+                  <div class="scr">
+                    <div class="run-panel" id="fx-runPanel"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="pop-ov" id="fx-popOv"><div class="pop" id="fx-pop"></div></div>
+            <div class="countdown" id="fx-countdown"><div id="fx-cdNum">5</div></div>
+            <div id="fx-hots"></div>
+          </div>
+        </div>
+
+        
+        <div class="gh">
+          <svg id="fx-ghSvg" viewBox="0 0 900 330" role="img" aria-label="温室レールの平面図とロボットの位置"></svg>
+          <div class="legend">
+            <span>縦線 = レール（上端 = レールの奥）</span>
+            <span>下の横帯 = 通路（レールの入口）</span>
+            <span id="fx-legendSpray">● 青い点 = 散布中</span>
+            <span>✓ 緑のレール = 作業完了</span>
+          </div>
+        </div>
+      </div>
+      <aside class="card panel" aria-label="テストパネル">
+        <h3>テストパネル <button class="fx-btn" id="fx-btnHot" aria-pressed="false">エリア名を表示</button></h3>
+        <div class="row"><span>再生速度</span>
+          <span class="seg" id="fx-tsSeg"><button data-ts="1">×1</button><button data-ts="10" class="on">×10</button><button data-ts="30">×30</button></span>
+        </div>
+        <div class="row"><span>レールの本数</span><input type="range" id="fx-ghRails" min="4" max="12" value="8"><b id="fx-ghRailsV">8</b></div>
+        <div class="row"><span>開始レール</span><input type="range" id="fx-startRail" min="1" max="8" value="4"><b id="fx-startRailV">4</b></div>
+        <div class="row"><span>バッテリー</span><input type="range" id="fx-batSet" min="0" max="100" value="80"><b id="fx-batSetV">80%</b></div>
+        <div class="row" data-only="s300"><span>薬液タンク</span><input type="range" id="fx-tankSet" min="0" max="100" value="90"><b id="fx-tankSetV">90%</b></div>
+        <div class="row"><span>ネットワーク</span>
+          <select class="fx-select" id="fx-netSel"><option value="40">良好</option><option value="180">普通</option><option value="600">遅い</option><option value="1500">不安定</option><option value="-1">切断</option></select>
+        </div>
+        <label class="chk"><input type="checkbox" id="fx-chgChk"> 充電中</label>
+        <hr class="sep">
+        <div class="row" style="margin-top:0;flex-wrap:wrap">
+          <button class="fx-btn" id="fx-btnReset">すべてリセット</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer>
+  FARMILY-X 画面ガイド · お問い合わせ hello@farmily.ai<br>
+  操作体験は使い方をご紹介するためのもので、実際のロボットの制御とは関係ありません。
+</footer>
+</div></div></div>
+
+<script>
+(() => {
+'use strict';
+const IMG_URLS = {};
+const IMG_BASE = '';
+const IMG_B64 = {};
+if (!document.getElementById('fxg') || window.__fxgLoaded) return; window.__fxgLoaded = true;
+const CFG = {
+  RAIL_LEN: 40, FAST: 1.0, PATH_SPEED: 0.5, RAIL_GAP: 1.6,
+  S300_SPEED: lvl => Math.round((0.35 + (lvl - 1) * 0.65 / 9) * 100) / 100,
+  UV_MAX: 1.0, UV_SCALE: 0.8, UV_MAX_HEIGHT: 122,
+  UV_PRESETS: [0,20,40,60,70,80,100,120],
+  FLOW_LPM: lvl => 1 + lvl * 1.2, TANK_L: 300,
+  BAT_DRAIN: 0.02
+};
+const SENSORS = [
+  ['can','車輪(WH)'],['front_imu','F-IMU'],['rear_imu','R-IMU'],['front_lidar','F-Lidar'],
+  ['rear_lidar','R-Lidar'],['mcu','MCU'],['front_dirty','前方LiDARの汚れ'],['rear_dirty','後方LiDARの汚れ']
+];
+const ROOT = document.getElementById('fxg');
+const $ = id => document.getElementById('fx-' + id);
+const ROOTDOC = $('guide');
+const st = {
+  mode:'s300', tab:'main', running:false, waiting:false, started:false, auto:false, manual:false, phase:'idle',
+  dir:0, rails:0, maxRails:6, speed:1, power:1, dose:90, dist:40, uvEntry:true, uvExit:true, hEnter:5, hExit:10,
+  uvhTarget:null, uvhSel:null, uvhVal:0, presets:[...CFG.UV_PRESETS], liftH:5, joy:1, vpn:false,
+  faults:new Set(), obstacle:false, charging:false, battery:80, tank:90, net:40, ts:10,
+  ghRails:8, startRail:4, rail:4, y:0, x:0, target:null, done:new Set(), count:0, railTimes:[], railStart:0, simT:0,
+  stopReason:null, blink:false, rsv:null, rsvMsg:'', rsvDraft:null, jobOverride:null, uvBlocked:false
+};
+const pesticideOk = () => st.tank > 0;
+const sensorsOk = () => !['can','front_imu','rear_imu','front_lidar','rear_lidar','mcu'].some(k=>st.faults.has(k));
+
+
+const wrap = $('screenWrap'), screen = $('screen');
+const fit = () => { screen.style.transform = `scale(${wrap.clientWidth/1280})`; };
+new ResizeObserver(fit).observe(wrap); fit();
+const pad = n => String(n).padStart(2,'0');
+const tick = () => { const d=new Date(); $('clock').textContent = `${d.getFullYear()}年${d.getMonth()+1}月${d.getDate()}日 ${d.getHours()}時${d.getMinutes()}分${d.getSeconds()}秒`; checkRsv(); };
+setInterval(tick, 1000);
+
+
+const ICON = {
+  1:'<svg viewBox="0 0 24 24" fill="none" stroke="CLR" stroke-width="2.4" stroke-linecap="round"><path d="M4 9l2-4 3 3M6 6c2 8 5 8 7 4s4-5 7 2"/></svg>',
+  0:'<svg viewBox="0 0 24 24" fill="none" stroke="CLR" stroke-width="2.4" stroke-linecap="round"><path d="M12 20V4M8 8l4-4 4 4M8 20h8"/></svg>',
+  '-1':'<svg viewBox="0 0 24 24" fill="none" stroke="CLR" stroke-width="2.4" stroke-linecap="round"><path d="M20 9l-2-4-3 3M18 6c-2 8-5 8-7 4s-4-5-7 2"/></svg>'
+};
+const DIR_ARROW = {1:'←', 0:'↑', '-1':'→'};
+const railArt = '<svg class="rail-art" viewBox="0 0 200 84" aria-hidden="true" fill="none" stroke="#111" stroke-linecap="round"><path d="M8 6v14a6 6 0 0 0 6 6h34a6 6 0 0 0 6-6V6M74 6v14a6 6 0 0 0 6 6h34a6 6 0 0 0 6-6V6M140 6v14a6 6 0 0 0 6 6h34a6 6 0 0 0 6-6V6" stroke-width="6"/><path d="M30 40v34a4 4 0 0 0 4 4h58a4 4 0 0 0 4-4V34M104 34v40a4 4 0 0 0 4 4h58a4 4 0 0 0 4-4V40" stroke-width="2"/><path d="M26 44l4-6 4 6M166 44l4-6 4 6" stroke-width="2"/></svg>';
+const rocker = (act, on) => `<div class="rocker${on?' lit':''}"><button data-act="${act}" class="${on?'on':''}" role="switch" aria-checked="${on}"><span class="o">Ο</span><span class="i">Ι</span></button><div class="led"></div></div>`;
+const okSpan = (bad, okTxt, badTxt) => `<span class="${bad?'bad':'ok'}">${bad?badTxt:okTxt}</span>`;
+const robotSvg = '<svg width="58" height="118" viewBox="0 0 62 124" aria-hidden="true"><rect x="2" y="8" width="12" height="16" fill="#9aa64a"/><rect x="48" y="8" width="12" height="16" fill="#9aa64a"/><rect x="2" y="100" width="12" height="16" fill="#9aa64a"/><rect x="48" y="100" width="12" height="16" fill="#9aa64a"/><rect x="12" y="4" width="38" height="116" rx="3" fill="#e6e8ea" stroke="#555"/><rect x="16" y="12" width="30" height="16" fill="#dbe9ff" stroke="#555"/><rect x="18" y="32" width="26" height="70" fill="#d5d8dc"/><circle cx="31" cy="76" r="5" fill="#2233aa"/><rect x="16" y="104" width="30" height="10" fill="#555"/></svg>';
+const statusTable = () => {
+  const f = k => st.faults.has(k);
+  const ok = k => okSpan(f(k),'良好','異常');
+  return `<table class="st-table">
+    <tr><td colspan="5">${okSpan(f('front_dirty'),'きれい','汚れ')}</td></tr>
+    <tr><td>FL-WH</td><td>${ok('can')}</td><td rowspan="5">${robotSvg}</td><td>${ok('can')}</td><td>FR-WH</td></tr>
+    <tr><td>F-IMU</td><td>${ok('front_imu')}</td><td>${ok('front_lidar')}</td><td>F-Lidar</td></tr>
+    <tr><td>R-IMU</td><td>${ok('rear_imu')}</td><td>${ok('rear_lidar')}</td><td>R-Lidar</td></tr>
+    <tr><td>MCU</td><td>${ok('mcu')}</td><td>${okSpan(st.charging,'動作','充電')}</td><td>BAT</td></tr>
+    <tr><td>RL-WH</td><td>${ok('can')}</td><td>${ok('can')}</td><td>RR-WH</td></tr>
+    <tr><td colspan="5">${okSpan(f('rear_dirty'),'きれい','汚れ')}</td></tr></table>`;
+};
+
+
+const irr = (r, P, Lm) => { const a = Math.atan(Lm/(2*r)); return P/(2*Math.PI*Math.PI*Lm*r)*(2*a+Math.sin(2*a)); };
+const speedFromJ = (D, d) => {
+  if (!(D>0) || !(d>0)) return 0;
+  const P=25.5, Lm=1.2, n=8, yl=0.6, steps=2000, h=2*yl/steps;
+  const f = y => { const r=Math.sqrt(d*d+y*y); return irr(r,P,Lm)*d/r; };
+  let tot = f(-yl)+f(yl);
+  for (let i=1;i<steps;i++) tot += (i%2?4:2)*f(-yl+i*h);
+  return n*(h*tot/3)/D;
+};
+const uvSpeed = () => Number((speedFromJ(st.dose, st.dist/100)*CFG.UV_SCALE).toFixed(4));
+const uvOver = () => uvSpeed() > CFG.UV_MAX;
+const runSpeed = () => st.mode==='uv' ? Math.min(uvSpeed(), CFG.UV_MAX) : CFG.S300_SPEED(st.speed);
+const uvOverMsg = sp => `計算速度 ${sp.toFixed(4)} m/s は最大速度 1.00 m/s を超えています。照射量を増やすか距離を長くしてください。`;
+const updUv = () => {
+  const sp = uvSpeed(), over = uvOver(), u = $('upper');
+  const s = u.querySelector('.uv-speed span'), m = u.querySelector('.uv-msg');
+  if (s) { s.textContent = sp.toFixed(4); s.style.color = over ? '#d32f2f' : ''; }
+  if (m) { m.textContent = over ? uvOverMsg(sp) : 'この数値は目安で、実際の条件とは異なる場合があります。'; m.title = over ? m.textContent : ''; m.style.color = over ? '#d32f2f' : '#333'; }
+};
+
+
+const TABS = () => [[st.mode==='uv'?'UV':'防除','main'],['予約','rsv']];
+const renderTabs = () => {
+  const cur = st.tab==='uvh' ? 'main' : st.tab;
+  $('tabs').innerHTML = TABS().map(([n,k]) => `<button data-tab="${k}" class="${cur===k?'on':''}" role="tab" aria-selected="${cur===k}">${n}</button>`).join('');
+};
+$('tabs').addEventListener('click', e => {
+  const b = e.target.closest('[data-tab]'); if (!b) return;
+  if (st.started || st.waiting) return;
+  st.tab = b.dataset.tab; if (st.tab==='rsv') st.rsvMsg=''; renderAll();
+});
+
+
+const dirBlock = () => {
+  const idx = {1:0, 0:1, '-1':2}[st.dir];
+  return `<div class="col"><div class="ui-h">移動方向の設定</div>${railArt}
+    <div class="dir-sw">${[1,0,-1].map(d=>`<button data-dir="${d}" class="${st.dir===d?'on':''}" aria-label="${{1:'左',0:'直進','-1':'右'}[d]}">${ICON[d].replace('CLR','#bbb')}</button>`).join('')}
+    <div class="dir-knob" style="left:${idx*78.67+39.33-32}px">${ICON[st.dir].replace('CLR','#111')}</div></div>
+    <div class="q">何本のレールを移動しますか？</div>
+    <div class="big-val">${st.rails===0?'<span class="inf">∞</span>':st.rails}</div>
+    <input class="rng" type="range" data-key="rails" min="0" max="${st.maxRails}" step="1" value="${st.rails}" aria-label="移動するレール数"></div>`;
+};
+const renderUpper = () => {
+  const u = $('upper');
+  if (st.tab==='main' && st.mode==='s300') {
+    u.innerHTML = `<div class="cols3">${dirBlock()}
+      <div class="col"><div class="ui-h">防除の設定</div>
+        <div class="box"><div class="lbl">レール上の移動速度</div><div class="big-val">${st.speed}</div><input class="rng" type="range" data-key="speed" min="1" max="10" step="1" value="${st.speed}" aria-label="レール上の移動速度"></div>
+        <div class="box"><div class="lbl">ポンプ出力レベル</div><div class="big-val">${st.power}</div><input class="rng" type="range" data-key="power" min="1" max="10" step="1" value="${st.power}" aria-label="ポンプ出力レベル"></div></div>
+      <div class="col" style="justify-content:center"><div class="ui-h">自動防除を開始</div>${rocker('auto', st.auto)}<div class="rocker-cap">5秒後に自動運転を開始</div>
+        <div class="ui-h" style="margin-top:34px">散布ポンプ</div>${rocker('manual', st.manual)}<div class="rocker-cap">その場でポンプを運転</div></div></div>`;
+  } else if (st.tab==='main' && st.mode==='uv') {
+    u.innerHTML = `<div class="cols3">${dirBlock()}
+      <div class="col"><div class="ui-h" style="margin-bottom:2px">UV照射の設定</div>
+        <div class="uv-speed">予想移動速度 : <span></span> m/s</div>
+        <div class="uv-msg"></div>
+        <div class="box uvbox"><div class="lbl">1. 目標照射量 : <span class="big-val">${st.dose}</span> J/m²</div><input class="rng" type="range" data-key="dose" min="30" max="180" step="1" value="${st.dose}" aria-label="目標照射量"></div>
+        <div class="box uvbox"><div class="lbl">2. UVランプと作物の距離 : <span class="big-val">${st.dist}</span> cm</div><input class="rng" type="range" data-key="dist" min="25" max="60" step="1" value="${st.dist}" aria-label="UVランプと作物の距離"></div>
+        <div class="box uvbox"><div class="lbl">3. UV照射の方向と高さ</div>
+          <div class="uvh-row"><label><input type="checkbox" data-key="uvEntry" ${st.uvEntry?'checked':''}> 進入時</label><span>${st.hEnter} cm</span><button class="mini-btn" data-act="uvh" data-target="enter">設定</button></div>
+          <div class="uvh-row"><label><input type="checkbox" data-key="uvExit" ${st.uvExit?'checked':''}> 退出時</label><span>${st.hExit} cm</span><button class="mini-btn" data-act="uvh" data-target="escape">設定</button></div></div></div>
+      <div class="col" style="justify-content:center"><div class="ui-h">UV自動照射を開始</div>${rocker('auto', st.auto)}<div class="rocker-cap">5秒後に自動運転を開始</div>
+        <div class="ui-h" style="margin-top:34px">UV手動点灯</div>${rocker('manual', st.manual)}<div class="rocker-cap">その場でUVを点灯</div></div></div>`;
+    updUv();
+  } else if (st.tab==='uvh') {
+    u.innerHTML = `<div class="uvh"><div class="ui-h">${st.uvhTarget==='enter'?'進入時':'退出時'} UVの高さ設定</div>
+      <div class="uvh-card"><div class="uvh-val">${st.uvhVal} cm</div><input class="rng" type="range" data-key="uvhVal" min="0" max="${CFG.UV_MAX_HEIGHT}" step="1" value="${st.uvhVal}" aria-label="UVの高さ"><div class="uvh-scale"><span>0 cm</span><span>${CFG.UV_MAX_HEIGHT} cm</span></div></div>
+      <div class="preset-title">高さプリセット</div>
+      <div class="presets">${st.presets.map((h,i)=>`<button class="preset${st.uvhSel===i?' sel':''}" data-act="preset" data-i="${i}">${i+1}番：${h}cm</button>`).join('')}</div>
+      <div class="uvh-foot"><button class="sch-btn alt" data-act="uvhCancel">キャンセル</button><div class="uvh-msg"></div>
+        <button class="sch-btn" data-act="uvhMove">選んだ位置へ移動</button><button class="sch-btn" data-act="uvhSave">プリセットを保存</button><button class="sch-btn" data-act="uvhApply" style="background:var(--red)">適用</button></div></div>`;
+  } else if (st.tab==='rsv') {
+    const t = new Date(Date.now() + 3600e3);
+    const dd = `${t.getFullYear()}-${pad(t.getMonth()+1)}-${pad(t.getDate())}`, tt = `${pad(t.getHours())}:${pad(t.getMinutes())}`;
+    u.innerHTML = `<div class="rsv"><div class="ui-h">予約運転の設定</div>
+      <div class="lbl">予約日</div><input class="rsv-input" type="text" value="${dd.replace(/-/g,'/')}" disabled aria-label="予約日">
+      <div class="lbl">予約時刻</div><input class="rsv-input" type="text" value="${tt}" disabled aria-label="予約時刻">
+      <div class="rsv-btns"><button class="sch-btn alt" data-act="rsvCancel">予約を取り消す</button><button class="sch-btn" data-act="rsvSet">予約する</button></div>
+      <div class="rsv-msg">${st.rsvMsg || '<span style="font-size:15px;color:#666;font-weight:500">操作体験では［予約する］を押すと、予約時刻になったものとしてすぐに自動運転を始めます。</span>'}</div></div>`;
+  } else if (st.tab==='mgr') {
+    u.innerHTML = `<div class="cols3">
+      <div class="col"><div class="mgr-pw">パスワードを入力 <input class="pw-input" type="password" aria-label="管理者パスワード"><button class="pw-btn" data-act="pw">OK</button></div><div class="pw-msg"></div>
+        <div class="mgr-card"><div class="ttl">機体の状態</div>${statusTable()}</div></div>
+      <div class="col" style="justify-content:center"><div class="mgr-card"><div class="mgr-btns"><button class="mgr-btn" data-act="mgrMsg" data-msg="LiDARカバーを開く">LiDARカバーを開く</button><button class="mgr-btn" data-act="mgrMsg" data-msg="LiDARカバーを閉じる">LiDARカバーを閉じる</button></div></div>
+        <div class="mgr-gap"></div>
+        <div class="mgr-card">${st.mode==='s300'
+          ? `<div class="mgr-btns"><button class="mgr-btn" data-act="mgrMsg" data-msg="ノズルを広げる">ノズルを広げる</button><button class="mgr-btn" data-act="mgrMsg" data-msg="ノズルをたたむ">ノズルをたたむ</button></div><div class="mgr-gap"></div><button class="mgr-btn" data-act="mgrMsg" data-msg="ノズルを止める">ノズルを止める</button>`
+          : `<div class="mgr-btns"><button class="mgr-btn" data-act="lift" data-d="1">上げる</button><button class="mgr-btn" data-act="lift" data-d="-1">下げる</button><button class="mgr-btn" data-act="lift" data-d="0">止める</button></div><div class="lift-h" style="margin-top:8px;font-weight:700;font-size:17px">現在の高さ : ${st.liftH} cm</div>`}</div></div>
+      <div class="col" style="justify-content:center"><div class="ui-h" style="font-size:20px">ジョイスティックの移動速度</div><div class="big-val">${{1:'標準',2:'速い',3:'より速い'}[st.joy]}</div><input class="rng" type="range" data-key="joy" min="1" max="3" step="1" value="${st.joy}" aria-label="ジョイスティックの移動速度"></div></div>`;
+  }
+};
+
+
+const batColor = () => st.battery>=40 ? 'var(--ok)' : st.battery>=20 ? '#e6be00' : 'var(--bad)';
+const NET = () => st.net<0 ? ['切断','#FF0000'] : st.net<100 ? ['良好','#4BD865'] : st.net<300 ? ['普通','#e6be00'] : st.net<1000 ? ['遅い','#FF8C00'] : ['不安定','#FF0000'];
+const jobText = () => {
+  if (st.waiting) return 'ロボットの応答待ち…';
+  if (st.running) return '自動運転中';
+  if (st.manual) return st.mode==='uv' ? 'UV手動 点灯中' : '散布ポンプ 運転中';
+  return st.jobOverride || '自動運転 停止中';
+};
+const renderLower = () => {
+  const [nl, nc] = NET();
+  const boxes = `<div class="stat-boxes">
+    <div><div class="tag">バッテリー</div><div class="sv" style="color:${batColor()}">${Math.round(st.battery)}<span style="color:#262b33">%</span></div></div>
+    ${st.mode==='s300'?`<div><div class="tag">薬液</div><div class="sv small" style="color:${pesticideOk()?'var(--ok)':'var(--bad)'}">${pesticideOk()?'良好':'要補充'}</div></div>`:''}
+    <div><div class="tag">ネットワーク</div><div class="sv small" style="color:${nc}">${nl}${st.net>=0?`<span class="ms">${st.net}ms</span>`:''}</div></div></div>`;
+  const job = st.uvBlocked ? `<div class="job" style="font-size:20px">移動速度が最大1.00 m/sを超えるため、自動照射を開始できません。</div>` : `<div class="job">${jobText()}</div>`;
+  $('lower').innerHTML = `<div>${boxes}${st.mode==='s300'?'<div class="runtime-note">※満充電・高負荷の連続運転で最大2時間30分使用可能</div>':''}</div>
+    <div class="state-col">${job}${st.mode==='s300'?`<div class="conn-row"><div class="conn-item">INTERNET <span class="conn-led" style="${st.net<0?'background:#999;box-shadow:none':''}"></span></div><div class="conn-item">VPN <button class="conn-toggle${st.vpn?' on':''}" data-act="vpn" aria-label="VPN" aria-pressed="${st.vpn}"><span></span></button></div></div>`:''}</div>`;
+};
+
+
+const STATUS = {
+  running:['自動運転中','#f1f1f1'], running_obstacle:['自動運転中：障害物を検知','#0000ff'],
+  stopped_supply:['自動運転 終了：バッテリー・薬液不足','#ffff00'],
+  stopped_sensor:['自動運転 終了：センサー異常','#ff0000'], finished:['自動運転 終了','#00ff00']
+};
+const fmtMS = sec => { sec = Math.max(0, Math.round(sec)); return `${Math.floor(sec/60)}分${sec%60}秒`; };
+const statusKey = () => st.running ? (st.obstacle ? 'running_obstacle' : 'running') : (st.stopReason || 'finished');
+const renderRun = () => {
+  const key = statusKey(), [txt, col] = STATUS[key];
+  const avg = st.railTimes.length ? st.railTimes.reduce((a,b)=>a+b,0)/st.railTimes.length : 0;
+  const maxTxt = st.dir===0 ? 1 : (st.rails===0 ? '∞' : st.rails);
+  let remain = '（残り時間を計算中…）';
+  if (!st.running) remain = '（完了）';
+  else if (avg) remain = maxTxt==='∞' ? `（${fmtMS(avg)}/本）` : `（約${fmtMS(avg*Math.max(0, maxTxt - st.count))}後に終了）`;
+  const spd = st.mode==='uv' ? `${uvSpeed().toFixed(4)} m/s` : `${CFG.S300_SPEED(st.speed).toFixed(2)} m/s`;
+  $('runPanel').style.background = (st.blink && col!=='#f1f1f1') ? col : '#f1f1f1';
+  $('runPanel').innerHTML = `<div class="run-title">${st.mode==='uv'?'UV自動照射':'自動防除を開始'}</div>
+    <div style="margin-top:8px">${rocker('run', true)}</div>
+    <div class="run-job">${st.running?'自動運転中':'自動運転 停止中'}</div>
+    <div class="run-ind">${txt}</div>
+    <div class="run-cards"><div class="run-card"><div class="run-info">
+      <div>※作業方向 : ${DIR_ARROW[st.dir]}</div>
+      <div>※移動レール数 : ${st.count}/${maxTxt} <span style="margin-left:10px">${remain}</span></div>
+      <div>※レール1本の平均時間 : ${avg?fmtMS(avg):'-'}</div>
+      <div>※移動速度 : ${spd}</div>
+      <div>${st.mode==='uv'?`※ 予想照射量 : ${st.dose} J/m²`:`※ ポンプレベル : ${st.power}`}</div></div>
+      <div class="run-note">設定を変えるときは、自動運転を止めて基本画面で行います。</div></div>
+      <div class="run-card" style="display:flex;align-items:center;justify-content:center">${statusTable()}</div></div>`;
+};
+
+
+const renderBubble = () => { $('bubble').textContent = (st.mode==='s300' && !pesticideOk()) ? '⚠️ 薬液が不足しています。' : 'こんにちは、FARMILYです。'; };
+const popup = html => { $('pop').innerHTML = html + '<div><button class="pop-btn" data-act="popClose">OK</button></div>'; $('popOv').classList.add('show'); };
+const popMsg = lines => popup(`<div class="msg">${lines.join('<br>')}</div>`);
+const popErr = codes => popup(`<div class="ttl">⚠️ レール走行を終了しました</div><div class="codes">${codes.join('<br>')}</div>`);
+
+
+const renderAll = () => { renderTabs(); renderUpper(); renderLower(); renderRun(); renderBubble(); $('slider').classList.toggle('run', st.started); renderHots(); };
+
+
+$('upper').addEventListener('input', e => {
+  const k = e.target.dataset.key; if (!k) return;
+  if (['rails','speed','power','dose','dist','joy','uvhVal'].includes(k)) {
+    st[k] = +e.target.value;
+    const val = e.target.parentElement.querySelector('.big-val, .uvh-val');
+    if (k==='rails') val.innerHTML = st.rails===0 ? '<span class="inf">∞</span>' : st.rails;
+    else if (k==='joy') val.textContent = {1:'標準',2:'速い',3:'より速い'}[st.joy];
+    else if (k==='uvhVal') val.textContent = st.uvhVal + ' cm';
+    else if (val) val.textContent = st[k];
+    if (k==='dose' || k==='dist') { if (st.uvBlocked) { st.uvBlocked=false; renderLower(); } updUv(); }
+  } else if (k==='rsvDate' || k==='rsvTime') {
+    st.rsvDraft = st.rsvDraft || {}; st.rsvDraft[k==='rsvDate'?'date':'time'] = e.target.value;
+  }
+});
+$('upper').addEventListener('change', e => {
+  const k = e.target.dataset.key;
+  if (k==='uvEntry' || k==='uvExit') st[k] = e.target.checked;
+});
+const uvhMsg = (txt, err) => { const m = $('upper').querySelector('.uvh-msg'); if (m) { m.className = 'uvh-msg' + (err ? ' err' : ''); m.textContent = txt; } };
+screen.addEventListener('click', e => {
+  const t = e.target.closest('[data-act],[data-dir]'); if (!t) return;
+  if (t.dataset.dir !== undefined && !t.dataset.act) { if (st.started||st.waiting) return; st.dir = +t.dataset.dir; renderUpper(); return; }
+  const a = t.dataset.act;
+  if (a==='auto') toggleAuto();
+  else if (a==='manual') toggleManual();
+  else if (a==='run') cancelAuto();
+  else if (a==='popClose') $('popOv').classList.remove('show');
+  else if (a==='vpn') { st.vpn=!st.vpn; renderLower(); }
+  else if (a==='uvh') { st.uvhTarget=t.dataset.target; st.uvhVal = st.uvhTarget==='enter'?st.hEnter:st.hExit; st.uvhSel=null; st.tab='uvh'; renderAll(); }
+  else if (a==='preset') { st.uvhSel=+t.dataset.i; st.uvhVal=st.presets[st.uvhSel]; renderUpper(); }
+  else if (a==='uvhCancel') { st.tab='main'; renderAll(); }
+  else if (a==='uvhMove') { if (st.uvhSel===null) uvhMsg('移動先のプリセットを先に選んでください。', true); else { st.liftH=st.presets[st.uvhSel]; uvhMsg(`${st.uvhSel+1}番のプリセット（${st.liftH}cm）へ移動します。`); } }
+  else if (a==='uvhSave') { if (st.uvhSel===null) uvhMsg('保存先のプリセットを先に選んでください。', true); else { const i=st.uvhSel; st.presets[i]=st.uvhVal; renderUpper(); uvhMsg(`${i+1}番のプリセットを保存しました。`); } }
+  else if (a==='uvhApply') { if (st.uvhTarget==='enter') st.hEnter=st.uvhVal; else st.hExit=st.uvhVal; st.tab='main'; renderAll(); }
+  else if (a==='rsvSet') setRsv();
+  else if (a==='rsvCancel') { clearTimeout(rsvTimer); st.rsv=null; st.rsvMsg='予約を取り消しました。'; renderUpper(); }
+  else if (a==='pw') { const m=$('upper').querySelector('.pw-msg'); if (m) m.textContent = '操作体験では管理者設定を開けません。'; }
+  else if (a==='mgrMsg') { $('bubble').textContent = `（体験）「${t.dataset.msg}」を送信しました。`; }
+  else if (a==='lift') {
+    const d=+t.dataset.d; clearInterval(st._lift);
+    if (d) st._lift=setInterval(()=>{ st.liftH=Math.max(0,Math.min(CFG.UV_MAX_HEIGHT, st.liftH+d*2)); const el=$('upper').querySelector('.lift-h'); if (el) el.textContent=`現在の高さ : ${st.liftH} cm`; if(st.liftH<=0||st.liftH>=CFG.UV_MAX_HEIGHT) clearInterval(st._lift); },150);
+  }
+});
+
+
+const faultMsgs = () => {
+  const r = [];
+  if (st.faults.has('front_lidar')) r.push('⚠️ 前方LiDARに問題があります。');
+  if (st.faults.has('front_imu')) r.push('⚠️ 前方IMUに問題があります。');
+  if (st.faults.has('rear_lidar')) r.push('⚠️ 後方LiDARに問題があります。');
+  if (st.faults.has('rear_imu')) r.push('⚠️ 後方IMUに問題があります。');
+  if (st.faults.has('can')) r.push('⚠️ 車輪に問題があります。');
+  return r;
+};
+const startBlockReasons = () => {
+  const r = faultMsgs();
+  if (st.charging) r.push('充電中');
+  if (st.mode==='s300' && !pesticideOk()) r.push('薬液の補充が必要です');
+  if (st.faults.has('front_dirty')) r.push('⚠️ 前方LiDARが汚れています。');
+  if (st.faults.has('rear_dirty')) r.push('⚠️ 後方LiDARが汚れています。');
+  return r;
+};
+const toggleManual = () => {
+  if (!st.manual) {
+    if (st.charging || (st.mode==='s300' && !pesticideOk())) {
+      const r = [st.mode==='uv'?'⚠UV手動点灯 停止':'⚠散布ポンプ 停止']; if (st.charging) r.push('充電中'); if (st.mode==='s300' && !pesticideOk()) r.push('薬液の補充が必要です');
+      popMsg(r); return;
+    }
+    st.manual = true; st.jobOverride=null;
+  } else { st.manual = false; st.jobOverride = st.mode==='uv' ? 'UV手動点灯 停止中' : '散布ポンプ 停止中'; }
+  renderUpper(); renderLower();
+};
+let cdTimer = null;
+const toggleAuto = () => {
+  if (st.auto) { cancelAuto(); return; }
+  if (st.mode==='uv' && uvOver()) { st.uvBlocked = true; renderLower(); return; }
+  const r = startBlockReasons();
+  if (r.length || st.faults.has('mcu')) { popMsg(['⚠️自動運転を停止しました'].concat(r)); st.jobOverride=null; renderLower(); return; }
+  st.manual = false; st.auto = true; st.waiting = true; st.jobOverride=null; st.uvBlocked=false;
+  renderUpper(); renderLower();
+  let n = 5; $('cdNum').textContent = n; $('countdown').classList.add('show');
+  clearInterval(cdTimer);
+  cdTimer = setInterval(() => { n--; $('cdNum').textContent = n; if (n<=0) { clearInterval(cdTimer); $('countdown').classList.remove('show'); beginRun(); } }, 1000);
+};
+const cancelAuto = () => { clearInterval(cdTimer); $('countdown').classList.remove('show'); st.auto=false; st.waiting=false; st.running=false; st.started=false; st.phase='idle'; st.y=0; st.jobOverride=null; renderAll(); };
+const beginRun = () => {
+  st.waiting=false; st.running=true; st.started=true; st.stopReason=null; st.done.clear(); st.count=0; st.railTimes=[];
+  st.rail=st.startRail; st.x=railX(st.rail); st.y=0; st.phase='enter'; st.railStart=st.simT; renderAll();
+};
+const halt = (reason, codes, msgs) => {
+  st.running=false; st.phase='stopped'; st.stopReason=reason; renderAll();
+  if (codes && codes.length) popErr(codes); else if (msgs && msgs.length) popMsg(msgs);
+};
+const finish = () => { st.running=false; st.phase='done'; st.stopReason='finished'; st.y=0; renderAll(); };
+const nextRail = () => {
+  st.count++; st.done.add(st.rail); st.railTimes.push(st.simT - st.railStart);
+  if (st.dir===0) return finish();
+  if (st.rails && st.count >= st.rails) return finish();
+  const nx = st.rail + (st.dir===-1 ? 1 : -1);
+  if (nx < 1 || nx > st.ghRails) return finish();
+  st.target = nx; st.phase='shift';
+};
+
+
+const rsvBlock = forRun => {
+  const tail = forRun ? '予約した自動運転を実行できませんでした。' : '予約時刻を保存できません。';
+  if (st.charging || st.battery <= 20) return '充電中、またはバッテリーが20%以下です。<br>' + tail;
+  if (st.mode==='s300' && !pesticideOk()) return '薬液が足りません。<br>' + tail;
+  if (!sensorsOk()) return 'ロボットの状態に問題があります。<br>' + tail;
+  return '';
+};
+let rsvTimer = null;
+const setRsv = () => {
+  if (st.rsv) return;
+  const b = rsvBlock(false); if (b) { st.rsvMsg=b; return renderUpper(); }
+  st.rsv = true; st.rsvMsg='予約時刻を保存しました。<br>時刻になると自動運転を開始します。'; renderUpper();
+  clearTimeout(rsvTimer); rsvTimer = setTimeout(runRsv, 1500);
+};
+const runRsv = () => {
+  if (!st.rsv || st.started || st.waiting) return;
+  st.rsv = null;
+  const b = rsvBlock(true);
+  if (b) { st.rsvMsg = b; st.tab='rsv'; renderAll(); return; }
+  st.rsvMsg=''; st.tab='main'; renderAll(); if (!st.auto) toggleAuto();
+};
+const checkRsv = () => {};
+
+
+let last = performance.now(), blinkAcc = 0, uiAcc = 0;
+const loop = now => {
+  const dt = Math.min(0.1, (now-last)/1000) * st.ts; last = now;
+  if (!ROOT.offsetParent) { requestAnimationFrame(loop); return; }
+  const realDt = dt / st.ts;
+  blinkAcc += realDt; if (blinkAcc >= 1) { blinkAcc = 0; st.blink = !st.blink; if (st.started) renderRun(); }
+  const L = CFG.RAIL_LEN, sp = runSpeed();
+  let emitting = st.manual && !st.started;
+  if (st.running) {
+    st.simT += dt;
+    st.battery = Math.max(0, st.battery - dt*CFG.BAT_DRAIN);
+    if (st.faults.has('front_imu') || st.faults.has('rear_imu')) halt('stopped_sensor', ['IMUセンサーエラー']);
+    else if (!sensorsOk()) halt('stopped_sensor', null, faultMsgs().length ? faultMsgs() : ['⚠️ MCUに問題があります。']);
+    else if (st.battery < 20) halt('stopped_supply', ['バッテリー不足']);
+    else if (st.mode==='s300' && !pesticideOk()) halt('stopped_supply', ['薬液不足']);
+    else if (!st.obstacle) {
+      if (st.phase==='enter') {
+        emitting = st.mode==='uv' && st.uvEntry;
+        st.y += (emitting ? sp : CFG.FAST)*dt; if (st.y >= L) { st.y = L; st.phase='exit'; }
+      } else if (st.phase==='exit') {
+        emitting = st.mode==='uv' ? st.uvExit : true;
+        st.y -= (st.mode==='uv' && !st.uvExit ? CFG.FAST : sp)*dt; if (st.y <= 0) { st.y = 0; nextRail(); }
+      } else if (st.phase==='shift') {
+        const tx = railX(st.target), d = Math.sign(tx - st.x);
+        st.x += d * CFG.PATH_SPEED * dt * PX_PER_M;
+        if ((d>0 && st.x>=tx) || (d<0 && st.x<=tx) || d===0) { st.x = tx; st.rail = st.target; st.phase='enter'; st.railStart = st.simT; }
+      }
+    }
+  }
+  if (emitting && st.mode==='s300') st.tank = Math.max(0, st.tank - dt * CFG.FLOW_LPM(st.power)/60 / CFG.TANK_L * 100);
+  if (st.manual && st.mode==='s300' && !pesticideOk()) { st.manual=false; renderUpper(); renderLower(); renderBubble(); }
+  uiAcc += realDt;
+  if (uiAcc >= 0.3) { uiAcc = 0; syncPanel(); if (st.running) { renderRun(); renderLower(); renderBubble(); } }
+  drawGH(emitting);
+  requestAnimationFrame(loop);
+};
+
+
+const svg = $('ghSvg'); let PX_PER_M = 1;
+const GH = {x0:60, x1:840, top:30, bottom:250, path:285};
+const railX = i => GH.x0 + (GH.x1-GH.x0) * (i-0.5)/st.ghRails;
+const drawGH = emitting => {
+  PX_PER_M = ((GH.x1-GH.x0)/st.ghRails) / CFG.RAIL_GAP;
+  const onPath = !st.started || st.phase==='shift' || st.y===0;
+  const rx = st.started ? st.x : railX(st.startRail);
+  const ry = onPath && st.y===0 ? GH.path-14 : GH.bottom - (st.y/CFG.RAIL_LEN)*(GH.bottom-GH.top);
+  let s = `<rect x="30" y="14" width="840" height="300" rx="8" fill="none" stroke="currentColor" stroke-opacity=".15"/>`;
+  s += `<line x1="${GH.x0-20}" y1="${GH.top-10}" x2="${GH.x0-20}" y2="${GH.path+18}" stroke="#8a5a2b" stroke-width="6"/><text x="${GH.x0-16}" y="${GH.top-14}" font-size="11" fill="#8a5a2b">壁</text>`;
+  s += `<line x1="${GH.x1+20}" y1="${GH.top-10}" x2="${GH.x1+20}" y2="${GH.path+18}" stroke="#8a5a2b" stroke-width="6"/><text x="${GH.x1+6}" y="${GH.top-14}" font-size="11" fill="#8a5a2b">壁</text>`;
+  s += `<rect x="${GH.x0-14}" y="${GH.path-24}" width="${GH.x1-GH.x0+28}" height="48" fill="#9aa3ad" opacity=".25" rx="4"/><text x="${(GH.x0+GH.x1)/2}" y="${GH.path+20}" text-anchor="middle" font-size="11" fill="currentColor" opacity=".6">通路（レールの入口）</text>`;
+  for (let i=1;i<=st.ghRails;i++){
+    const x = railX(i), dn = st.done.has(i), cur = st.started && i===st.rail;
+    const col = dn ? '#33b864' : cur ? '#2f6fe4' : '#9aa3ad';
+    s += `<rect x="${x-14}" y="${GH.top}" width="28" height="${GH.bottom-GH.top}" fill="#5cb85c" opacity=".12" rx="3"/>`;
+    s += `<line x1="${x-5}" y1="${GH.top}" x2="${x-5}" y2="${GH.bottom}" stroke="${col}" stroke-width="2.5"/><line x1="${x+5}" y1="${GH.top}" x2="${x+5}" y2="${GH.bottom}" stroke="${col}" stroke-width="2.5"/>`;
+    s += `<text x="${x}" y="${GH.top-6}" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">${i}${dn?' ✓':''}</text>`;
+    if (i===st.startRail) s += `<text x="${x}" y="${GH.bottom+16}" text-anchor="middle" font-size="10" fill="#e05442" font-weight="700">開始</text>`;
+  }
+  if (st.obstacle) { const ox = railX(st.started?st.rail:st.startRail); s += `<rect x="${ox-9}" y="${GH.top+60}" width="18" height="18" fill="#2f4fe4" rx="3"/><text x="${ox+14}" y="${GH.top+74}" font-size="11" fill="#2f4fe4" font-weight="700">障害物</text>`; }
+  if (emitting && !st.obstacle) {
+    if (st.mode==='uv') s += `<rect x="${rx-24}" y="${ry-16}" width="48" height="32" rx="8" fill="#8b5cf6" opacity=".3"/>`;
+    else for (let k=0;k<6;k++){ const a=Math.random()*Math.PI*2, r=12+Math.random()*st.power*1.5; s += `<circle cx="${rx+Math.cos(a)*r}" cy="${ry+Math.sin(a)*r*0.6}" r="${1.5+Math.random()*2}" fill="#2fa8d8" opacity=".75"/>`; }
+  }
+  const wc = st.started ? STATUS[statusKey()][1] : '#1e3047';
+  s += `<g transform="translate(${rx},${ry})"><rect x="-10" y="-14" width="20" height="28" rx="3" fill="#e6e8ea" stroke="${wc==='#f1f1f1'?'#1e3047':wc}" stroke-width="3"/><rect x="-6" y="-11" width="12" height="6" fill="#dbe9ff"/><circle cx="0" cy="4" r="3" fill="#2233aa"/></g>`;
+  svg.innerHTML = s; svg.style.color = getComputedStyle(ROOT).color;
+};
+
+
+const syncPanel = () => {
+  if (document.activeElement !== $('batSet')) { $('batSet').value = Math.round(st.battery); $('batSetV').textContent = Math.round(st.battery)+'%'; }
+  if (document.activeElement !== $('tankSet')) { $('tankSet').value = Math.round(st.tank); $('tankSetV').textContent = Math.round(st.tank)+'%'; }
+};
+$('tsSeg').addEventListener('click', e => { const b=e.target.closest('[data-ts]'); if(!b) return; st.ts=+b.dataset.ts; $('tsSeg').querySelectorAll('button').forEach(x=>x.classList.toggle('on', x===b)); });
+$('ghRails').oninput = e => { if (st.started) { e.target.value=st.ghRails; return; } st.ghRails=+e.target.value; $('ghRailsV').textContent=st.ghRails; $('startRail').max=st.ghRails; if (st.startRail>st.ghRails){ st.startRail=st.ghRails; $('startRail').value=st.ghRails; $('startRailV').textContent=st.ghRails; } st.done.clear(); };
+$('startRail').oninput = e => { if (st.started) { e.target.value=st.startRail; return; } st.startRail=+e.target.value; $('startRailV').textContent=st.startRail; st.done.clear(); };
+$('batSet').oninput = e => { st.battery=+e.target.value; $('batSetV').textContent=st.battery+'%'; renderLower(); };
+$('tankSet').oninput = e => { st.tank=+e.target.value; $('tankSetV').textContent=st.tank+'%'; renderLower(); renderBubble(); };
+$('netSel').onchange = e => { st.net=+e.target.value; renderLower(); };
+$('chgChk').onchange = e => { st.charging=e.target.checked; renderAll(); };
+const resetAll = () => {
+  clearInterval(cdTimer); clearInterval(st._lift); clearTimeout(rsvTimer); $('countdown').classList.remove('show'); $('popOv').classList.remove('show');
+  Object.assign(st, {tab:'main', running:false, waiting:false, started:false, auto:false, manual:false, phase:'idle', obstacle:false, charging:false, battery:80, tank:90, net:40,
+    dir:0, rails:0, speed:1, power:1, dose:90, dist:40, uvEntry:true, uvExit:true, hEnter:5, hExit:10, presets:[...CFG.UV_PRESETS], liftH:5, joy:1,
+    y:0, count:0, railTimes:[], stopReason:null, rsv:null, rsvMsg:'', rsvDraft:null, jobOverride:null, uvBlocked:false});
+  st.faults.clear(); st.done.clear();
+  $('chgChk').checked=false; $('netSel').value='40';
+  st.rail=st.startRail; st.x=railX(st.rail); renderAll();
+};
+$('btnReset').onclick = resetAll;
+
+
+let hotsOn = false;
+const HOTS = () => [
+  ['メニュー',18,14,240,60],['お知らせ',870,14,392,60],
+  ['移動方向・レール数',24,92,400,384],[st.mode==='uv'?'UV照射の設定':'防除の設定',440,92,400,384],[st.mode==='uv'?'UV自動照射 · UV手動':'自動防除 · 散布ポンプ',856,92,402,384],
+  [st.mode==='uv'?'バッテリー · ネットワーク':'バッテリー · 薬液 · ネットワーク',22,490,612,212],['動作状態',646,490,614,212]
+];
+const renderHots = () => { $('hots').innerHTML = (hotsOn && st.tab==='main' && !st.started) ? HOTS().map(([n,x,y,w,h]) => `<div class="hot" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px"><b>${n}</b></div>`).join('') : ''; };
+$('btnHot').onclick = () => { hotsOn=!hotsOn; $('btnHot').setAttribute('aria-pressed', hotsOn); $('btnHot').textContent = hotsOn ? 'エリア名を隠す' : 'エリア名を表示'; renderHots(); };
+
+
+const setMode = m => {
+  if (st.mode === m) return;
+  st.mode = m; ROOTDOC.dataset.mode = m;
+  ROOT.querySelectorAll('.mode-switch button').forEach(b => { const on=b.dataset.mode===m; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
+  $('legendSpray').textContent = m==='uv' ? '■ 紫色 = UV照射中' : '● 青い点 = 散布中';
+  resetAll();
+};
+ROOT.querySelectorAll('.mode-switch button').forEach(b => b.addEventListener('click', () => setMode(b.dataset.mode)));
+window.__fxgSetMode = setMode;
+
+
+ROOT.querySelectorAll('[data-fx-img]').forEach(img => {
+  const n = img.dataset.fxImg, url = IMG_URLS[n] || (IMG_B64[n] ? 'data:image/jpeg;base64,' + IMG_B64[n].replace(/_/g, '/').replace(/-/g, '+') : '') || (IMG_BASE ? (IMG_BASE.endsWith('/') ? IMG_BASE : IMG_BASE + '/') + n : '');
+  if (url) img.src = url; else (img.closest('figure') || img).style.display = 'none';
+});
+ROOT.querySelectorAll('.feature').forEach(f => {
+  const direct = [...f.children].filter(c => c.tagName === 'FIGURE');
+  if (direct.length && direct.every(c => c.style.display === 'none')) f.classList.add('no-img');
+});
+
+tick(); st.x = railX(st.startRail); renderAll();
+requestAnimationFrame(loop);
+})();
+
+;
+
+</script>
+<script>(function(){
+  var m=document.getElementById('fxm'),p=m.querySelector('.fxm-panel'),up=function(x){if(parent!==window)parent.postMessage(x,'*')};
+  m.classList.add('open');m.setAttribute('aria-hidden','false');
+  function go(w){var t=w&&document.getElementById('fx-'+w);if(t)t.scrollIntoView({block:'start'});else p.scrollTop=0;document.getElementById('fx-close').focus({preventScroll:true});}
+  function close(){up('fxg-close')}
+  document.getElementById('fx-close').addEventListener('click',close);
+  m.addEventListener('click',function(e){if(e.target===m)close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+  m.querySelectorAll('a[href^="#fx-"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var t=document.getElementById(a.getAttribute('href').slice(1));if(t)t.scrollIntoView({behavior:'smooth',block:'start'});});});
+  window.addEventListener('message',function(e){if(e.source===parent&&/^fxg-(top|sim)$/.test(e.data))go(e.data.slice(4)==='sim'?'sim':'');});
+  requestAnimationFrame(function(){go(location.hash==='#sim'?'sim':'');up('fxg-ready');});
+})();(function(){if(window.CSS&&CSS.supports("word-break","auto-phrase")&&!window.__zw)return;
+var Z="\u200b",X=/(行き|組み|取り|受け|引き|持ち|切り|繰り|くり|ふり|振り|読み|使い|見て|申し|お|ご|問い|乗り|り返し)$/;
+window.__fjz=function(n){var p=n.parentNode;if(!p||/^(SCRIPT|STYLE|TEXTAREA|NOSCRIPT|OPTION|TITLE)$/.test(p.nodeName)||!/[ぁ-ん]/.test(n.data))return;
+var t=n.data.replace(/([ぁ-ん])(?=[一-龠ァ-ヶA-Za-z0-9])/g,function(m,c,i,s){return X.test(s.slice(0,i+1))?m:m+Z});if(t!==n.data)n.data=t;};
+document.documentElement.classList.add("fj-zw");})();if(window.__fjz){var w=document.createTreeWalker(document.querySelector('main'),4),n,a=[];while(n=w.nextNode())a.push(n);a.forEach(__fjz)}</script>
+</body>
+</html>
