@@ -677,7 +677,7 @@ const speedFromJ = (D, d) => {
 const uvSpeed = () => Number((speedFromJ(st.dose, st.dist/100)*CFG.UV_SCALE).toFixed(4));
 const uvOver = () => uvSpeed() > CFG.UV_MAX;
 const runSpeed = () => st.mode==='uv' ? Math.min(uvSpeed(), CFG.UV_MAX) : CFG.S300_SPEED(st.speed);
-const uvOverMsg = sp => `計算速度 ${sp.toFixed(4)} m/s は最大速度 1.00 m/s を超えています。照射量を増やすか距離を長くしてください。`;
+const uvOverMsg = sp => `最大速度1.00 m/s超過。照射量を増やすか距離を長くしてください。`;
 const updUv = () => {
   const sp = uvSpeed(), over = uvOver(), u = $('upper');
   const s = u.querySelector('.uv-speed span'), m = u.querySelector('.uv-msg');
