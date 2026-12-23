@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>오늘의 농업 소식 | FARMILY 파밀리 — 스마트팜 · 농업로봇 · 무인 방제</title>
+<meta name="description" content="성탄 이브 24일은 낮 최고 13도로 포근하지만 25일 오후부터 한파가 몰려와 26~27일 아침 영하 16도까지 떨어집니다. 서해안 최대 8cm 눈 대비와 연휴 전 하우스 보온·연료 점검, 병해충·시세·공고를 정리했습니다.">
+<meta name="keywords" content="스마트팜, 농업, 농업 뉴스, 농업로봇, 방제기, 방제 자동화, 무인방제기, 방제로봇, UV, UV로봇, UV 방제, 수확, 수확로봇, 자율주행, 로봇팔, AMR, 온실 자동화, 시설원예, 병해충 방제, 농산물 시세, 농업 날씨, FARMILY, 파밀리, 랑데뷰">
+<meta property="og:site_name" content="FARMILY 오늘의 농업 소식">
+<meta property="og:title" content="오늘의 농업 소식 (12월 24일 목) — FARMILY">
+<meta property="og:description" content="성탄 이브 24일은 낮 최고 13도로 포근하지만 25일 오후부터 한파가 몰려와 26~27일 아침 영하 16도까지 떨어집니다. 서해안 최대 8cm 눈 대비와 연휴 전 하우스 보온·연료 점검, 병해충·시세·공고를 정리했습니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://juhong-rdv.github.io/farmily-daily/">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://juhong-rdv.github.io/farmily-daily/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"오늘의 농업 소식","description":"농업 날씨, 병해충 발생 정보, 농산물 시세, 농업 뉴스를 매일 아침 제공하는 페이지","dateModified":"2026-12-24","inLanguage":"ko","publisher":{"@type":"Organization","name":"FARMILY (주식회사 랑데뷰)","url":"https://farmily.ai","description":"스마트팜 자동화 로봇 기업 — 무인 방제로봇 FARMILY-X S300, UV 방제로봇 FARMILY-X UV 등 자율주행 기반 농업로봇 개발"}}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; color: #222; line-height: 1.75; margin: 0; padding: 4px; background: transparent; }
+  .page-head { padding: 6px 8px 18px; }
+  .page-head h1 { font-size: 26px; font-weight: 800; margin: 0 0 4px; }
+  .page-head .date { font-size: 15px; color: #888; }
+  .lead { background: #f7f9f7; border-left: 4px solid #12341f; border-radius: 8px; padding: 16px 20px; margin: 0 0 20px; font-size: 16px; line-height: 1.8; color: #333; }
+  .card { background: #fff; border: 1px solid #eee; border-radius: 12px; padding: 28px 32px; margin-bottom: 20px; }
+  .card h2 { font-size: 20px; font-weight: 700; margin: 0 0 14px; }
+  .card p { margin: 0 0 14px; }
+  .subhead { font-weight: 700; margin-bottom: 8px; }
+  ul { margin: 0 0 14px; padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  .alert { background: #fff8e1; border-radius: 8px; padding: 12px 16px; font-size: 15px; }
+  .tip { background: #f0f7f2; border-radius: 8px; padding: 14px 16px; font-size: 15px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; margin-bottom: 8px; }
+  th, td { padding: 8px 10px; border-bottom: 1px solid #eee; text-align: left; }
+  th { color: #666; font-weight: 700; background: #fafafa; }
+  .up { color: #d32f2f; }
+  .down { color: #1a56db; }
+  .src { font-size: 13px; color: #999; }
+  .chart { margin: 24px 0 16px; }
+  .chart-title { font-weight: 700; font-size: 15px; margin-bottom: 4px; }
+  .chart-axis-label { display: flex; align-items: center; font-size: 12px; color: #888; margin-bottom: 8px; }
+  .chart-axis-label .cname { color: #888; }
+  .chart-axis-label .cside.left { justify-content: flex-start; }
+  .chart-axis-label .cside.right { justify-content: flex-end; }
+  .crow { display: flex; align-items: center; margin-bottom: 6px; font-size: 13px; }
+  .cname { width: 76px; flex-shrink: 0; text-align: right; color: #555; padding-right: 8px; }
+  .cside { flex: 1 1 0; display: flex; align-items: center; min-width: 0; }
+  .cside.left { justify-content: flex-end; }
+  .cside.right { justify-content: flex-start; }
+  .caxis { width: 2px; height: 20px; background: #bbb; flex-shrink: 0; }
+  .cbar { height: 14px; min-width: 3px; display: block; }
+  .cbar.up-bg { background: #ef5350; border-radius: 0 4px 4px 0; }
+  .cbar.down-bg { background: #42a5f5; border-radius: 4px 0 0 4px; }
+  .cval { width: 62px; flex-shrink: 0; text-align: right; font-weight: 700; font-size: 13px; white-space: nowrap; }
+  .trend { margin: 30px 0 16px; }
+  .trend svg { width: 100%; height: auto; display: block; }
+  .trend svg.svg-m { display: none; }
+  @media (max-width: 700px) { .trend svg.svg-d { display: none; } .trend svg.svg-m { display: block; } }
+  .trend-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 12px; }
+  .tab-btn { border: 1px solid #ddd; background: #fafafa; color: #555; border-radius: 16px; padding: 4px 12px; font-size: 13px; cursor: pointer; font-family: inherit; line-height: 1.5; }
+  .tab-btn.active { background: #12341f; color: #fff; border-color: #12341f; font-weight: 700; }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+  .tab-sub { font-size: 13px; color: #888; margin-bottom: 6px; }
+  .trend-note { font-size: 12px; color: #999; margin-top: 6px; line-height: 1.6; }
+  .footer-note { font-size: 14px; color: #777; padding: 4px 8px 12px; }
+  a { color: #1a56db; }
+  @media (max-width: 600px) { .card { padding: 20px 18px; } }
+</style>
+<link id="farmily-readability" rel="stylesheet" href="./readability.css?v=20261022">
+</head>
+<body>
+<div class="page-head">
+  <h1>오늘의 농업 소식 (12월 24일 목)</h1>
+  <div class="date">업데이트: 2026.12.24 06:35 &middot; FARMILY AI 제공</div>
+</div>
+<div class="lead">🎄 동지(22일)가 지나 낮은 조금씩 길어지지만, 올겨울 진짜 추위는 지금부터입니다. 크리스마스 이브인 오늘(24일 목)은 낮 최고 13도까지 오르는 포근한 날씨지만, 내일 성탄절 오후부터 찬 공기가 내려와 26일(토)&middot;27일(일) 아침은 영하 16도까지 떨어지고 충남&middot;호남 서해안에는 최대 8cm의 눈이 예보됐습니다. 사흘 연휴 전 마지막 평일인 오늘 안에 난방 연료를 채우고 보온 커튼&middot;측창 틈새와 눈 대비 보강 지주를 점검해 두세요. 가락시장 채소 경매는 연말 30일(수) 저녁까지 열린 뒤 1월 3일(일) 저녁에 다시 열리니 연말 출하 계획도 함께 맞춰 두세요.</div>
+<div class="card" id="local-card">
+  <h2>📍 우리 지역 농업 날씨</h2>
+  <div id="local-app"><p class="src">시·도와 시·군을 고르면 우리 지역의 서리 예상일, 최근 7일 일조량, 오늘 밤 난방 필요 시간, 병 발생 위험 신호를 보여 드립니다. 이 칸이 비어 보이면 페이지를 새로고침해 주세요.</p></div>
+</div>
+<div class="card">
+  <h2>🌤 오늘의 농업 날씨</h2>
+  <p>크리스마스 이브인 오늘(24일 목)은 이동성 고기압 영향으로 전국에 가끔 구름이 많다가 밤부터 차차 흐려지겠습니다. 아침 최저 영하 3도~영상 4도, 낮 최고 4~13도로 평년보다 포근하지만, 초미세먼지는 <strong>[서울]</strong>&middot;<strong>[인천]</strong>&middot;<strong>[경기]</strong> 수도권과 <strong>[대전]</strong>&middot;<strong>[세종]</strong>&middot;<strong>[충북]</strong>&middot;<strong>[충남]</strong> 충청권, <strong>[전북]</strong>이 &lsquo;나쁨&rsquo;으로 예보돼 공기가 탁하겠습니다. 오늘부터는 바닷물 높이가 높아지는 시기에 들어가 해안 저지대 농경지&middot;시설도 살펴보는 것이 좋겠습니다.</p>
+  <div class="subhead">이번 주 전망</div>
+  <p>성탄절(25일 금)은 아침 영하 4도~영상 6도, 낮 1~11도로 시작하지만 오후부터 북서쪽 찬 공기가 내려와 기온이 빠르게 떨어집니다. 25일 낮~밤 <strong>[충남]</strong> 서해안과 <strong>[전북]</strong>&middot;<strong>[광주&middot;전남]</strong>에 비 또는 눈이 오며, 예상 적설량은 전북 서해안&middot;남부 내륙과 광주&middot;전남 일부 3~8cm, 충남 남부 서해안 2~7cm, <strong>[제주]</strong> 산지 1~5cm이고 밤에는 전라 서해안에 시간당 1cm 안팎의 강한 눈이 내리는 곳도 있겠습니다. 26일(토) 아침은 영하 16도~영하 4도, 낮 영하 8도~영상 1도(서울 아침 영하 12도&middot;낮 영하 7도), 27일(일)도 아침 영하 16도~영하 5도로 주말 내내 낮에도 영하권인 곳이 많겠습니다.</p>
+  <div class="subhead">농작업 포인트</div>
+  <ul>
+    <li><strong>온실&middot;시설 관리 &mdash; 연휴 전 마지막 점검:</strong> 포근한 오늘 낮에 짧게 환기해 하우스 안 습기를 빼고, 해 지기 전 보온 커튼을 일찍 닫아 열을 가둬 두세요. 농촌진흥청은 오이&middot;토마토&middot;풋고추 같은 열매채소는 밤 최저 12도 이상, 상추 등 잎채소는 8도 이상을 유지하라고 안내합니다. 25일 오후 기온이 떨어지기 전에 난방기 시운전과 정전 대비 비상 연료까지 확인해 두세요.</li>
+    <li><strong>눈 예보 지역 하우스&middot;축사(충남&middot;호남 서해안, 제주 산지):</strong> 보강 지주를 세우고 바깥쪽 차광막&middot;보온덮개는 걷어 눈 무게를 줄이세요. 눈이 쌓이기 시작하면 바로 쓸어내리고, 무너질 우려가 클 때만 마지막 수단으로 비닐을 찢어 골조를 지킵니다.</li>
+    <li><strong>과수원:</strong> 경남농업기술원은 사과&middot;복숭아&middot;단감의 원줄기&middot;접목 부위&middot;밑동을 부직포나 볏짚으로 감싸거나 과수 전용 흰색 수성페인트를 칠하라고 당부했습니다. 언 피해가 걱정되는 과원은 가지치기를 한파가 지나간 뒤로 미루세요.</li>
+    <li><strong>마늘&middot;양파&middot;보리 밭:</strong> 포근했다가 갑자기 얼면 흙이 들떠 뿌리가 마르는 서릿발 피해가 생기기 쉽습니다. 올해처럼 파종이 늦어진 보리&middot;밀은 싹이 어려 더 약하니, 밟아 주기(답압)와 배수로 정비를 오늘 마쳐 두세요.</li>
+    <li><strong>축사&middot;가금 농가:</strong> 영하 10도 아래로 떨어지기 전에 급수관 동파 방지와 보온&middot;환기를 함께 챙기고, 열선&middot;전열기 누전을 점검해 화재를 막으세요. <strong>[전남 고흥]</strong> 육용오리 농장 고병원성 조류인플루엔자(AI) 확진에 따라 고흥&middot;순천&middot;보성 오리농장은 31일까지 일제 정밀검사를 받으며, 오늘은 &lsquo;전국 일제 집중소독 주간&rsquo; 마지막 날입니다.</li>
+  </ul>
+  <div class="alert">⚠️ <strong>오늘 특히 주의할 지역:</strong> 초미세먼지 &lsquo;나쁨&rsquo;의 수도권&middot;충청권&middot;<strong>[전북]</strong>, 내일 오후부터 눈이 쌓일 <strong>[충남]</strong> 서해안&middot;<strong>[전북]</strong>&middot;<strong>[광주&middot;전남]</strong> 시설 농가, AI가 확진된 <strong>[전남 고흥]</strong> 주변 가금 농가.</div>
+  <div class="src">출처: <a href="https://m.news.nate.com/view/20261224n01262" target="_blank" rel="noopener">네이트 뉴스 &mdash; 24일 낮 최고 13도, 대기질 탁함</a> &middot; <a href="https://www.gokorea.kr/news/articleView.html?idxno=890212" target="_blank" rel="noopener">공감신문 &mdash; 24일 기온&middot;성탄절 서해안 최대 8cm 눈</a> &middot; <a href="https://www.bntnews.co.kr/article/view/bnt202612240005" target="_blank" rel="noopener">bnt뉴스 &mdash; 25~27일 기온&middot;적설 예보</a> &middot; <a href="https://news.jkn.co.kr/post/1190086" target="_blank" rel="noopener">JKN &mdash; 27일 아침 영하 16도</a> &middot; <a href="https://www.topstarnews.net/news/articleView.html?idxno=16307297" target="_blank" rel="noopener">톱스타뉴스 &mdash; 26일 서울 아침 영하 12도</a> &middot; <a href="https://www.wikitree.co.kr/articles/1185203" target="_blank" rel="noopener">위키트리 &mdash; 24일부터 해수위 높아지는 기간</a> &middot; <a href="https://www.rda.go.kr/middlePopOpenPopNongsaroDBView.do?no=2002" target="_blank" rel="noopener">농촌진흥청 &mdash; 시설채소 겨울철 온도 관리</a> &middot; <a href="https://www.mafra.go.kr/bbs/home/792/584081/download.do" target="_blank" rel="noopener">농식품부 &mdash; 대설&middot;한파 대비 농업시설 관리 요령</a> &middot; <a href="https://shinailbo.co.kr/news/articleView.html?idxno=5098731" target="_blank" rel="noopener">신아일보 &mdash; 경남농기원 과수 한파 대비</a> &middot; <a href="https://pressna.com/news/newsview.php?ncode=1065606435085721" target="_blank" rel="noopener">프레스뉴스 &mdash; 고흥 AI 확진, 방역 강화</a></div>
+</div>
+<div class="card">
+  <h2>🔥 난방&middot;에너지</h2>
+  <p>오늘은 낮 최고 13도로 난방 부담이 적지만, 25일 오후부터 기온이 급격히 떨어져 26~27일 아침 영하 16도까지 내려가고 낮에도 영하권에 머무는 곳이 많아, 연휴 사흘 동안 난방기가 밤낮없이 돌아야 할 수 있습니다. 연휴에는 연료 주문&middot;배달이 어려울 수 있으니 오늘 안에 탱크를 넉넉히 채워 두세요. 우리 지역 오늘 밤 난방이 필요한 시간은 위 📍 우리 지역 카드에서 하우스 설정 온도를 넣어 확인해 보세요.</p>
+  <p>오피넷 집계로 12월 셋째 주 실내등유 주간 평균은 리터당 1,558.9원으로 한 주 전보다 8.4원, 경유는 1,824.2원으로 15.9원 내렸습니다. 정유사 공급가 상한인 13차 석유 최고가격(등유 1,320원&middot;경유 1,713원)은 25일까지 적용되며, 정부는 오늘(24일) 14차 최고가격을 발표할 예정입니다.</p>
+  <div class="subhead">난방비 줄이는 점검</div>
+  <ul>
+    <li><strong>축열 물주머니 활용:</strong> 농촌진흥청 자료에 따르면 바깥 기온 5도일 때 상추 하우스에 축열 물주머니를 둔 곳은 안 기온이 8~9도로, 두지 않은 곳(6도)보다 2~3도 높았습니다. 낮 햇볕에 데워진 물이 밤새 열을 내놓으니 포근한 오늘 미리 채워 두세요.</li>
+    <li><strong>연료탱크 물빼기&middot;버너 점검:</strong> 탱크 바닥에 고인 물이 한파에 얼면 연료 공급이 끊길 수 있습니다. 드레인 밸브로 물을 빼고, 버너 노즐과 필터를 청소해 불완전 연소로 기름이 새지 않게 하세요.</li>
+    <li><strong>출입문&middot;측창 밀폐:</strong> 연휴 동안 드나들 일이 적은 출입문과 측창은 틈막이 테이프나 보온재로 여며 찬바람이 바로 들이치지 않게 해 두세요. 내 작물에 맞는 밤 온도는 지역 농업기술센터와 확인하세요.</li>
+  </ul>
+  <div class="src">출처: <a href="https://www.bntnews.co.kr/article/view/bnt202612240005" target="_blank" rel="noopener">bnt뉴스 &mdash; 26~27일 기온 예보</a> &middot; <a href="https://www.betanews.net/article/view/beta202612210031" target="_blank" rel="noopener">베타뉴스 &mdash; 12월 셋째 주 오피넷 주간 유가</a> &middot; <a href="https://supple.kr/news/cmxztbvds4sqg14fx8dsrlk70" target="_blank" rel="noopener">서플(머니투데이) &mdash; 24일 14차 최고가격 발표 예정</a> &middot; <a href="https://www.rda.go.kr/middlePopOpenPopNongsaroDBView.do?no=2002" target="_blank" rel="noopener">농촌진흥청 &mdash; 축열 물주머니 효과&middot;시설 온도 관리</a></div>
+</div>
+<div class="card">
+  <h2>🐛 병해충 발생 정보</h2>
+  <p>오늘 새로 확인된 병해충 예보&middot;주의보&middot;경보는 없습니다. 이번 주에는 연휴와 한파로 하우스를 오래 닫아 두면서 딸기&middot;토마토&middot;오이의 잿빛곰팡이병이 번지기 쉬운 때입니다. <strong>[경남]</strong> 농업기술원은 하우스 안 상대습도가 90% 이상으로 오래 머물지 않게 하고, 아침에 잎&middot;열매에 맺힌 물방울은 이른 아침 난방(조조난방)과 순환팬, 짧은 환기로 빨리 말리며, 병든 꽃&middot;열매&middot;마른 잎은 바로 하우스 밖으로 빼내라고 안내했습니다. 다만 이미 병이 퍼진 하우스에서는 순환팬이 포자를 퍼뜨릴 수 있으니 병든 부위부터 먼저 치우세요.</p>
+  <p>농촌진흥청은 잿빛곰팡이병&middot;흰가루병은 약에 대한 내성이 쉽게 생기므로 같은 계통 약을 연달아 쓰지 말고 작용 방식이 다른 등록 약제를 번갈아 쓰라고 권합니다. 농식품부는 이상기상 대응 TF에 병해충&middot;기술지도반을 두고 토마토 바이러스 등 병해충 대응을 함께 챙기고 있으니, 의심 증상이 보이면 지역 농업기술센터에 바로 알리세요.</p>
+  <div class="src">출처: <a href="https://m.news.nate.com/view/20261208n11518" target="_blank" rel="noopener">네이트 뉴스 &mdash; 경남농기원 딸기 곰팡이병 관리 당부</a> &middot; <a href="https://www.rda.go.kr/middlePopOpenPopNongsaroDBView.do?no=1350&amp;sj=" target="_blank" rel="noopener">농촌진흥청 &mdash; 겨울철 시설작물 병해충 관리 요령</a> &middot; <a href="https://www.nocutnews.co.kr/news/6624027" target="_blank" rel="noopener">노컷뉴스 &mdash; 농식품부 이상기상 대응 TF</a></div>
+  <div class="src">우리 지역의 병 발생 위험 신호(잿빛곰팡이병·노균병·탄저병)는 위 📍 우리 지역 카드에서 볼 수 있습니다. 바깥 날씨로 본 참고 신호이며 발령 정보는 아닙니다.</div>
+</div>
+<div class="card">
+  <h2>🤖 오늘의 FARMILY-X 활용 팁</h2>
+  <p>성탄 연휴 사흘은 일손이 하우스를 자주 들여다보기 어렵고, 한파로 하우스를 꼭 닫아 두는 동안 습도가 올라 곰팡이성 병이 번지기 쉽습니다. 이렇게 습한 날에는 약액을 더 뿌리기보다 <a href="https://farmily.ai/FARMILY-XUV" target="_blank" rel="noopener">FARMILY-X UV</a>의 UV(자외선) 방제가 나은 대안이 될 수 있고, 무인 로봇이라 사람이 없는 연휴 밤에도 작업을 이어 갈 수 있습니다. 연휴 전 오늘 방제를 마쳐야 한다면 수동 방제 반대편에서 <a href="https://farmily.ai/FARMILY-XS300" target="_blank" rel="noopener">FARMILY-X S300</a>을 함께 돌려 방제 시간과 인건비를 절반으로 줄여 보세요. <a href="https://farmily.ai/product" target="_blank" rel="noopener">FARMILY 제품 전체 보기</a></p>
+</div>
+<div class="card">
+  <h2>📈 오늘의 농산물 시세</h2>
+  <table>
+    <tr><th>품목</th><th>단위</th><th>도매가격</th><th>등락</th></tr>
+    <tr><td>오이(백다다기)</td><td>50개</td><td>107,322원</td><td class="down">&#9660; 0.5%</td></tr>
+    <tr><td>토마토</td><td>5kg 상자</td><td>19,360원</td><td class="up">&#9650; 35.5%</td></tr>
+    <tr><td>방울토마토</td><td>5kg 상자</td><td>21,504원</td><td class="up">&#9650; 6.5%</td></tr>
+    <tr><td>파프리카(빨강)</td><td>5kg 상자</td><td>38,353원</td><td class="down">&#9660; 7.5%</td></tr>
+    <tr><td>애호박</td><td>20개</td><td>45,028원</td><td class="down">&#9660; 2.7%</td></tr>
+    <tr><td>풋고추(일반)</td><td>10kg 상자</td><td>102,619원</td><td class="down">&#9660; 10.4%</td></tr>
+    <tr><td>상추</td><td>4kg 상자</td><td>75,111원</td><td class="up">&#9650; 15.7%</td></tr>
+    <tr><td>배추</td><td>10kg 망대</td><td>2,920원</td><td class="up">&#9650; 5.8%</td></tr>
+    <tr><td>무</td><td>20kg 상자</td><td>8,735원</td><td class="down">&#9660; 19.5%</td></tr>
+  </table>
+  <div class="chart">
+    <div class="chart-title">품목별 등락률 (12월 23일(수) 기준, 직전 개장일 12월 22일(화) 대비)</div>
+    <div class="chart-axis-label"><span class="cname"></span><span class="cside left">&#9664; 하락</span><span class="caxis" style="background:transparent"></span><span class="cside right">상승 &#9654;</span><span class="cval"></span></div>
+    <div class="crow"><span class="cname">토마토</span><span class="cside left"></span><span class="caxis"></span><span class="cside right"><span class="cbar up-bg" style="width:92.0%"></span></span><span class="cval up">&#9650; 35.5%</span></div>
+    <div class="crow"><span class="cname">무</span><span class="cside left"><span class="cbar down-bg" style="width:50.5%"></span></span><span class="caxis"></span><span class="cside right"></span><span class="cval down">&#9660; 19.5%</span></div>
+    <div class="crow"><span class="cname">상추</span><span class="cside left"></span><span class="caxis"></span><span class="cside right"><span class="cbar up-bg" style="width:40.7%"></span></span><span class="cval up">&#9650; 15.7%</span></div>
+    <div class="crow"><span class="cname">풋고추</span><span class="cside left"><span class="cbar down-bg" style="width:27.0%"></span></span><span class="caxis"></span><span class="cside right"></span><span class="cval down">&#9660; 10.4%</span></div>
+    <div class="crow"><span class="cname">파프리카</span><span class="cside left"><span class="cbar down-bg" style="width:19.4%"></span></span><span class="caxis"></span><span class="cside right"></span><span class="cval down">&#9660; 7.5%</span></div>
+    <div class="crow"><span class="cname">방울토마토</span><span class="cside left"></span><span class="caxis"></span><span class="cside right"><span class="cbar up-bg" style="width:16.8%"></span></span><span class="cval up">&#9650; 6.5%</span></div>
+    <div class="crow"><span class="cname">배추</span><span class="cside left"></span><span class="caxis"></span><span class="cside right"><span class="cbar up-bg" style="width:15.0%"></span></span><span class="cval up">&#9650; 5.8%</span></div>
+    <div class="crow"><span class="cname">애호박</span><span class="cside left"><span class="cbar down-bg" style="width:7.0%"></span></span><span class="caxis"></span><span class="cside right"></span><span class="cval down">&#9660; 2.7%</span></div>
+    <div class="crow"><span class="cname">오이</span><span class="cside left"><span class="cbar down-bg" style="width:1.3%"></span></span><span class="caxis"></span><span class="cside right"></span><span class="cval down">&#9660; 0.5%</span></div>
+  </div>
+  <div class="trend">
+    <div class="chart-title">품목별 가격 변동 추이</div>
+    <div id="trend-period"></div>
+    <div class="trend-tabs">
+      <button type="button" class="tab-btn active" onclick="showTrendTab(0)">오이</button>
+      <button type="button" class="tab-btn" onclick="showTrendTab(1)">토마토</button>
+      <button type="button" class="tab-btn" onclick="showTrendTab(2)">방울토마토</button>
+      <button type="button" class="tab-btn" onclick="showTrendTab(3)">파프리카</button>
+      <button type="button" class="tab-btn" onclick="showTrendTab(4)">애호박</button>
+      <button type="button" class="tab-btn" onclick="showTrendTab(5)">풋고추</button>
+      <button type="button" class="tab-btn" onclick="showTrendTab(6)">상추</button>
+      <button type="button" class="tab-btn" onclick="showTrendTab(7)">배추</button>
+      <button type="button" class="tab-btn" onclick="showTrendTab(8)">무</button>
+    </div>
+    <div id="trend-pick"></div>
+    <div class="tab-panel active" id="trend-tab-0">
+      <div class="tab-sub">오이(백다다기) &middot; 50개 &middot; 가락시장 상품 등급</div>
+<svg class="svg-d" viewBox="0 0 1280 320" role="img" aria-label="오이(백다다기) 가격 변동 추이"><line x1="92" y1="230.0" x2="1252" y2="230.0" stroke="#f0f0f0" stroke-width="1"/><text x="80" y="234.9" font-size="15" fill="#aaa" text-anchor="end">20,000</text><line x1="92" y1="190.0" x2="1252" y2="190.0" stroke="#f0f0f0" stroke-width="1"/><text x="80" y="194.9" font-size="15" fill="#aaa" text-anchor="end">40,000</text><line x1="92" y1="150.0" x2="1252" y2="150.0" stroke="#f0f0f0" stroke-width="1"/><text x="80" y="154.9" font-size="15" fill="#aaa" text-anchor="end">60,000</text><line x1="92" y1="110.0" x2="1252" y2="110.0" stroke="#f0f0f0" stroke-width="1"/><text x="80" y="115.0" font-size="15" fill="#aaa" text-anchor="end">80,000</text><line x1="92" y1="70.0" x2="1252" y2="70.0" stroke="#f0f0f0" stroke-width="1"/><text x="80" y="75.0" font-size="15" fill="#aaa" text-anchor="end">100,000</text><line x1="92" y1="30.0" x2="1252" y2="30.0" stroke="#f0f0f0" stroke-width="1"/><text x="80" y="35.0" font-size="15" fill="#aaa" text-anchor="end">120,000</text><defs><linearGradient id="tpg-0-d" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2a78d6" stop-opacity="0.16"/><stop offset="100%" stop-color="#2a78d6" stop-opacity="0"/></linearGradient></defs><polygon points="92.0,230 92.0,201.0 130.7,198.4 169.3,186.0 208.0,187.2 246.7,174.5 285.3,168.6 362.7,174.1 401.3,169.8 440.0,175.7 478.7,177.1 517.3,177.7 556.0,180.1 633.3,177.8 672.0,173.5 710.7,177.5 749.3,151.4 788.0,144.3 904.0,139.2 942.7,148.7 981.3,129.3 1020.0,113.6 1058.7,105.7 1097.3,77.8 1174.7,60.5 1213.3,54.2 1252.0,55.4 1252.0,230" fill="url(#tpg-0-d)"/><polyline points="92.0,201.0 130.7,198.4 169.3,186.0 208.0,187.2 246.7,174.5 285.3,168.6 362.7,174.1 401.3,169.8 440.0,175.7 478.7,177.1 517.3,177.7 556.0,180.1 633.3,177.8 672.0,173.5 710.7,177.5 749.3,151.4 788.0,144.3 904.0,139.2 942.7,148.7 981.3,129.3 1020.0,113.6 1058.7,105.7 1097.3,77.8 1174.7,60.5 1213.3,54.2 1252.0,55.4" fill="none" stroke="#2a78d6" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/><circle cx="1213.3" cy="54.2" r="3.5" fill="#fff" stroke="#2a78d6" stroke-width="2"/><text class="tp-vlab" x="1213.3" y="43.2" font-size="13" font-weight="600" fill="#999" text-anchor="middle">107,886</text><circle cx="92.0" cy="201.0" r="3.5" fill="#fff" stroke="#2a78d6" stroke-width="2"/><text class="tp-vlab" x="99.0" y="222.0" font-size="13" font-weight="600" fill="#999" text-anchor="start">34,486</text><circle cx="1252.0" cy="55.4" r="6" fill="#2a78d6" stroke="#fff" stroke-width="2.5"/><text class="tp-vlab" x="1242.0" y="41.4" font-size="17" font-weight="800" fill="#2a78d6" text-anchor="end">107,322원</text><rect x="92.0" y="244" width="290.0" height="20" fill="#fbf0e2"/><text x="237.0" y="258.7" font-size="13" fill="#a79f93" text-anchor="middle">가을</text><rect x="382.0" y="244" width="870.0" height="20" fill="#eef0f5"/><text x="817.0" y="258.7" font-size="13" fill="#a79f93" text-anchor="middle">겨울</text><text x="92.0" y="292" text-anchor="start" font-size="14" fill="#aaa">11/23</text><text x="362.7" y="292" text-anchor="middle" font-size="14" fill="#aaa">11/30</text><text x="672.0" y="292" text-anchor="middle" font-size="14" fill="#aaa">12/8</text><text x="981.3" y="292" text-anchor="middle" font-size="14" fill="#aaa">12/16</text><text x="1252.0" y="292" text-anchor="end" font-size="14" fill="#aaa">12/23</text></svg>
+<svg class="svg-m" viewBox="0 0 640 268" role="img" aria-label="오이(백다다기) 가격 변동 추이"><line x1="78" y1="180.0" x2="616" y2="180.0" stroke="#f0f0f0" stroke-width="1"/><text x="68" y="184.3" font-size="13" fill="#aaa" text-anchor="end">20,000</text><line x1="78" y1="149.2" x2="616" y2="149.2" stroke="#f0f0f0" stroke-width="1"/><text x="68" y="153.5" font-size="13" fill="#aaa" text-anchor="end">40,000</text><line x1="78" y1="118.4" x2="616" y2="118.4" stroke="#f0f0f0" stroke-width="1"/><text x="68" y="122.7" font-size="13" fill="#aaa" text-anchor="end">60,000</text><line x1="78" y1="87.6" x2="616" y2="87.6" stroke="#f0f0f0" stroke-width="1"/><text x="68" y="91.9" font-size="13" fill="#aaa" text-anchor="end">80,000</text><line x1="78" y1="56.8" x2="616" y2="56.8" stroke="#f0f0f0" stroke-width="1"/><text x="68" y="61.1" font-size="13" fill="#aaa" text-anchor="end">100,000</text><line x1="78" y1="26.0" x2="616" y2="26.0" stroke="#f0f0f0" stroke-width="1"/><text x="68" y="30.3" font-size="13" fill="#aaa" text-anchor="end">120,000</text><defs><linearGradient id="tpg-0-m" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2a78d6" stop-opacity="0.16"/><stop offset="100%" stop-color="#2a78d6" stop-opacity="0"/></linearGradient></defs><polygon points="78.0,180 78.0,157.7 95.9,155.7 113.9,146.1 131.8,147.0 149.7,137.3 167.7,132.7 203.5,137.0 221.5,133.6 239.4,138.2 257.3,139.3 275.3,139.8 293.2,141.6 329.1,139.8 347.0,136.5 364.9,139.6 382.9,119.5 400.8,114.0 454.6,110.1 472.5,117.4 490.5,102.5 508.4,90.4 526.3,84.3 544.3,62.8 580.1,49.5 598.1,44.7 616.0,45.5 616.0,180" fill="url(#tpg-0-m)"/><polyline points="78.0,157.7 95.9,155.7 113.9,146.1 131.8,147.0 149.7,137.3 167.7,132.7 203.5,137.0 221.5,133.6 239.4,138.2 257.3,139.3 275.3,139.8 293.2,141.6 329.1,139.8 347.0,136.5 364.9,139.6 382.9,119.5 400.8,114.0 454.6,110.1 472.5,117.4 490.5,102.5 508.4,90.4 526.3,84.3 544.3,62.8 580.1,49.5 598.1,44.7 616.0,45.5" fill="none" stroke="#2a78d6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="598.1" cy="44.7" r="3.5" fill="#fff" stroke="#2a78d6" stroke-width="2"/><text class="tp-vlab" x="598.1" y="34.7" font-size="12" font-weight="600" fill="#999" text-anchor="middle">107,886</text><circle cx="78.0" cy="157.7" r="3.5" fill="#fff" stroke="#2a78d6" stroke-width="2"/><text class="tp-vlab" x="85.0" y="176.7" font-size="12" font-weight="600" fill="#999" text-anchor="start">34,486</text><circle cx="616.0" cy="45.5" r="5.5" fill="#2a78d6" stroke="#fff" stroke-width="2.5"/><text class="tp-vlab" x="606.0" y="32.5" font-size="15" font-weight="800" fill="#2a78d6" text-anchor="end">107,322원</text><rect x="78.0" y="192" width="134.5" height="17" fill="#fbf0e2"/><text x="145.3" y="204.8" font-size="12" fill="#a79f93" text-anchor="middle">가을</text><rect x="212.5" y="192" width="403.5" height="17" fill="#eef0f5"/><text x="414.3" y="204.8" font-size="12" fill="#a79f93" text-anchor="middle">겨울</text><text x="78.0" y="237" text-anchor="start" font-size="13" fill="#aaa">11/23</text><text x="203.5" y="237" text-anchor="middle" font-size="13" fill="#aaa">11/30</text><text x="347.0" y="237" text-anchor="middle" font-size="13" fill="#aaa">12/8</text><text x="490.5" y="237" text-anchor="middle" font-size="13" fill="#aaa">12/16</text><text x="616.0" y="237" text-anchor="end" font-size="13" fill="#aaa">12/23</text></svg>
+      <div class="trend-note">11월 23일~12월 23일 가락시장 상품(상) 등급 경락가 26일치 &middot; 그래프 아래 띠는 계절(가을 9~11월 등)입니다 &middot; 마우스를 올리거나 손가락으로 짚으면 그날 가격이 나옵니다 &middot; 자료가 없는 날은 건너뛰고 이었습니다.</div>
+    </div>
+    <div class="tab-panel" id="trend-tab-1">
+      <div class="tab-sub">토마토 &middot; 5kg 상자 &middot; 가락시장 상품 등급</div>
+      <div class="trend-note">그래프를 불러오는 중입니다.</div>
+    </div>
+    <div class="tab-panel" id="trend-tab-2">
+      <div class="tab-sub">방울토마토 &middot; 5kg 상자 &middot; 가락시장 상품 등급</div>
+      <div class="trend-note">그래프를 불러오는 중입니다.</div>
+    </div>
+    <div class="tab-panel" id="trend-tab-3">
+      <div class="tab-sub">파프리카(빨강) &middot; 5kg 상자 &middot; 가락시장 상품 등급</div>
+      <div class="trend-note">그래프를 불러오는 중입니다.</div>
+    </div>
+    <div class="tab-panel" id="trend-tab-4">
+      <div class="tab-sub">애호박 &middot; 20개 &middot; 가락시장 상품 등급</div>
+      <div class="trend-note">그래프를 불러오는 중입니다.</div>
+    </div>
+    <div class="tab-panel" id="trend-tab-5">
+      <div class="tab-sub">풋고추(일반) &middot; 10kg 상자 &middot; 가락시장 상품 등급</div>
+      <div class="trend-note">그래프를 불러오는 중입니다.</div>
+    </div>
+    <div class="tab-panel" id="trend-tab-6">
+      <div class="tab-sub">상추 &middot; 4kg 상자 &middot; 가락시장 상품 등급</div>
+      <div class="trend-note">그래프를 불러오는 중입니다.</div>
+    </div>
+    <div class="tab-panel" id="trend-tab-7">
+      <div class="tab-sub">배추 &middot; 10kg 망대 &middot; 가락시장 상품 등급</div>
+      <div class="trend-note">그래프를 불러오는 중입니다.</div>
+    </div>
+    <div class="tab-panel" id="trend-tab-8">
+      <div class="tab-sub">무 &middot; 20kg 상자 &middot; 가락시장 상품 등급</div>
+      <div class="trend-note">그래프를 불러오는 중입니다.</div>
+    </div>
+    <script>
+      function showTrendTab(i) {
+        var btns = document.querySelectorAll('.trend-tabs .tab-btn');
+        var panels = document.querySelectorAll('.tab-panel');
+        for (var k = 0; k < btns.length; k++) {
+          btns[k].className = 'tab-btn' + (k === i ? ' active' : '');
+          panels[k].className = 'tab-panel' + (k === i ? ' active' : '');
+        }
+        if (typeof postHeight === 'function') { postHeight(); }
+      }
+    </script>
+  </div>
+  <div class="src">가격 기준일 12월 23일(수) 가락시장 경락가격 &middot; 상품(상) 등급 &middot; 등락은 직전 비교 가능일 12월 22일(화) 대비(1일 전 대비) &middot; 모든 품목이 이력과 같은 단위여서 환산 없이 비교 &middot; 상 등급 전체 품목 307개 시세는 이력에 누적 중 &middot; 오늘 경락가가 공개되는 대로 갱신됩니다.</div>
+</div>
+<div class="card">
+  <h2>📰 오늘의 농업 뉴스</h2>
+  <ul>
+    <li><a href="https://www.bntnews.co.kr/article/view/bnt202612240005" target="_blank" rel="noopener">성탄절 연휴 북극한파…서울 체감 영하 18도</a> &mdash; bnt뉴스</li>
+    <li><strong>[전남 고흥]</strong> <a href="https://www.webeconomy.co.kr/news/articleView.html?idxno=2428598" target="_blank" rel="noopener">고흥군, 고병원성 AI 발생농장 살처분 완료... 후속 방역 총력</a> &mdash; 웹이코노미</li>
+    <li><a href="https://ksw-news.com/news/articleView.html?idxno=3080212" target="_blank" rel="noopener">농식품부, 폭염·호우 피해 농가에 재해복구비 및 금융 지원 실시</a> &mdash; 한국사회복지저널</li>
+    <li><strong>[경남]</strong> <a href="https://shinailbo.co.kr/news/articleView.html?idxno=5098731" target="_blank" rel="noopener">경남농업기술원, 겨울철 과수 한파 피해 예방 관리 당부</a> &mdash; 신아일보</li>
+    <li><strong>[광주]</strong> <a href="https://www.ksw-news.com/news/articleView.html?idxno=3080146" target="_blank" rel="noopener">송미령 농식품부 장관, 국산 밀 생산단지 현장 점검</a> &mdash; 한국사회복지저널</li>
+    <li><a href="https://supple.kr/news/cmxztbvds4sqg14fx8dsrlk70" target="_blank" rel="noopener">기름값 또 내릴까…국제유가 반등에 추가 인하 &lsquo;안갯속&rsquo;</a> &mdash; 서플(머니투데이)</li>
+  </ul>
+</div>
+<div class="card">
+  <h2>📋 지원사업&middot;공고</h2>
+  <ul>
+    <li><strong>[충북 청주]</strong> <a href="https://www.ccreview.co.kr/news/articleView.html?idxno=364070" target="_blank" rel="noopener">2027 시설원예분야 지원사업(스마트온실 신축·하우스 필름교체 등 8개 사업)</a> &mdash; 청주시 &middot; <strong>오늘 12월 24일(목) 마감</strong><br><span class="src">시설원예 작물을 500㎡ 이상 경작하는 농업인&middot;농업법인 대상. 농지 소재지 읍&middot;면&middot;동 행정복지센터 방문 접수, 세부 사업별 자격&middot;보조 비율은 청주시 누리집 공고 확인.</span></li>
+    <li><a href="https://www.koreancenter.or.kr/news/articleView.html?idxno=1456217" target="_blank" rel="noopener">밀·보리·귀리 등 겨울작물 농작물재해보험 가입</a> &mdash; 농림축산식품부 &middot; <strong>오늘 12월 24일(목)까지(연장)</strong><br><span class="src">잦은 비로 파종이 늦어져 당초 12월 4일 마감에서 24일로 늘어났습니다. 연휴 전 마지막 날이니 지역 농&middot;축협에 서둘러 문의하세요.</span></li>
+    <li><strong>[충북]</strong> <a href="https://www.ccdn.co.kr/news/articleView.html?idxno=1108776" target="_blank" rel="noopener">2027년 청년농업인 스마트팜 창업 지원사업</a> &mdash; 충청북도 &middot; <strong>12월 31일(목)까지</strong><br><span class="src">제천&middot;보은&middot;옥천&middot;영동&middot;괴산&middot;단양 대상, 19~49세 청년농업인(관외 거주자도 신청 가능, 교부 결정 전 전입). 개소당 최대 5억 원, 사업 예정지 읍&middot;면 행정복지센터나 시&middot;군 스마트농업 부서 접수.</span></li>
+  </ul>
+</div>
+<div class="card">
+  <h2>📅 지난 소식 보기</h2>
+  <div id="cal" data-current="2026-12-24"></div>
+</div>
+<script src="/farmily-daily/cal.js"></script>
+<script src="/farmily-daily/trend.js"></script>
+<script src="/farmily-daily/trend-primary.js"></script>
+<script src="/farmily-daily/region.js"></script>
+<p class="footer-note">본 정보는 스마트팜 농업로봇 기업 <a href="https://farmily.ai" target="_blank" rel="noopener">FARMILY(파밀리)</a>가 매일 아침 전합니다. 무인 방제로봇 <a href="https://farmily.ai/FARMILY-XS300" target="_blank" rel="noopener">FARMILY-X S300</a>, UV 방제로봇 <a href="https://farmily.ai/FARMILY-XUV" target="_blank" rel="noopener">FARMILY-X UV</a> 등 자율주행 기반 방제 자동화 솔루션은 <a href="https://farmily.ai/product" target="_blank" rel="noopener">FARMILY 제품 페이지</a>에서 확인하세요.</p>
+<script>
+  function postHeight() {
+    if (window.parent !== window) {
+      window.parent.postMessage({ farmilyHeight: document.body.scrollHeight }, '*');
+    }
+  }
+  window.addEventListener('load', postHeight);
+  window.addEventListener('resize', postHeight);
+  setTimeout(postHeight, 500);
+</script>
+</body>
+</html>
