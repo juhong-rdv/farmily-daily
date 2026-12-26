@@ -1,21 +1,52 @@
 {
- "started": "2026-12-26T17:45+09:00",
- "errors": [
-  "1101 서울특별시: 접속 실패(http): ConnectTimeout(MaxRetryError(\"HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with url: /13600",
-  "2101 부산광역시: 접속 실패(http): ConnectTimeout(MaxRetryError(\"HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with url: /13600",
-  "2102 기장군: 접속 실패(http): ConnectTimeout(MaxRetryError(\"HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with url: /13600",
-  "2201 대구광역시: 접속 실패(http): ConnectTimeout(MaxRetryError(\"HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with url: /13600",
-  "2202 달성군: 접속 실패(http): ConnectTimeout(MaxRetryError(\"HTTPConnectionPool(host='apis.data.go.kr', port=80): Max retries exceeded with url: /13600",
-  "연속 실패로 중단 — 접속 실패면 해외(GitHub 서버) 접속 차단, 키 오류면 승인·반영 대기(1~2시간)를 확인하세요."
- ],
+ "started": "2026-12-26T23:57+09:00",
+ "errors": [],
  "mid_invalid": [],
  "counts": {
-  "ok": 0,
-  "fail": 5,
+  "ok": 167,
+  "fail": 0,
   "regions": 167
  },
- "base": "접속 안 됨",
- "samples": [],
+ "base": "https://apis.data.go.kr/1360000",
+ "samples": [
+  {
+   "path": "/VilageFcstInfoService_2.0/getVilageFcst",
+   "params": {
+    "pageNo": 1,
+    "numOfRows": 1000,
+    "base_date": "20261226",
+    "base_time": "2300",
+    "nx": 60,
+    "ny": 127
+   },
+   "http": 200,
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"baseDate\":\"20261226\",\"baseTime\":\"2300\",\"category\":\"TMP\",\"fcstDate\":\"20261227\",\"fcstTime\":\"0000\",\"fcstValue\":\"-10\",\"nx\":60,\"ny\":127},{\"baseDate\":\"20261226\",\"baseTime\":\"2300\",\"category\":\"UUU\",\"fcstDate\":\"20261227\",\"fcstTime\":\"0000\",\"fcstValue\":\"0.5\",\"nx\":60,\"ny\":127},{\"baseDate\":\"20261226\",\"baseTime\":\"2300\",\"category\":\"VVV\",\"fcstDate\":\"20261227\",\"fcstTime\":\"0000\",\"fcstValue\":\"-1.3\",\"nx\":60,\"ny\":127},{\"baseDate\":\"20261226\",\"baseTime\":\"2300\",\"category\":\"VEC\",\"fcstDate\":\"20261227\",\"fc"
+  },
+  {
+   "path": "/MidFcstInfoService/getMidTa",
+   "params": {
+    "pageNo": 1,
+    "numOfRows": 10,
+    "regId": "11B10101",
+    "tmFc": "202612261800"
+   },
+   "http": 200,
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"regId\":\"11B10101\",\"taMin5\":-3,\"taMin5Low\":-4,\"taMin5High\":-2,\"taMax5\":3,\"taMax5Low\":2,\"taMax5High\":4,\"taMin6\":-8,\"taMin6Low\":-10,\"taMin6High\":-5,\"taMax6\":-5,\"taMax6Low\":-6,\"taMax6High\":-1,\"taMin7\":-12,\"taMin7Low\":-13,\"taMin7High\":-10,\"taMax7\":-5,\"taMax7Low\":-7,\"taMax7High\":-3,\"taMin8\":-12,\"taMin8Low\":0,\"taMin8High\":-8,\"taMax8\":-2,\"taMax8Low\":0,\"taMax8High\":2,\"taMin9\":-8,\"taMin9Low\":0,\"taMin9High\":-4,\"taMax9\":2,\"taMax9Low\":0,\"taMax9High\":5,\"taMin10\":-6,\"taMin10Low\":0,\"taMin10High\""
+  },
+  {
+   "path": "/VilageFcstInfoService_2.0/getVilageFcst",
+   "params": {
+    "pageNo": 1,
+    "numOfRows": 1000,
+    "base_date": "20261226",
+    "base_time": "2300",
+    "nx": 98,
+    "ny": 76
+   },
+   "http": 200,
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"baseDate\":\"20261226\",\"baseTime\":\"2300\",\"category\":\"TMP\",\"fcstDate\":\"20261227\",\"fcstTime\":\"0000\",\"fcstValue\":\"-6\",\"nx\":98,\"ny\":76},{\"baseDate\":\"20261226\",\"baseTime\":\"2300\",\"category\":\"UUU\",\"fcstDate\":\"20261227\",\"fcstTime\":\"0000\",\"fcstValue\":\"1.3\",\"nx\":98,\"ny\":76},{\"baseDate\":\"20261226\",\"baseTime\":\"2300\",\"category\":\"VVV\",\"fcstDate\":\"20261227\",\"fcstTime\":\"0000\",\"fcstValue\":\"-1\",\"nx\":98,\"ny\":76},{\"baseDate\":\"20261226\",\"baseTime\":\"2300\",\"category\":\"VEC\",\"fcstDate\":\"20261227\",\"fcstTime"
+  }
+ ],
  "probe": [
   {
    "test": "단기예보 최신",
@@ -23,11 +54,12 @@
     "pageNo": 1,
     "numOfRows": 10,
     "base_date": "20261226",
-    "base_time": "1700",
+    "base_time": "2300",
     "nx": 60,
     "ny": 127
    },
-   "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getVilageFcst?pageNo=1&numOfRows=10&base_date=202"
+   "http": 200,
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"baseDate\":\"20261226\",\"baseTime\":\"2300\",\"category\":\"TMP\",\"fcstDate\":\"20261227\",\"fcstTime\":\"0000\",\"fcstValue\":\"-10\",\"nx\":60,\"ny\":127},{\"baseDate\":\"20261226\",\"baseTime\":\"2300\",\"category\":"
   },
   {
    "test": "단기예보 어제23시",
@@ -39,7 +71,8 @@
     "nx": 60,
     "ny": 127
    },
-   "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getVilageFcst?pageNo=1&numOfRows=10&base_date=202"
+   "http": 200,
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"baseDate\":\"20261225\",\"baseTime\":\"2300\",\"category\":\"TMP\",\"fcstDate\":\"20261226\",\"fcstTime\":\"0000\",\"fcstValue\":\"-9\",\"nx\":60,\"ny\":127},{\"baseDate\":\"20261225\",\"baseTime\":\"2300\",\"category\":\""
   },
   {
    "test": "초단기실황",
@@ -47,11 +80,12 @@
     "pageNo": 1,
     "numOfRows": 10,
     "base_date": "20261226",
-    "base_time": "1600",
+    "base_time": "2300",
     "nx": 60,
     "ny": 127
    },
-   "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getUltraSrtNcst?pageNo=1&numOfRows=10&base_date=2"
+   "http": 200,
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"baseDate\":\"20261226\",\"baseTime\":\"2300\",\"category\":\"PTY\",\"nx\":60,\"ny\":127,\"obsrValue\":\"0\"},{\"baseDate\":\"20261226\",\"baseTime\":\"2300\",\"category\":\"REH\",\"nx\":60,\"ny\":127,\"obsrValue\":\"50\"},{"
   },
   {
    "test": "예보버전",
@@ -59,9 +93,10 @@
     "pageNo": 1,
     "numOfRows": 10,
     "ftype": "SHRT",
-    "basedatetime": "202612261700"
+    "basedatetime": "202612262300"
    },
-   "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getFcstVersion?pageNo=1&numOfRows=10&ftype=SHRT&b"
+   "http": 200,
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"filetype\":\"SHRT\",\"version\":\"20261226224853\"}]},\"pageNo\":1,\"numOfRows\":10,\"totalCount\":1}}}"
   },
   {
    "test": "중기기온 서울",
@@ -69,9 +104,10 @@
     "pageNo": 1,
     "numOfRows": 10,
     "regId": "11B10101",
-    "tmFc": "202612260600"
+    "tmFc": "202612261800"
    },
-   "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/MidFcstInfoService/getMidTa?pageNo=1&numOfRows=10&regId=11B10101&tmFc=20261"
+   "http": 200,
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"regId\":\"11B10101\",\"taMin5\":-3,\"taMin5Low\":-4,\"taMin5High\":-2,\"taMax5\":3,\"taMax5Low\":2,\"taMax5High\":4,\"taMin6\":-8,\"taMin6Low\":-10,\"taMin6High\":-5,\"taMax6\":-5,\"taMax6Low\":-6,\"taMax6High\""
   },
   {
    "test": "ASOS 서울 어제",
@@ -84,7 +120,8 @@
     "endDt": "20261225",
     "stnIds": 108
    },
-   "error": "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/AsosDalyInfoService/getWthrDataList?pageNo=1&numOfRows=10&dataCd=ASOS&dateC"
+   "http": 200,
+   "text": "{\"response\":{\"header\":{\"resultCode\":\"00\",\"resultMsg\":\"NORMAL_SERVICE\"},\"body\":{\"dataType\":\"JSON\",\"items\":{\"item\":[{\"stnId\":\"108\",\"stnNm\":\"서울\",\"tm\":\"2026-12-25\",\"avgTa\":\"-1.5\",\"minTa\":\"-8.7\",\"minTaHrmt\":\"2347\",\"maxTa\":\"3.0\",\"maxTaHrmt\":\"0001\",\"mi10MaxRn\":\"\",\"mi10MaxRnHrmt\":\"\",\"hr1MaxRn\":\"\",\"hr1MaxRnH"
   }
  ],
  "calib": {
@@ -101,5 +138,5 @@
   "fails": 0,
   "error": null
  },
- "finished": "2026-12-26T17:51+09:00"
+ "finished": "2026-12-27T00:03+09:00"
 }
